@@ -1,0 +1,12 @@
+# پروتکل مرور (پیشنهادی؛ هنوز اجرا نشده)
+RQ-L1: روش‌های normal-only few-shot ASD برای ماشین ناشناخته و domain shift؟ RQ-L2: نقش بنیادین، متن و انطباق؟ RQ-L3: محدودیت‌ها و شکست‌ها؟
+پوشش تاریخچه 2020–2026؛ رقبا 2023–2026 با اولویت 2025–2026. Google Scholar، IEEE Xplore، DCASE، ISCA، Scopus/WoS (در صورت دسترسی)، ScienceDirect، arXiv، جستجوی استنادی؛ SciSpace برای کشف، منبع اصلی برای تأیید.
+## Query
+1. ("anomalous sound detection" OR "acoustic anomaly detection") AND ("few-shot" OR "first-shot" OR "zero-shot")
+2. ("anomalous sound detection" OR "industrial acoustic anomaly") AND ("domain adaptation" OR "domain generalization" OR "domain shift" OR "unseen machines")
+3. ("anomalous sound detection" OR "acoustic anomaly detection") AND (CLAP OR "M2D-CLAP" OR BEATs OR "foundation model" OR "audio-language" OR "prompt learning")
+4. ("semantic anomaly" OR "normality" OR "object-agnostic") AND (CLIP OR CLAP OR "foundation model") AND ("few-shot" OR "zero-shot" OR adaptation)
+## ورود/خروج
+ASD صنعتی با روش و شواهد؛ روش‌های تصویر/ارتعاش یا عمومی در دسته مجاور جدا؛ نوع نشر مشخص. fault classification، speech/medical نامرتبط و duplicate حذف با دلیل. preprint/ژورنال یک خانواده.
+## اجرا
+تاریخ/query/شمارش در search_log، غربال screening، متن کامل و شاهد در notes/evidence، ارجاع پیشین/پسین، محدودیت نویسنده جدا از نقد، نتیجه با dataset/split/metric/table، JCR/SJR با سال و دسته، ماتریس شکاف و شاهد مخالف. هدف ۵ سپس ۱۲–۱۵ و ۴۰–۵۰؛ توقف با پوشش و اشباع، نه تعداد صرف. PRISMA/PRISMA-S اگر ادعای مرور نظام‌مند شود.

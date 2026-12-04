@@ -1,0 +1,19 @@
+# پروتکل اولیه — draft
+A: DCASE-like؛ 990+10 فرض کاری 2026، تأیید از P006 پیش از اجرا. B: strict K-shot، K=1,3,5,10 سالم در مجموع، source-only و target-only جدا. K=0 فقط zero-shot سازگار. A/B جدا گزارش شوند. support و split گروهی مشترک بین مدل‌ها؛ ماشین validation و test نهایی مستقل. test و آمار جمعی test برای fit ممنوع؛ برچسب validation ناهنجار فقط V، نه N. هیچ ناهنجاری هدف در تنظیم.
+| ID | روش | هدف |
+|---|---|---|
+| E00 | BEATs frozen + kNN | baseline مستقل |
+| E01 | LAION-CLAP audio-only در فضای مشترک | کنترل متن |
+| E02 | CLAP normal text score | zero-shot |
+| E03 | CLAP abnormal-normal margin | اثر دو prompt |
+| E04 | E01 + E02/E03 fusion کالیبره | H01 |
+| E05 | M2D-CLAP معادل + general embedding | تعمیم |
+| E06 | correct/shuffled/generic/unrelated | کنترل معنایی |
+| E07 | near vs far و نویز کنترل‌شده | robustness |
+E02/E03 ثابت مستقل از K؛ support-only جدا. abnormal prompt بدون noisy یا اطلاعات پنهان خرابی. فضای مشترک M2D-CLAP از عمومی جدا.
+## امتیاز
+sA=1-max cosine(z,z_i)؛ sT=cos(z,tA)-cos(z,tN). cross-fit روی normal query مستقل توسعه برای هر K/model/track؛ خودمقایسه support ممنوع. Z/robust scale با کف و گزارش degenerate. lambda ثابت یا validation مجاز (برچسب ناهنجار فقط V). fusion=(1-lambda)*sA_cal+lambda*sT_cal؛ مقایسه خام/تک‌شاخه/کالیبره؛ آستانه جدا.
+## ارزیابی
+AUC source/target، pAUC و Ω از evaluator رسمی همان سال؛ Ω strict K-shot هم‌فرمول نه امتیاز ارسال. FPR در آستانه پیش‌ثبت‌شده، AUPRC با شیوع، هزینه و پایداری. seeds 42,100,2026,777,999 مستقل نیستند؛ اختلاف زوجی سطح ماشین، CI خوشه‌ای با محدودیت n؛ معیار اصلی و حداقل اثر قبل اجرا ثبت شود.
+## قوانین
+مجوز داده/مدل/metadata و استقلال فایل آزمون در قوانین رسمی همان دوره تأیید؛ پژوهش مستقل جدا از submission؛ هیچ عدد قبلی نتیجه پروژه محسوب نشود.

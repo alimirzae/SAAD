@@ -1,0 +1,2 @@
+# پروپوزال و انتشار
+عنوان کاری غیرمصوب: Semantic-Aware Few-Shot Adaptation of Audio–Language Foundation Models for Generalizable Industrial Anomalous Sound Detection؛ مشروط به H01. مسیر: مسئله، taxonomy، گپ مستند، سؤال، فرضیه و روش، پروتکل، محدودیت، زمان‌بندی. مجلات بالقوه IEEE TASLP، Pattern Recognition، ESWA؛ Q1 با JCR/SJR سال و دسته تأیید شود، انتشار تضمین نیست. DCASE challenge report و workshop جدا از ژورنال؛ قواعد سال هدف و سیاست نسخه قبلی بررسی شود. ادعاها با Evidence ID/Run ID.

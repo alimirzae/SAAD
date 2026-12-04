@@ -1,0 +1,32 @@
+{
+  "status": "draft_not_locked",
+  "hypothesis": "H01",
+  "tracks": [
+    "N",
+    "V"
+  ],
+  "strict_k": [
+    1,
+    3,
+    5,
+    10
+  ],
+  "seeds": [
+    42,
+    100,
+    2026,
+    777,
+    999
+  ],
+  "primary_metric": null,
+  "practical_effect_threshold": null,
+  "fit_policy": "independent_development_only",
+  "target_anomaly_training": false,
+  "test_fit": false,
+  "models": [
+    "M01",
+    "M02",
+    "M03"
+  ],
+  "run_enabled": false
+}

@@ -1,0 +1,2 @@
+dataset_id,name,version,url,license,checksum,status,notes
+DS001,DCASE 2026 Task 2,,https://dcase.community/challenge2026/task-first-shot-unsupervised-anomalous-sound-detection-for-machine-condition-monitoring,,,candidate,verify rules and channels

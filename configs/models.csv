@@ -1,0 +1,4 @@
+model_id,name,repo,checkpoint,sha256,license,status
+M01,LAION-CLAP,https://github.com/LAION-AI/CLAP,,,,candidate
+M02,M2D-CLAP,https://github.com/nttcslab/m2d,,,,candidate
+M03,BEATs,https://github.com/microsoft/unilm/tree/master/beats,,,,candidate
