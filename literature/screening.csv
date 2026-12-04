@@ -11,3 +11,10 @@ P009,P01.2,include,direct/related ASD,AI-assisted; independent review pending,20
 P010,P01.2,include,adjacent audio; supervised,AI-assisted; independent review pending,2026-12-04
 P012,P01.2,include,direct/related ASD,AI-assisted; independent review pending,2026-12-04
 P013,P01.2,include,publisher summary only,AI-assisted; independent review pending,2026-12-04
+P011,P01.2,include,foundation; partial_text_reviewed,AI-assisted; independent review pending,2026-12-04
+P014,P01.2,include,review; metadata_verified,AI-assisted; independent review pending,2026-12-04
+P015,P01.2,include,foundation; partial_text_reviewed,AI-assisted; independent review pending,2026-12-04
+P016,P01.2,include,direct; partial_text_reviewed,AI-assisted; independent review pending,2026-12-04
+P017,P01.2,include,direct; metadata_verified,AI-assisted; independent review pending,2026-12-04
+P018,P01.2,pending,direct; candidate,AI-assisted; independent review pending,2026-12-04
+P019,P01.3,pending,adjacent vision; candidate,AI-assisted; independent review pending,2026-12-04

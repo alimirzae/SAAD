@@ -23,3 +23,10 @@
 | F009 | ESC 77.3 matched vs 62.9 unknown at -20 dB | EV025–026 |
 | F010 | Dual-channel NA-BEATs not near-only semantic gain | EV027–028 |
 | F011 | Synthetic validation prior art (summary only) | EV029 |
+
+## P01.2 batch B
+| ID | Finding | Evidence |
+|---|---|---|
+| F012 | M2D general/projected spaces differ; temporal resolution limitation | EV030–033 |
+| F013 | GenRep official-like and low-shot results are separate | EV035–037 |
+| F014 | Descriptor prompts and latent anomaly generation precedents | EV038 (abstract) |

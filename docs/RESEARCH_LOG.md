@@ -9,3 +9,7 @@
 
 ## 2026-12-04 — R003 (literature and collaboration; not experiment)
 Six selected full-text sections/tables and one publisher summary; EV016–029. No systematic search/Q1 verification. Review workspace, JSON template, internal review, Issue template and validator. No actual external reviewer. Precommit structural checks; Python validator/CI not yet executed on committed version. P01.2 in progress.
+
+
+## 2026-12-04 — R004
+Targeted search; 3 partial-text reviews, 2 metadata notes, 2 candidates. EV030–038. GenRep alternate mirrors and P014 direct full text failed; no total hit counts or systematic-review claim. Hourly task enabled. Q/GenRep publisher DOI pending; P01.2 remains open. No experimental runs.

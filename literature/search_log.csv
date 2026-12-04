@@ -11,3 +11,7 @@ S009,2026-12-04,primary publication/repository,Retrieval-Augmented Difference Ca
 S010,2026-12-04,primary publication/repository,Noise-Robust Environmental Sound Understanding Using an Audio Foundation Model with Text Anchors,targeted seed lookup,1,,partial_text_reviewed; 1 retained seed not total hits
 S011,2026-12-04,primary publication/repository,Anomalous Sound Detection Meets Noise-Aware Self-Supervised Learning,targeted seed lookup,1,,partial_text_reviewed; 1 retained seed not total hits
 S012,2026-12-04,primary publication/repository,First-Shot Unsupervised Anomalous Sound Detection With Metadata-Assisted Audio Generation,targeted seed lookup,1,,metadata_verified; 1 retained seed not total hits
+S013,2026-12-04,web discovery,industrial anomalous sound detection CLAP text prompts anomaly score zero shot few shot 2025 2026,targeted discovery,,,total hits unavailable; retained P016–019
+S014,2026-12-04,web discovery,anomalous sound detection audio language foundation model semantic prompt normal abnormal industrial sound 2026,targeted discovery,,,total hits unavailable
+S015,2026-12-04,arXiv and ISCA,2503.22104; 2406.02032; 2409.05035,primary selected text and PDF,,,P011/P015/P016; alternate GenRep mirrors unavailable
+S016,2026-12-04,publisher and DCASE official,problem-oriented ASD survey; CLAP anomaly score DCASE2025/2026,abstract / official results,,,P014 full text unavailable; P017 abstract only

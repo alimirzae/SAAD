@@ -17,3 +17,7 @@ working یعنی تصمیم کاری، نه تصویب رسمی دانشگاه.
 | D010 | 2026-12-04 | separate append-only opinions from findings; human resolution | user-requested collaboration | working |
 | D011 | 2026-12-04 | first CLAP-ASD or synthetic-validation alone not new | EV022/EV029 | working |
 | D012 | 2026-12-04 | matched and unknown query conditions separate | EV025 | working |
+
+| D013 | 2026-12-04 | hourly research until full documented proposal draft | user request | working |
+| D014 | 2026-12-04 | distinguish M2D 2024/25 and audio spaces | EV030–033 | working |
+| D015 | 2026-12-04 | GenRep frozen comparator, separate protocols | EV035–037 | working |

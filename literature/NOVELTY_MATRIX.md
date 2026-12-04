@@ -9,3 +9,6 @@
 | Two-channel denoising | EV027–028 | separate channel effect from semantic contribution |
 
 P01.2 in progress: six partial text audits plus one publisher summary; 12–15 close competitors gate not met. Complete methods, code, checkpoint, Q1 source/year/category and broader direct counterexample search pending. No proof of absence.
+
+## Batch B
+EV030–033: distinguish general vs projected features and related 2024/25 M2D versions; 160ms limit is a testable hypothesis, not a proven gap. EV035–037: GenRep frozen audio comparator; 990+10 domain shift and DCASE2020 low-shot separate. EV038: descriptor prompts for synthesis and latent anomalies are prior art. EV034: survey taxonomy, abstract only. P01.2 gate remains open; complete competitor text, provenance, Q and broader search pending.

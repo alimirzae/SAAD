@@ -28,3 +28,12 @@ EV026,P010,Text anchors target/noise and mismatch suppression,§3.3/§5–6,,sir
 EV027,P012,Clean SSL estimate from near/far; simulated training and LoRA,§3.2–4.1,,DCASE2026,,2026-12-04,two-channel; no text branch
 EV028,P012,Original vs Dis NA mean/ensemble; official Eval,Table 1/Fig.3,Omega percent,DCASE2026 Dev/Eval,61.32 vs 64.32/64.57; Eval70.24 vs baseline59.80,2026-12-04,not strict K
 EV029,P013,Synthetic anomalies for validation; generated normals for coverage,IEEE SPS publisher summary Nov 2026,,first-shot ASD,,2026-12-04,summary only; full text/DOI/results pending
+EV030,P011,General encoder and CLAP projector outputs differ,§II-A; §III-B; Fig.1,,general audio and audio-language,,2026-12-04,not ASD
+EV031,P011,Stage1/2 training counts,§IV-A3,items,pretraining,2532215/2585227,2026-12-04,DCASE overlap not excluded
+EV032,P011,Temporal and sample-rate limitations,§IV-D5,ms; Hz,model,160; 16000,2026-12-04,test failure hypothesis
+EV033,P015,Encoder vs projector and GTZAN result,§3.2/Eq4; Table5/p60,GTZAN ZS accuracy percent,GTZAN,75.17,2026-12-04,classification not ASD
+EV034,P014,Five ASD method paradigms,publisher abstract,,survey,,2026-12-04,abstract only
+EV035,P016,Frozen BEATs kNN; MemMixup and DN,§1–3,,DCASE2023 Eval,,2026-12-04,reference mixing
+EV036,P016,Official score and components,§3.2.2/Table1,Omega/SRC AUC/TGT AUC/pAUC percent,DCASE2023 Eval; 990+10,73.79/81.30/77.51/64.71,2026-12-04,not strict K
+EV037,P016,Label-free 4/16-shot AUC/pAUC,§3.4/Table4,AUC/pAUC percent,DCASE2020 Dev,62.07/53.77; 67.40/57.25,2026-12-04,separate low-shot protocol
+EV038,P017,Spectrogram and CLAP caption prompts for synthesis; latent anomalies,official DCASE2025 abstract,,DCASE2025,,2026-12-04,abstract only

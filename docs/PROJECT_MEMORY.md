@@ -21,3 +21,7 @@ P00 commit c65f7f002174067df371827fe8a96ef9474bdec7 و 38 فایل شامل LICE
 
 ## P01.2 batch A / review workspace — 2026-12-04
 P004/P007/P008/P009/P010/P012/P013: 6 partial-text + 1 publisher summary; EV016–029. Ogura audio-only score and test ROC caption threshold; Nojima 77.3 matched vs 62.9 unknown; local density strict K=1 undefined without prior; Jia/Fan strong audio baselines; NA-BEATs dual-channel; Gen-ASD synthetic validation prior art. P01.2 gate NOT met: complete audit, Q1, checkpoints and broader direct search pending. reviews/ is entry for independent human/LLM opinions; only internal ChatGPT note, no external model called. Append-only with pinned SHA, sources and exposure; human resolutions. Public repo. Next complete P01.2. No training/CI claimed.
+
+
+## P01.2 batch B / hourly workflow — 2026-12-04
+P011/P015/P016 partial text; P014/P017 metadata; P018/P019 candidates; EV030–038. Separate M2D general/projected outputs and related versions. GenRep frozen baseline, separate low-shot/shift. Hourly scheduled task created successfully. Continue first unmet gate until complete documented proposal draft; no automatic scientific approval, no invented results. No CI/training/external reviewer run in this batch.
