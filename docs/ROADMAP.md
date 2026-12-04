@@ -5,7 +5,7 @@
 |---|---|---|---|
 | P00 | طراحی زیرساخت | حافظه، قوانین، ساختار، تست | accepted — commit و tree تأیید؛ تست محلی پایه گزارش شده، CI اجرا نشده |
 | P01.1 | ۵ منبع پایه | جست‌وجو، خلاصه مستند، taxonomy | accepted — ممیزی اولیه ۵ منبع و ۱۵ شاهد؛ تأیید انسانی و جزئیات نشر بعداً |
-| P01.2 | ۱۲–۱۵ رقیب نزدیک | متن کامل و Novelty Matrix | next / planned |
+| P01.2 | ۱۲–۱۵ رقیب نزدیک | متن کامل و Novelty Matrix | in_progress — batch A: 6 partial-text + 1 publisher summary; 12–15 competitor gate not met |
 | P01.3 | حدود ۴۰–۵۰ منبع | screening، snowballing، رتبه مجلات | planned |
 | P02 | کشف و اعتبارسنجی گپ | سه پرونده شکاف، شاهد مخالف، آزمایش ابطال | planned |
 | P03 | داده و پروتکل | manifest، split، مجوز، وزن، پیش‌ثبت | planned |
@@ -17,3 +17,5 @@
 | P09 | انتشار | مقاله، کد و artifact مجاز، DCASE اختیاری | planned |
 
 P08 می‌تواند بعد از P02 و شواهد اولیه P04 پیش‌نویس شود. P07 تکمیل رساله است نه پیش‌شرط همیشگی تصویب. زمان‌بندی پس از ممیزی داده؛ هیچ اجرای زمان‌بندی‌شده‌ای تنظیم نشده است.
+
+Review workspace added; no external reviewer run yet.

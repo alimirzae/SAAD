@@ -1,0 +1,31 @@
+{
+  "review_id": "RV-YYYYMMDD-agent-topic-unique",
+  "date": "YYYY-MM-DD",
+  "reviewer": {
+    "name": "agent-or-human",
+    "model_version": "unknown",
+    "role": "independent_reviewer"
+  },
+  "base_commit": "<40-character SHA>",
+  "targets": [
+    "G01"
+  ],
+  "independence": "unknown",
+  "summary": "",
+  "claims": [
+    {
+      "claim": "",
+      "assessment": "uncertain",
+      "evidence_ids": [],
+      "sources": [],
+      "reasoning": "",
+      "proposed_test": ""
+    }
+  ],
+  "recommendation": "revise",
+  "confidence": "low",
+  "references": [],
+  "supersedes": null,
+  "limitations": [],
+  "status": "submitted"
+}

@@ -17,3 +17,6 @@ H03: descriptorهای support-only در متن نسبت به ویژگی عددی
 - G02 باز: EV003–006 تفاوت حساسیت دستگاه/دامنه؛ metadata/test ممنوع و support-only. نیاز ممیزی prompt-learning رقبا.
 - G03 باز: EV001–002, EV007–009؛ صرف LoRA/invariance رد به‌عنوان ادعای جدید. حفظ اطلاعات ناهنجاری زیر تغییر مجاز باید آزموده شود.
 - G04 باز: EV002 و EV014؛ نرمال‌سازی عمومی جدید نیست. نیاز روش کالیبراسیون کم‌نمونه مستقل و کنترل raw fusion.
+
+## P01.2 batch A — provisional
+G01/G02 open: EV022–026 narrow to incremental decision value of text under strict normal-only K and context. G03 open: EV018–021/027–028 same-channel controls. G04 open: EV016–017 independent development calibration at K=1. Synthetic validation precedent EV029. See literature/NOVELTY_MATRIX.md; external reviewers can challenge claims in reviews/ without overwriting register. No final novelty decision.

@@ -14,3 +14,17 @@ EV012,P006,Two-channel data; five emulated and two real dev types,Description/Da
 EV013,P006,Normal-only training counts per section,Development/additional/evaluation datasets,normal clips,DCASE2026,990 source; 10 target,2026-12-04,not strict K
 EV014,P006,Domain normal vs all anomalies; pooled pAUC; harmonic Omega,Evaluation/Metrics,pAUC max FPR,DCASE2026,0.1,2026-12-04,official evaluator required
 EV015,P006,Allowed resources and simulated anomalies; test independent,External resources/Task Setup,,DCASE2026,,2026-12-04,M2D checkpoint audit pending
+EV016,P004,Local density scales reference distances before neighbor selection,§III-B/C; Fig.2,,DCASE embeddings,,2026-12-04,strict K=1 undefined without additional prior/reference
+EV017,P004,Normal training budget,§IV-A/Table I,normal clips,DCASE2022–25,990+10,2026-12-04,not strict K
+EV018,P007,"Dynamic masking, conditional generation, adaptive domain mixing",§III-B–E,,DCASE2023/24,,2026-12-04,no text branch demonstrated
+EV019,P007,Full vs BEATs-Finetune,Table II/p.8,h-AUC percent,DCASE2023 Eval; DCASE2024 Eval,74.39 vs 69.88; 68.34 vs 65.29,2026-12-04,accepted manuscript; not strict K
+EV020,P008,BEATs final vs selected layers,Table 2,Omega percent,DCASE2026 Dev,59.28 vs 63.53,2026-12-04,selected on dev
+EV021,P008,Submitted near-only system,proceedings abstract,Omega percent,DCASE2026 Dev/Eval,66.65/65.45,2026-12-04,not strict K
+EV022,P009,Audio-only score; text similarities used after decision for captioning,§III A–C/Fig.1,,DCASE2020 Dev,,2026-12-04,k=4 neighbors not K support
+EV023,P009,Overall mean AUC AE/PANNs/LAION-CLAP/MS-CLAP,Table I/p122,AUC percent,DCASE2020 Dev,73.51/71.88/73.30/72.79,2026-12-04,no shift or text score comparison
+EV024,P009,Test ROC threshold for caption selection; AUC unaffected,§III-B/IV-A,,DCASE2020 Dev,,2026-12-04,not independent deployment threshold
+EV025,P010,Matched query vs unknown target seven-way separation,§4.2/Tables 2–3,ESC accuracy percent -20 dB,ESC-50 subset,77.3 matched; 62.9 unknown; CLAP16.2,2026-12-04,supervised environmental task
+EV026,P010,Text anchors target/noise and mismatch suppression,§3.3/§5–6,,sireNNet/ESC-50 subset,,2026-12-04,not ASD evidence
+EV027,P012,Clean SSL estimate from near/far; simulated training and LoRA,§3.2–4.1,,DCASE2026,,2026-12-04,two-channel; no text branch
+EV028,P012,Original vs Dis NA mean/ensemble; official Eval,Table 1/Fig.3,Omega percent,DCASE2026 Dev/Eval,61.32 vs 64.32/64.57; Eval70.24 vs baseline59.80,2026-12-04,not strict K
+EV029,P013,Synthetic anomalies for validation; generated normals for coverage,IEEE SPS publisher summary Nov 2026,,first-shot ASD,,2026-12-04,summary only; full text/DOI/results pending

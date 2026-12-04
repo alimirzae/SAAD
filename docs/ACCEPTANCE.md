@@ -11,3 +11,5 @@
 - P07: تست مستقل با config قفل‌شده، نویز/دامنه، شکست‌ها و بازتولید.
 - P08: ادعاها با Evidence ID، عنوان و سؤال مصوب، داده و روش واقع‌گرایانه.
 - P09: سیاست نشر، قوانین همان سال، کد و artifact مجاز، گزارش بی‌گزینش.
+
+- Review governance: unique ID, pinned SHA, model/role/independence, evidence or stated limits, recommendation, separate opinion vs findings, preserve disagreement. Structural validation only; human scientific acceptance. No independent reviewer status must be explicit.

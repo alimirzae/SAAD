@@ -1,0 +1,61 @@
+{
+  "review_id": "RV-20261204-chatgpt-H01-001",
+  "date": "2026-12-04",
+  "reviewer": {
+    "name": "ChatGPT",
+    "model_version": "GPT-6.2",
+    "role": "internal_research_assistant"
+  },
+  "base_commit": "bb5866d603ba439c783afaf439b76ecd3cc0f733",
+  "targets": [
+    "G01",
+    "G03",
+    "G04",
+    "H01"
+  ],
+  "independence": "not_independent",
+  "summary": "Internal audit of candidate novelty against seed evidence at pinned commit.",
+  "claims": [
+    {
+      "claim": "AnomalyCLIP establishes normal-only audio semantic learning",
+      "assessment": "disagree",
+      "evidence_ids": [
+        "EV010",
+        "EV011"
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.18961",
+          "locator": "§3–4.1; Table 1"
+        }
+      ],
+      "reasoning": "Auxiliary labeled image anomalies/masks used; audio normal-only transfer not shown.",
+      "proposed_test": "Frozen same-space audio-only vs audio-text with correct/shuffled/unrelated prompts."
+    },
+    {
+      "claim": "LoRA alone establishes novelty",
+      "assessment": "disagree",
+      "evidence_ids": [
+        "EV007",
+        "EV009"
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2508.12230",
+          "locator": "§III; Table IV"
+        }
+      ],
+      "reasoning": "Prior ASD adaptation exists; semantic preservation and strict K not established.",
+      "proposed_test": "Same support and validation frozen/low-rank controls."
+    }
+  ],
+  "recommendation": "revise",
+  "confidence": "medium",
+  "references": [],
+  "supersedes": null,
+  "limitations": [
+    "Same assistant as original author; not independent.",
+    "No empirical run or exhaustive search."
+  ],
+  "status": "submitted"
+}

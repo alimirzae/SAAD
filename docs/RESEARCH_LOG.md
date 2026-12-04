@@ -6,3 +6,6 @@
 
 ## 2026-12-04 — R002 (P01.1 literature audit; not an experiment run)
 خواندن main و پنج منبع پایه از arXiv/ISCA/IEEE/ICLR/ar5iv/DCASE؛ 15 Evidence ID، 5 notes و taxonomy، screening و search log ثبت شد. در P005 PDF خطا داشت اما متن HTML کامل قابل دسترس بود؛ P003 اعداد از preprint؛ JCR هنوز ممیزی نشده. اصلاح پروتکل بر اساس EV003/014. P01.2 گام بعد. هیچ training انجام نشده. بررسی ساختار CSV و ارجاع شواهد قبل commit؛ CI هنوز اجرا نشده.
+
+## 2026-12-04 — R003 (literature and collaboration; not experiment)
+Six selected full-text sections/tables and one publisher summary; EV016–029. No systematic search/Q1 verification. Review workspace, JSON template, internal review, Issue template and validator. No actual external reviewer. Precommit structural checks; Python validator/CI not yet executed on committed version. P01.2 in progress.

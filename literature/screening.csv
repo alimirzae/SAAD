@@ -4,3 +4,10 @@ P002,P01.1,include,direct ASD,AI-assisted; human review pending,2026-12-04
 P003,P01.1,include,direct ASD,AI-assisted; human review pending,2026-12-04
 P005,P01.1,include,adjacent vision; not direct ASD,AI-assisted; human review pending,2026-12-04
 P006,P01.1,include,official benchmark,AI-assisted; human review pending,2026-12-04
+P004,P01.2,include,direct/related ASD,AI-assisted; independent review pending,2026-12-04
+P007,P01.2,include,direct/related ASD,AI-assisted; independent review pending,2026-12-04
+P008,P01.2,include,direct/related ASD,AI-assisted; independent review pending,2026-12-04
+P009,P01.2,include,direct/related ASD,AI-assisted; independent review pending,2026-12-04
+P010,P01.2,include,adjacent audio; supervised,AI-assisted; independent review pending,2026-12-04
+P012,P01.2,include,direct/related ASD,AI-assisted; independent review pending,2026-12-04
+P013,P01.2,include,publisher summary only,AI-assisted; independent review pending,2026-12-04

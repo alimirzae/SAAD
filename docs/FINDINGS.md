@@ -13,3 +13,13 @@
 | F003 | AnomalyCLIP سلامت معنایی را با anomaly کمکی یاد می‌گیرد | EV010–011 | تصویر؛ انتقال به N اثبات نشده |
 | F004 | DCASE2026 دارای 990+10 و دو کانال و معیار دقیق domain AUC است | EV012–015 | official-like و strict K جدا؛ داده هنوز دانلود نشده |
 | F005 | انطباق و نرمال‌سازی چگالی پیشینه مستقیم دارند | EV001–002 | تحلیل مشترک همه روش‌ها لازم |
+
+## P01.2 batch A literature findings
+| ID | Finding | Evidence |
+|---|---|---|
+| F006 | Local density needs independent reference neighborhoods | EV016–017 |
+| F007 | Dynamic training and layer/backend controls prior art | EV018–021 |
+| F008 | CLAP text for post-score explanation; test ROC caption threshold | EV022–024 |
+| F009 | ESC 77.3 matched vs 62.9 unknown at -20 dB | EV025–026 |
+| F010 | Dual-channel NA-BEATs not near-only semantic gain | EV027–028 |
+| F011 | Synthetic validation prior art (summary only) | EV029 |

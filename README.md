@@ -17,3 +17,6 @@ python scripts/validate_project.py
 python -m unittest discover -s tests -v
 ```
 این تست‌ها فقط زیرساخت و توابع نمونه را می‌سنجند، نه عملکرد ASD. قبل از هر مرحله حافظه، نقشه راه و معیار پذیرش را بخوانید.
+
+## داوری چندعاملی
+[اشتراک نظرات](reviews/README.md) · [دستور reviewer](reviews/REVIEWER_PROMPT.md) · [نظرها](reviews/submissions/) · [جمع‌بندی](reviews/CONSENSUS.md) · [Novelty Matrix](literature/NOVELTY_MATRIX.md). نظر مستقل از یافته‌ها؛ PR/Issue/JSON. python scripts/validate_reviews.py.

@@ -1,0 +1,2 @@
+# Resolution records
+Append one JSON per decision: resolution_id, date, authority (human owner/authorized reviewer), base_commit, review_ids, decision (accepted/rejected/partial/unresolved), reasoning, evidence_ids, affected files, follow-up. Preserve minority opinions. No resolution yet.

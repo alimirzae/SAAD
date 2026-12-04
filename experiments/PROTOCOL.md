@@ -20,3 +20,6 @@ AUC source/target، pAUC و Ω از evaluator رسمی همان سال؛ Ω stri
 
 ## اصلاح مبتنی بر شواهد P01.1 (draft)
 E00 علاوه بر BEATs، کنترل frozen AST-PB (P002) با بودجه support برابر و quantile از توسعه مجاز؛ تنظیم منتشرشده در Track V یا تنظیم از پیش تعیین‌شده N. E04 فقط با same audio representation مقایسه شود. EV014: در evaluator 2026 AUC هر دامنه، normalهای همان دامنه مقابل کل anomalyهای section است؛ pAUC pooled؛ معیار مقاله Wu HMean AUC نه Ω. کانال نزدیک ابتدا، emulated/real و کانال دور در E07. هیچ checkpoint یا evaluator اجرا نشده.
+
+## P01.2 batch A refinement (draft)
+Compare plain cosine to local density with explicit K=1 fallback; global vs selected-layer control (EV016/020). Separate near-only and dual-channel NA-SSL (EV027–028). No test ROC selection (EV024); no hidden true class prompt oracle (EV025). Explanation after score is not H01 evidence.
