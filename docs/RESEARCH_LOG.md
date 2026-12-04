@@ -3,3 +3,6 @@
 طراحی P00 و بانک سرنخ‌ها؛ تلاش‌های خواندن GitHub با خطای داخلی؛ هیچ آزمایش یا ممیزی متن کامل تازه.
 ## 2026-12-04 — R001
 دسترسی خواندن/نوشتن main تأیید شد؛ فقط README و LICENSE وجود داشت. بسته SAAD-bootstrap باز و دوباره محلی بررسی شد: validate (۲۳ فایل ضروری، ۱۵ رکورد) و ۴ unittest موفق. ثبت نسخه متنی scaffold با حفظ LICENSE؛ هیچ داده/وزن/نتیجه تجربی یا متن خام گفتگو منتقل نمی‌شود. گام بعد تأیید commit و P01.1.
+
+## 2026-12-04 — R002 (P01.1 literature audit; not an experiment run)
+خواندن main و پنج منبع پایه از arXiv/ISCA/IEEE/ICLR/ar5iv/DCASE؛ 15 Evidence ID، 5 notes و taxonomy، screening و search log ثبت شد. در P005 PDF خطا داشت اما متن HTML کامل قابل دسترس بود؛ P003 اعداد از preprint؛ JCR هنوز ممیزی نشده. اصلاح پروتکل بر اساس EV003/014. P01.2 گام بعد. هیچ training انجام نشده. بررسی ساختار CSV و ارجاع شواهد قبل commit؛ CI هنوز اجرا نشده.

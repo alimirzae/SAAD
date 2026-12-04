@@ -1,1 +1,6 @@
 paper_id,stage,decision,reason,reviewer,date
+P001,P01.1,include,domain-shift review,AI-assisted; human review pending,2026-12-04
+P002,P01.1,include,direct ASD,AI-assisted; human review pending,2026-12-04
+P003,P01.1,include,direct ASD,AI-assisted; human review pending,2026-12-04
+P005,P01.1,include,adjacent vision; not direct ASD,AI-assisted; human review pending,2026-12-04
+P006,P01.1,include,official benchmark,AI-assisted; human review pending,2026-12-04

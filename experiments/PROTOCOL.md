@@ -17,3 +17,6 @@ sA=1-max cosine(z,z_i)؛ sT=cos(z,tA)-cos(z,tN). cross-fit روی normal query �
 AUC source/target، pAUC و Ω از evaluator رسمی همان سال؛ Ω strict K-shot هم‌فرمول نه امتیاز ارسال. FPR در آستانه پیش‌ثبت‌شده، AUPRC با شیوع، هزینه و پایداری. seeds 42,100,2026,777,999 مستقل نیستند؛ اختلاف زوجی سطح ماشین، CI خوشه‌ای با محدودیت n؛ معیار اصلی و حداقل اثر قبل اجرا ثبت شود.
 ## قوانین
 مجوز داده/مدل/metadata و استقلال فایل آزمون در قوانین رسمی همان دوره تأیید؛ پژوهش مستقل جدا از submission؛ هیچ عدد قبلی نتیجه پروژه محسوب نشود.
+
+## اصلاح مبتنی بر شواهد P01.1 (draft)
+E00 علاوه بر BEATs، کنترل frozen AST-PB (P002) با بودجه support برابر و quantile از توسعه مجاز؛ تنظیم منتشرشده در Track V یا تنظیم از پیش تعیین‌شده N. E04 فقط با same audio representation مقایسه شود. EV014: در evaluator 2026 AUC هر دامنه، normalهای همان دامنه مقابل کل anomalyهای section است؛ pAUC pooled؛ معیار مقاله Wu HMean AUC نه Ω. کانال نزدیک ابتدا، emulated/real و کانال دور در E07. هیچ checkpoint یا evaluator اجرا نشده.

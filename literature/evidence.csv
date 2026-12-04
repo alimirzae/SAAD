@@ -1,1 +1,16 @@
 evidence_id,paper_id,claim,page_section_table,metric,dataset_split,value,verification_date,notes
+EV001,P001,Domain mismatch: score distributions and thresholds,§2/Fig.1,,DCASE context,,2026-12-04,review; not a numerical experiment
+EV002,P001,Four DG strategies and limitations; local density normalization exists,§4.2/Table2; §5/Table3,,DCASE context,,2026-12-04,G03/G04 precedent
+EV003,P002,Frozen patch AST; validation uses normal and abnormal MIMII shots,§2–3/p3385; §4.1/p3386,,MIMII validation,,2026-12-04,Track V if reproducing tuning
+EV004,P002,AST-PB K=1/5/10 versus AE(all),Table 2/p3386,HMean AUC,MIMII,0.669/0.700/0.715 vs 0.720,2026-12-04,not Omega
+EV005,P002,AST-PB(10) vs AE(all),Table 3/p3387,SRC/TGT HMean AUC,DCASE2024 Dev,0.535/0.580 vs 0.650/0.503,2026-12-04,not Omega
+EV006,P002,AST-PB(10) vs AE(all),Table 4/p3387,SRC/TGT HMean AUC,DCASE2024 Eval,0.562/0.580 vs 0.715/0.506,2026-12-04,not Omega
+EV007,P003,FC LoRA group adapter and dual-level contrastive,§III-B–D; §IV-E,,DCASE2020–2024,,2026-12-04,audio scoring; preprint
+EV008,P003,BEATs pretrained vs random initialization,Table III/p9,Hmean All percent,DCASE2024 Dev+Eval,63.42 vs 58.84,2026-12-04,preprint; aggregate
+EV009,P003,Rank32 8-branch FC frozen vs full finetune,Table IV/p9,Hmean Dev/Eval/All percent,DCASE2024,63.67/66.69/65.15 vs 62.42/64.46/63.42,2026-12-04,preprint; not strict K
+EV010,P005,Object-agnostic prompts learned using auxiliary labeled anomalies and local masks,§3–4.1,,MVTec AD/VisA,,2026-12-04,vision; not Track N
+EV011,P005,AnomalyCLIP vs CLIP vs WinCLIP,Table 1,image AUROC/AP percent,MVTec AD,91.5/96.2 vs 74.1/87.6 vs 91.8/96.5,2026-12-04,vision; HTML version
+EV012,P006,Two-channel data; five emulated and two real dev types,Description/Dataset overview,,DCASE2026 Dev,5/2,2026-12-04,manifest names need reconciliation
+EV013,P006,Normal-only training counts per section,Development/additional/evaluation datasets,normal clips,DCASE2026,990 source; 10 target,2026-12-04,not strict K
+EV014,P006,Domain normal vs all anomalies; pooled pAUC; harmonic Omega,Evaluation/Metrics,pAUC max FPR,DCASE2026,0.1,2026-12-04,official evaluator required
+EV015,P006,Allowed resources and simulated anomalies; test independent,External resources/Task Setup,,DCASE2026,,2026-12-04,M2D checkpoint audit pending

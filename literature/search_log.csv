@@ -1,1 +1,6 @@
 search_id,date,database,query,filters,hits,export_path,notes
+S001,2026-12-04,arXiv,2503.10435,direct ID,1,,"P001 full text v3; hits=unique retained seed record, not total database results"
+S002,2026-12-04,ISCA Archive,wu25b_interspeech,direct record + PDF,1,,"P002 PDF pp3385–3387 checked; hits=unique retained seed record, not total database results"
+S003,2026-12-04,arXiv + IEEE Xplore,2508.12230; Exploring Self-Supervised Audio Models 3606200,direct ID + bibliographic lookup,1,,"P003 preprint tables; publisher DOI verified; hits=unique retained seed record, not total database results"
+S004,2026-12-04,ICLR proceedings + ar5iv,AnomalyCLIP object agnostic prompt learning ICLR 2024,known article lookup,1,,"P005 official abstract and full HTML; PDF access failed; hits=unique retained seed record, not total database results"
+S005,2026-12-04,DCASE official,2026 Task 2 official page,direct URL,1,,"P006 task text and rules; hits=unique retained seed record, not total database results"

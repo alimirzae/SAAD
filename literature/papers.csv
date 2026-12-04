@@ -1,10 +1,10 @@
 paper_id,candidate_title,year_claimed,source_locator,relation,stage,status,doi_verified,venue_verified,quartile_source_year_category,evidence_locator,note_path
-P001,Handling Domain Shifts for Anomalous Sound Detection: A Review of DCASE-Related Work,2025,https://arxiv.org/abs/2503.10435,review,P01.1,candidate,,,,,
-P002,Towards Few-Shot Training-Free Anomaly Sound Detection,2025,https://www.isca-archive.org/interspeech_2025/wu25b_interspeech.html,direct,P01.1,candidate,,,,,
-P003,Exploring Self-Supervised Audio Models for Generalized Anomalous Sound Detection,2025,https://arxiv.org/abs/2508.12230,direct,P01.1,candidate,,,,,
+P001,Handling Domain Shifts for Anomalous Sound Detection: A Review of DCASE-Related Work,2025,https://arxiv.org/abs/2503.10435,review,P01.1,full_text_reviewed,10.48550/arXiv.2503.10435,arXiv v3 (preprint),not assessed,EV001–EV002,literature/notes/P001.md
+P002,Towards Few-Shot Training-Free Anomaly Sound Detection,2025,https://www.isca-archive.org/interspeech_2025/wu25b_interspeech.html,direct,P01.1,full_text_reviewed,10.21437/Interspeech.2025-467,Interspeech 2025,N/A conference,EV003–EV006,literature/notes/P002.md
+P003,Exploring Self-Supervised Audio Models for Generalized Anomalous Sound Detection,2025,https://arxiv.org/abs/2508.12230,direct,P01.1,full_text_reviewed,10.1109/TASLPRO.2025.3606200,IEEE Transactions on Audio Speech and Language Processing,pending JCR/SJR verification,EV007–EV009,literature/notes/P003.md
 P004,Local Density-Based Anomaly Score Normalization for Domain Generalization,2025,https://doi.org/10.1109/TASLPRO.2025.3629236,direct,P01.2,candidate,,,,,
-P005,AnomalyCLIP: Object-agnostic Prompt Learning for Zero-shot Anomaly Detection,2024,https://arxiv.org/abs/2310.18961,adjacent vision,P01.1,candidate,,,,,
-P006,DCASE 2026 Task 2 official task description,2026,https://dcase.community/challenge2026/task-first-shot-unsupervised-anomalous-sound-detection-for-machine-condition-monitoring,benchmark,P01.1,candidate,,,,,
+P005,AnomalyCLIP: Object-agnostic Prompt Learning for Zero-shot Anomaly Detection,2024,https://arxiv.org/abs/2310.18961,adjacent vision,P01.1,full_text_reviewed,,ICLR 2024,N/A conference,EV010–EV011,literature/notes/P005.md
+P006,DCASE 2026 Task 2 official task description,2026,https://dcase.community/challenge2026/task-first-shot-unsupervised-anomalous-sound-detection-for-machine-condition-monitoring,benchmark,P01.1,full_text_reviewed,,Official DCASE task description,N/A benchmark,EV012–EV015,literature/notes/P006.md
 P007,Dynamic Training Strategies for Domain Generalization in Self-Supervised Anomaly Sound Detection,2026,https://eprints.gla.ac.uk/389562/,direct,P01.2,candidate,,,,,
 P008,What Really Matters in First-Shot Anomalous Sound Detection?,2026,https://dcase.community/workshop2026/proceedings,direct,P01.2,candidate,,,,,
 P009,Retrieval-Augmented Difference Captioning to Explain Unsupervised Anomalous Sound Detection,2025,,direct,P01.2,candidate,,,,,

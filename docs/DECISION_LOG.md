@@ -9,3 +9,7 @@
 | D006 | 2026-12-04 | ثبت scaffold در main پس از بررسی README/LICENSE | دسترسی push تأیید شد؛ حفظ LICENSE و منع اطلاعات محرمانه | working |
 
 working یعنی تصمیم کاری، نه تصویب رسمی دانشگاه.
+
+| D007 | 2026-12-04 | AST-PB به کنترل صوتی اضافه شود؛ Track V برای تنظیم با anomaly validation | EV003–006 | working |
+| D008 | 2026-12-04 | معیار DCASE2026 با normalهای دامنه مقابل anomalyهای مشترک و pAUC pooled | EV014 | working |
+| D009 | 2026-12-04 | انتقال AnomalyCLIP بدون داده ناهنجاری نیاز فرضیه مستقل است | EV010–011 | working |
