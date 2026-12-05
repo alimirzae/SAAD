@@ -25,3 +25,6 @@ P004/P007/P008/P009/P010/P012/P013: 6 partial-text + 1 publisher summary; EV016�
 
 ## P01.2 batch B / hourly workflow — 2026-12-04
 P011/P015/P016 partial text; P014/P017 metadata; P018/P019 candidates; EV030–038. Separate M2D general/projected outputs and related versions. GenRep frozen baseline, separate low-shot/shift. Hourly scheduled task created successfully. Continue first unmet gate until complete documented proposal draft; no automatic scientific approval, no invented results. No CI/training/external reviewer run in this batch.
+
+## P01.2 batch C — 2026-12-05
+Added P020–024 and EV039–047: CLAP-S negative transfer (adjacent fiber acoustic recognition), DAS text-derived drift (preprint), PAT mutual feedback (metadata), ReCLAP descriptive prompts, Paissan sparse-feature explanation (metadata). 24 registry sources, 22 notes, 47 evidence rows expected. 5 retained here; 3 partial, 2 metadata. P01.2 still open: no claim of 12–15 fully audited direct competitors; Q ranks and code/model provenance pending. Existing hourly automation verified active at one-hour cadence; no duplicate. No SAAD experiment or independent review in this batch.

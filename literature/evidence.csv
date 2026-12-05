@@ -37,3 +37,12 @@ EV035,P016,Frozen BEATs kNN; MemMixup and DN,§1–3,,DCASE2023 Eval,,2026-12-04
 EV036,P016,Official score and components,§3.2.2/Table1,Omega/SRC AUC/TGT AUC/pAUC percent,DCASE2023 Eval; 990+10,73.79/81.30/77.51/64.71,2026-12-04,not strict K
 EV037,P016,Label-free 4/16-shot AUC/pAUC,§3.4/Table4,AUC/pAUC percent,DCASE2020 Dev,62.07/53.77; 67.40/57.25,2026-12-04,separate low-shot protocol
 EV038,P017,Spectrogram and CLAP caption prompts for synthesis; latent anomalies,official DCASE2025 abstract,,DCASE2025,,2026-12-04,abstract only
+EV039,P020,Support retrieval plus audio-language classifier/adapter; labeled few-shot recognition,§II/Table I; §III-C/Fig.2,,fiber acoustic recognition,,2026-12-05,2–24-shot; not normal-only ASD
+EV040,P020,Adding zero-shot knowledge reduces average accuracy,§III-E/Table V,accuracy percent,five fiber acoustic sets,71.6→69.2 support; 76.4→75.7 adapter,2026-12-05,adjacent negative result; no SAAD experiment
+EV041,P021,Text-derived class-specific drift; 52 phrases and four templates,§3/Eq.3,,zero-shot audio classification,208 vectors per class,2026-12-05,preprint; not ASD
+EV042,P021,Baseline vs DAS at 0 and 6 dB,§4/Table 1,accuracy percent,UrbanSound8K synthetic mixture,54.80→59.15; 62.95→69.30,2026-12-05,not industrial ASD; beta sweep disclosed
+EV043,P021,Constant class bias does not change per-class ranking,§4.1,,FSD50K,,2026-12-05,analogous within-section AUROC constraint
+EV044,P022,Parameter-free prompt selection/weighting with audio and frame weighting with text,ACL Anthology abstract,,zero-shot audio classification,18 datasets; 6 ALMs,2026-12-05,metadata-level; full method pending
+EV045,P023,Descriptive training captions and label-specific inference prompt augmentation,abstract; §I/VI,,audio classification,,2026-12-05,not normal-only ASD
+EV046,P023,Prompt-count sensitivity,§VII/Table IV,reported aggregate score,ReCLAP ZSAC,48.56/52.22/49.37/47.24/44.35 (N=1..5),2026-12-05,metric aggregation/tuning pending
+EV047,P024,Sparse feature decomposition and metadata probes for semantic explanation,MERL publication abstract,,unsupervised ASD,,2026-12-05,full text and strict-K protocol pending

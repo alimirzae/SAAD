@@ -21,3 +21,6 @@ working یعنی تصمیم کاری، نه تصویب رسمی دانشگاه.
 | D013 | 2026-12-04 | hourly research until full documented proposal draft | user request | working |
 | D014 | 2026-12-04 | distinguish M2D 2024/25 and audio spaces | EV030–033 | working |
 | D015 | 2026-12-04 | GenRep frozen comparator, separate protocols | EV035–037 | working |
+
+| D016 | 2026-12-05 | Treat language as potentially harmful; include zero-text weight and machine-wise negative transfer | EV040 | working |
+| D017 | 2026-12-05 | Distinguish score ranking from fixed threshold calibration; distinguish query scoring vs healthy-reference construction | EV043–044 | working |

@@ -13,3 +13,6 @@ Six selected full-text sections/tables and one publisher summary; EV016–029. N
 
 ## 2026-12-04 — R004
 Targeted search; 3 partial-text reviews, 2 metadata notes, 2 candidates. EV030–038. GenRep alternate mirrors and P014 direct full text failed; no total hit counts or systematic-review claim. Hourly task enabled. Q/GenRep publisher DOI pending; P01.2 remains open. No experimental runs.
+
+## 2026-12-05 — R005
+P01.2 batch C, targeted search and citation-following for counterexamples. P020–024; EV039–047. Source links and locators in notes; 3 selected-text, 2 abstract records. Query hit totals unavailable. No GPU/data runs, no independent model review, no new Q verification. Structural row and ID checks before commit; Python/CI not run in this batch. Existing hourly automation confirmed active. Next: deepen direct competitor full-text audits P004/P007/P008/P009/P012/P013/P016/P017/P018/P024 and search strict normal-only audio-language detection counterexamples; no gate promotion.

@@ -15,3 +15,8 @@ S013,2026-12-04,web discovery,industrial anomalous sound detection CLAP text pro
 S014,2026-12-04,web discovery,anomalous sound detection audio language foundation model semantic prompt normal abnormal industrial sound 2026,targeted discovery,,,total hits unavailable
 S015,2026-12-04,arXiv and ISCA,2503.22104; 2406.02032; 2409.05035,primary selected text and PDF,,,P011/P015/P016; alternate GenRep mirrors unavailable
 S016,2026-12-04,publisher and DCASE official,problem-oriented ASD survey; CLAP anomaly score DCASE2025/2026,abstract / official results,,,P014 full text unavailable; P017 abstract only
+S017,2026-12-05,web discovery,industrial anomalous sound detection CLAP text prompt anomaly score zero shot few shot 2025 2026,targeted query,,,total hits unavailable; retained P021/P024
+S018,2026-12-05,web discovery,DCASE 2026 anomalous sound detection CLAP text prompt semantic anomaly score audio text,targeted query,,,total hits unavailable
+S019,2026-12-05,web discovery,DCASE 2025 CLAP text similarity anomaly detection prompt learning industrial acoustic,targeted query,,,total hits unavailable
+S020,2026-12-05,web discovery,anomaly detection CLAP normal sound prompt industrial anomaly audio text; anomalous sound detection text CLAP semantic score prompt,targeted counterexample search,,,total hits unavailable
+S021,2026-12-05,arXiv; ACL Anthology; university and MERL records,CLAP-S 2501.09877; PAT 2410.15062; ReCLAP 2409.09213; Drift-Augmented Scoring 2606.04844; Paissan TR2026-166,citation-following and primary lookup,5,,5 retained records; not total search hits; 3 partial text and 2 abstract

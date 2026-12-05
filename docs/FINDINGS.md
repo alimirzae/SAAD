@@ -30,3 +30,11 @@
 | F012 | M2D general/projected spaces differ; temporal resolution limitation | EV030–033 |
 | F013 | GenRep official-like and low-shot results are separate | EV035–037 |
 | F014 | Descriptor prompts and latent anomaly generation precedents | EV038 (abstract) |
+
+## P01.2 batch C
+| ID | Finding | Evidence |
+|---|---|---|
+| F015 | CLAP-S reports negative zero-shot transfer in fiber acoustic recognition | EV039–040 (adjacent) |
+| F016 | Text-derived nuisance correction and ranking constraints already studied | EV041–043 (preprint; adjacent) |
+| F017 | Audio-guided prompt/frame weighting and descriptive prompting have precedent | EV044–046 |
+| F018 | Semantic latent-feature explanation in industrial ASD has precedent | EV047 (abstract) |

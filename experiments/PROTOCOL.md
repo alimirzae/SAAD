@@ -23,3 +23,6 @@ E00 علاوه بر BEATs، کنترل frozen AST-PB (P002) با بودجه supp
 
 ## P01.2 batch A refinement (draft)
 Compare plain cosine to local density with explicit K=1 fallback; global vs selected-layer control (EV016/020). Separate near-only and dual-channel NA-SSL (EV027–028). No test ROC selection (EV024); no hidden true class prompt oracle (EV025). Explanation after score is not H01 evidence.
+
+## Batch C guardrails (draft)
+Add zero-text weight and negative-transfer diagnostics for H01 (EV040); compare scores with fixed offsets vs clip-dependent corrections (EV043), report within-section ranking separately from threshold calibration. Match prompt budgets and include numeric descriptors baseline (EV045–046). Query-conditioned scoring is distinct from query-conditioned normal reference; retain support-only reference contract; preregister any alternative separately. No tuning on evaluation machines.

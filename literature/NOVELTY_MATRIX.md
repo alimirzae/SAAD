@@ -12,3 +12,13 @@ P01.2 in progress: six partial text audits plus one publisher summary; 12–15 c
 
 ## Batch B
 EV030–033: distinguish general vs projected features and related 2024/25 M2D versions; 160ms limit is a testable hypothesis, not a proven gap. EV035–037: GenRep frozen audio comparator; 990+10 domain shift and DCASE2020 low-shot separate. EV038: descriptor prompts for synthesis and latent anomalies are prior art. EV034: survey taxonomy, abstract only. P01.2 gate remains open; complete competitor text, provenance, Q and broader search pending.
+
+## Batch C — counterevidence and adjacent methods (2026-12-05)
+| Claim | Prior evidence | Implication |
+|---|---|---|
+| Combining CLAP text scores and few-shot support is intrinsically beneficial | EV039–040 | supervised fiber recognition shows negative transfer; normal-only industrial ASD must test rather than assume benefit |
+| Text-derived noise directions are novel | EV041–043 | prior work; need anomaly preservation and strict support protocol |
+| Query-guided prompt/frame weighting is new | EV044 | prior PAT; distinguish scoring vs construction of healthy reference |
+| Acoustic descriptors as prompts are novel | EV045–046 | ReCLAP precedent; matched numerical descriptors and prompt budgets needed |
+| Semantic interpretation and latent counterfactuals in ASD are new | EV047 (abstract) | existing sparse-feature explanation; direct detection benefit remains distinct |
+Five retained sources: three partial text, two metadata. Not all direct competitors. P01.2 gate remains open; complete direct papers, Q rankings and broad search still required.

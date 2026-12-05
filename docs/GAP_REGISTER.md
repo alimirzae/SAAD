@@ -20,3 +20,6 @@ H03: descriptorهای support-only در متن نسبت به ویژگی عددی
 
 ## P01.2 batch A — provisional
 G01/G02 open: EV022–026 narrow to incremental decision value of text under strict normal-only K and context. G03 open: EV018–021/027–028 same-channel controls. G04 open: EV016–017 independent development calibration at K=1. Synthetic validation precedent EV029. See literature/NOVELTY_MATRIX.md; external reviewers can challenge claims in reviews/ without overwriting register. No final novelty decision.
+
+## P01.2 batch C
+G01/H01: EV040 is explicit adjacent counterevidence; require lambda=0 and report negative machine-wise effects. G02: EV044–046 narrows novelty beyond prompt selection or acoustic wording. G03: EV041–043 narrows novelty beyond text-derived noise directions; test anomaly preservation. G04: fixed offset per machine/section cannot improve within-section AUROC; evaluate ranking and independent threshold calibration separately. EV047 is a direct explanation competitor, not evidence for detection gain. All hypotheses open.

@@ -18,3 +18,8 @@ P016,P01.2,include,direct; partial_text_reviewed,AI-assisted; independent review
 P017,P01.2,include,direct; metadata_verified,AI-assisted; independent review pending,2026-12-04
 P018,P01.2,pending,direct; candidate,AI-assisted; independent review pending,2026-12-04
 P019,P01.3,pending,adjacent vision; candidate,AI-assisted; independent review pending,2026-12-04
+P020,P01.2,include,adjacent audio; partial_text_reviewed,AI-assisted; independent review pending,2026-12-05
+P021,P01.2,include,adjacent audio; partial_text_reviewed,AI-assisted; independent review pending,2026-12-05
+P022,P01.2,include,adjacent audio; metadata_verified,AI-assisted; independent review pending,2026-12-05
+P023,P01.2,include,adjacent audio; partial_text_reviewed,AI-assisted; independent review pending,2026-12-05
+P024,P01.2,include,direct; metadata_verified,AI-assisted; independent review pending,2026-12-05
