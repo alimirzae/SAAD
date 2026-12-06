@@ -55,3 +55,8 @@ EV053,P024,Feature interventions close ~75% of reconstructed distance vs under 4
 EV054,P025,CVAE and fixed GMM adapted with recreated real fault recordings from one machine; other two tested,§II-C; §III-A/B,,blast furnace screening facility,normal 60000s CVAE +60000s GMM; anomaly folds 120/220/60s,2026-12-06,source fault supervision Track X; not 1–10 normal clips
 EV055,P025,Regularized unsupervised vs few-shot fault adaptation,§III-C/D/Table I,AUPR/pAUROC/TPR@0.1% FPR,custom facility,23.0→64.0; 39.6→72.8; 9.4→60.6,2026-12-06,pAUROC max FPR 1%; ROC operating point not independent deployment threshold
 EV056,P026,Dual-modal prototype tuning with CLAP for few-shot classification,publisher indexed abstract,,audio classification,,2026-12-06,not ASD; full text inaccessible; DOI pending
+EV057,P027,Faulty training influence removed via blindspot unlearning in process detectors,publisher abstract/indexed excerpts,,TEP; WWTP,,2026-12-06,full text inaccessible; no acoustic evidence
+EV058,P028,Lifelong correction of labeled false predictions in zero-positive anomaly detection,ACM CCS proceedings abstract,,system anomaly detection,,2026-12-06,feedback labels; not strict normal-only
+EV059,P029,Noisy correspondence unlearning with hardest-negative semantics in CLIP,IEEE abstract,,vision-language,,2026-12-06,not audio
+EV060,P030,Semantic anchors for erasure of target concepts and synonyms,publisher abstract/indexed summary,,vision-language,,2026-12-06,not ASD
+EV061,P031,Sample and class unlearning in speech while retaining other capabilities,arXiv abstract,,speech,,2026-12-06,not ASD

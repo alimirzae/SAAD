@@ -25,3 +25,8 @@ P023,P01.2,include,adjacent audio; partial_text_reviewed,AI-assisted; independen
 P024,P01.2,include,direct; metadata_verified,AI-assisted; independent review pending,2026-12-05
 P025,P01.2,include,direct ASD; source fault adaptation; separate Track X,AI-assisted,2026-12-06
 P026,P01.2,include,adjacent classification; abstract only,AI-assisted,2026-12-06
+P027,P01.2,include,adjacent process fault detection; abstract-level only,AI-assisted; independent review pending,2026-12-06
+P028,P01.2,include,adjacent anomaly detection; abstract-level only,AI-assisted; independent review pending,2026-12-06
+P029,P01.2,include,adjacent vision-language; abstract-level only,AI-assisted; independent review pending,2026-12-06
+P030,P01.2,include,adjacent vision-language; abstract-level only,AI-assisted; independent review pending,2026-12-06
+P031,P01.2,include,adjacent speech; abstract-level only,AI-assisted; independent review pending,2026-12-06

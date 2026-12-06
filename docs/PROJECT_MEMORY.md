@@ -31,3 +31,6 @@ Added P020–024 and EV039–047: CLAP-S negative transfer (adjacent fiber acous
 
 ## P01.2 batch D — 2026-12-06
 P017 and P024 upgraded full-text review (remaining exact protocol/code caveats); P025 partial, P026 metadata. EV048–056. Journal rank audit separated old/new TASLP identity; no direct JCR. 26 registry records, 24 notes, 56 evidence expected. Existing automation observed paused; not re-enabled in this manual run. No model training, no independent review or CI. P01.2 gate still open; prioritize direct full-text audits and code provenance over adding adjacent papers.
+
+## 2026-12-06 — unlearning literature screen
+P027–031/EV057–061 added at abstract-level; adjacent areas only. No change to approved scope, stage gates or selected method. Public repository contains literature-level notes only; unpublished design details excluded. No new experiments or independent reviews.

@@ -25,3 +25,6 @@ Five retained sources: three partial text, two metadata. Not all direct competit
 
 ## Batch D — deeper primary-source audit
 EV048–050: synthetic fault samples actually train Kim's detector; text-to-audio generation distinct from direct score. EV051–053: Paissan's frequency-group sparse explanation preserves roughly baseline performance, not proof of semantic text benefit. EV054–055: low-FPR few-shot fault adaptation is prior art, but source recreated fault data and abundant normals make it Track X. EV056: dual-modal prototype tuning has adjacent classification precedent; full paper unavailable. Journal ranking audit recorded separately; P01.2 gate remains open.
+
+## Machine unlearning prior-art screen
+EV057–061: unlearning for fault detection, lifelong anomaly correction, noisy multimodal alignment, concept erasure and speech have prior art. No first-use claim warranted. Distinguish removal of known training influence from nuisance invariance and anomaly restoration. Direct normal-only acoustic evidence remains unverified. Full-text and counterexample search pending.

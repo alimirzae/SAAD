@@ -19,3 +19,6 @@ P01.2 batch C, targeted search and citation-following for counterexamples. P020�
 
 ## 2026-12-06 — R006
 Manual continuation from 22940047dcd17d99f658271da3a40721523173f4. Two primary PDF audits with visual tables; new P025/P026; EV048–056. P018 and P026 full publisher access failed. JCR direct access absent. Journal rank audit and low-FPR protocol guardrails. Automation paused observed; no schedule change. CSV widths checked for new rows; Python/CI not run. No experiment. Next P01.2 direct audits.
+
+## 2026-12-06 — R007
+Targeted machine-unlearning prior-art screen; five abstract-level sources and five evidence rows. SJR categories checked for two journals; JCR not verified. Anto full text inaccessible; further audit required. No gate promotion, model training, CI, or timer change. Public literature only.

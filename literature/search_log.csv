@@ -23,3 +23,5 @@ S021,2026-12-05,arXiv; ACL Anthology; university and MERL records,CLAP-S 2501.09
 S022,2026-12-06,DCASE; MERL primary PDF,Kim 86 t2; TR2026-166,full text; table/figure screenshot,2,,two retained existing records; total hits unavailable
 S023,2026-12-06,web discovery/arXiv/publisher,few shot industrial anomalous sound detection audio language CLAP text prompt anomaly score 2026 2025,counterexample search,2,,P025/P026 retained; P026 and ALPA full publisher page inaccessible
 S024,2026-12-06,SCImago and IEEE title list,IEEE TASLP / IEEE ACM TASLP / IEEE Access / Pattern Recognition Letters / Computer Speech and Language,journal rank audit,,,old/new ISSN mismatch not resolved; JCR category/year not verified
+S025,2026-12-06,web discovery / publisher / arXiv / conference proceedings,machine unlearning anomalous sound detection; adaptive fault detection machine unlearning; CLIP concept erasure; speech unlearning,targeted prior-art check,5,,5 retained references; total hits unavailable; abstract-level
+S026,2026-12-06,SCImago,Computers Chemical Engineering; Expert Systems with Applications 2025 quartile,journal identity/category,2,,SJR only; JCR not verified
