@@ -31,3 +31,5 @@ S029,2026-12-06,publisher/MDPI,acoustic bearing fault diagnosis physics based si
 S030,2026-12-06,DCASE official,2026 task2 external data resources,rules recheck,1,,P006 no duplicate record
 S031,2026-12-06,web/arXiv,temporal pooling training-free ASD; sub-band spectral matching; spectral temporal modulation machine ASD; ALPA,targeted direct competitor discovery,3,,three retained new records; total hits unavailable; ALPA full page inaccessible
 S032,2026-12-06,arXiv/IEEE/ISCA,2603.13749; 2603.04605; 2409.05319; Wu Interspeech 2025,selected primary sections and PDF screenshots,4,,four conclusion audits including one existing record; journal version Li inaccessible; pooling version mismatch flagged
+S033,2026-12-06,MERL/Glasgow/DCASE/arXiv,P004 P007 P008 P012 P016 direct source re-audit,methods; conclusion; PDF screenshots,4,,four successful re-audits; P008 PDF inaccessible; no new conclusion counted
+S034,2026-12-06,web/MDPI,few shot anomalous sound detection normal only model selection support prototype calibration 2026,direct primary publisher,1,,one new retained; total hits unavailable
