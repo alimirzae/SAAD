@@ -31,3 +31,13 @@ Four additional dedicated conclusion rows (three new references and one existing
 | [P016](notes/P016.md) | Frozen BEATs/MemMixup/DN | Table2 73.79 supervised upstream checkpoint; 73.63 alternative | §4 efficacy under shift/low-shot; no explicit future direction | Best-layer per machine and evaluation-layer comparisons make label-free model-selection claim uncertain; low-shot separate | EV085–086 |
 | [P041](notes/P041.md) | Multi-resolution Log-Mel/PCA and target cosine prototype | §4.4 K1 AUC .5448, K10 .6067; ToyTrain .3668 | §5 multiple/adaptive prototypes and broader pretrained models | 990 source normals remain; prototype quality not guarantee of discrimination; nonofficial HScore | EV087–088 |
 Fifteen dedicated rows total; five added in this batch (four existing sources, one new). GenRep preprint 2024 / ICASSP 2025 acceptance as author-reported. P008 official PDF unavailable in this run; not counted. No systematic review claim.
+
+## Batch H — five additional conclusion audits (2026-12-06)
+| Paper | Method | Result | Author conclusion/future work | Reviewer inference / limitation | Evidence |
+|---|---|---|---|---|---|
+| [P042](notes/P042.md) | Five proxy-task families; LP and MD | Expanded §7: no within-family association significant after correction | Broader industrial data, multitask, architectural controls | Proxy quality not validated selector; expanded revision ID pending; LP labels separate | EV089–091 |
+| [P043](notes/P043.md) | Eight-channel AE under digital overlap | Mixed AUC .709/.680; held-out unit .405/.483 | Real simultaneous recordings, different levels, alternative methods | Same-unit main protocol; ranking collapse distinct from threshold miscalibration | EV092–093 |
+| [P003](notes/P003.md) | SSL + LoRA/group adapter/DLCL | DLCL used for 2024 comparison | §VI advanced SSL and domain adaptation | Not strict K nor evidence for text | EV096 |
+| [P009](notes/P009.md) | CLAP audio score + RAG captions | Mean AUC 72.79 vs AE 73.51; fan explanation failure | §V partial explanation fidelity; no explicit future work | Text post-score; background confounds explanation | EV097 |
+| [P024](notes/P024.md) | Sparse representation and probes | Relative probe F1 declines with extreme sparsity | Other encoders/scorers and human-centered evaluation | Latent attribution not physical fault causal proof | EV098 |
+Twenty dedicated conclusion rows across direct and adjacent literature; not twenty fully audited direct competitors. P044/P045 metadata only; excluded from conclusion count.
