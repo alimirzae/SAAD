@@ -31,3 +31,6 @@ Read pinned HEAD 01c9a2baa09665fbaff744486c10581f01aecaf0, searched direct acous
 
 ## 2026-12-06 — R010 (P01.2 batch G)
 Pinned 16c46dd302470c6109f1fc2a2bc021fa0d46875b; reviewed MERL, Glasgow, DCASE NA-BEATs and GenRep PDFs with conclusion/table screenshots, Shi publisher HTML. P041/EV080–088, five conclusion rows. Literature commit ed0a5b7e2766c71ebc6912f736d45d22a0e5b4e9. P008 inaccessible; no new row. GenRep previous tuning caveat made explicit. New-row widths/duplicate IDs checked. Tool-call limit required two fast-forward commits. No full-project Python validation, CI, training or external review; hourly task observed active. No final gap or architecture; public literature only.
+
+## 2026-12-06 — R011 (P01.2 batch H)
+Pinned 0a4fbd3c88cce50d07b0be47163eddc7fa257d4d. Primary arXiv HTML/retrieved expanded body and MDPI sections; APSIPA p124 and MERL PDF index5 screenshots inspected. DBLP/author and publisher index P044/P045; full texts failed. P042 explicit revision URLs failed, discrepancy documented. Four registry additions and three existing re-audits; five conclusion rows, EV089–098. Literature commit cf46cca28ecbd5750fd96a76d968fc189d18f09a. New row widths and duplicate IDs checked. No full-project Python validation, CI, training or external review. No stage promotion.

@@ -37,3 +37,6 @@ working یعنی تصمیم کاری، نه تصویب رسمی دانشگاه.
 
 | D025 | 2026-12-06 | treat evaluation-best layer as oracle-like reference unless independent selection established; distinguish upstream supervised pretraining from downstream adaptation | EV085–086 | working |
 | D026 | 2026-12-06 | report machine/domain regression; do not equate loss of harmonics or noise with fault | EV080–084 | working |
+
+| D027 | 2026-12-06 | validate any surrogate selector independently; proxy-task quality, objective transfer, and downstream detection ranking distinct | EV089–091 | working |
+| D028 | 2026-12-06 | structured overlap and unseen physical-unit shift distinct; report ranking vs threshold failure | EV092–093 | working |

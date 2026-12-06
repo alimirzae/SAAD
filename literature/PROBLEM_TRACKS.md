@@ -13,3 +13,6 @@ T1 strengthened: EV075–076 selection by embedding properties still a question;
 
 ## Batch G
 T1: layer/backend choice from strict-K healthy support is a focused candidate question; EV085 raises evaluation-dependent selection concern, EV080/084 show tradeoffs. T3/T4: legitimate harmonic changes under domain shift (EV082); negative machine-wise adaptation (EV083) not proof of removed fault signal. T1/G02: EV087–088 require separating reference data budget from prototype membership, and testing inverse rankings. T2/T5 unchanged. Prioritize direct normal-only layer selection / score selection counterexample searches; no final ranking.
+
+## Batch H
+T1 remains a candidate but risk increased: proxy ranking is empirically unreliable (P042), direct adaptive prototype and feature-selection competitors P044/P045 require full text. T4 strengthened by P043's structured interference failure; no assumption denoising solves it. T5 negative examples P009 and P024; no evidence semantic labels improve score. T3/T2 retain previous caveats. Next: targeted search of unsupervised outlier/model selection, direct full-text P044/P045/Gen-ASD and recent direct conclusions. Twenty rows include adjacent sources; count direct competitors separately; do not pass P01.2 automatically.

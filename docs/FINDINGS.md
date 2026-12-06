@@ -73,3 +73,11 @@
 | F035 | NA-BEATs aggregate gain coexists with ToyCar regression | EV083–084 |
 | F036 | GenRep best-layer selection protocol concern; frozen upstream supervised checkpoint | EV085–086 |
 | F037 | TD-CPA target prototype can invert ranking; K target not total K | EV087–088 |
+
+## Batch H
+| ID | Finding | Evidence |
+|---|---|---|
+| F038 | Proxy quality does not consistently rank ASD; multiplicity-adjusted associations not significant in expanded text | EV089–091 |
+| F039 | Overlap degrades discrimination; unit-held-out collapse in AE study | EV092–093 |
+| F040 | Adaptive multi-prototype and automatic feature selection direct prior art; metadata only | EV094–095 |
+| F041 | LoRA/SSL future work generic; CLAP captions may describe interference; sparse probe fidelity degrades | EV096–098 |

@@ -37,3 +37,6 @@ BEAM/AdaBEAM (EV072–074) invalidates generic first subband memory/normal-score
 
 ## Batch G
 EV080–084: domain calibration, dynamic alignment and dual-channel denoising prior art; report regressions per machine/domain. EV082 directly challenges a generic periodicity-loss detector. EV085–086: layer choice requires independent audit; no claims based on best evaluation layer as deployment protocol. EV087–088: mean prototype and multi-resolution normal representations prior art; adaptive multiple prototypes explicitly proposed, not novelty alone. Candidate selection and reference stability questions open.
+
+## Batch H
+P042 tests proxy-task ranking and finds no robust association in expanded text; generic proxy/normality metric is not a validated selection mechanism. P043 quantifies structured overlapping-source interference; distinguish from unstructured noise and unseen-unit shift. P044/P045 directly predate broad adaptive prototype/feature selection claims, but inaccessible full text blocks detailed comparison. P009/P024 already address meaningful acoustic descriptions and sparse attribution; incremental detection utility remains unproven. EV089–098. No novelty established.

@@ -43,3 +43,6 @@ P038–040 plus P002 conclusion re-audit; EV072–079. Expected registry 40 sour
 
 ## Batch G — 2026-12-06
 P041 added; P004/P007/P012/P016 conclusions re-audited; EV080–088. Expected registry 41, notes39, evidence88, dedicated conclusion rows15. GenRep selection and upstream checkpoint caveats; legitimate healthy harmonic loss and machine-level negative transfer; TD-CPA K target not total K. P008 PDF inaccessible in this run. Hourly task observed active, unchanged. No training/CI/external review. Next audit normal-only layer selection, adaptive prototype (Jiang2025), direct conclusion rows P003/P009/P024 and Fan when accessible. P01.2 gate open.
+
+## Batch H — 2026-12-06
+P042–045 added (two primary-text selected-section audits; two metadata-only), P003/P009/P024 conclusion re-audits; EV089–098. Expected registry45, notes43, evidence98, dedicated conclusion rows20 (includes adjacent). P042 unversioned expanded body differs from v1, revision ID unresolved; cautious conclusion used with locator, no mixing. P044/P045 full text inaccessible; no fabricated results. P01.2 remains open; 20 conclusion rows not 20 fully audited direct papers. Next direct normal-only selector and model-selection counterexamples, obtain full texts, verify Q and code; then P02 comparative gap dossiers. No training/CI/external review. Public prior art only.
