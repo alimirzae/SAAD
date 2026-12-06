@@ -12,3 +12,12 @@ Author statements are paraphrases, not direct quotes. Separate reviewer inferenc
 
 ## Prioritization protocol
 For each candidate gap, record at least two independent direct or relevant adjacent evidence items, strongest counterexample, scope and label access, feasibility without new recording, benchmark compatibility, falsification and reviewer disagreement. Provisional ratings only, never novelty by count. Do not equate a future-work suggestion with proof of novelty. Keep source and inference separate.
+
+## Batch F — four direct conclusion audits (2026-12-06)
+| Paper | Method | Result | Author conclusion/future work | Reviewer inference / limitation | Evidence |
+|---|---|---|---|---|---|
+| [P038](notes/P038.md) | Band-specific memory and equalized retrieval, LDN, mean/max fusion | Table III BEATs 2023 Eval 70.8→73.1; 2024 Eval 60.0→62.6 | §VIII adaptive bands and machine-specific calibration; §IV conditional sensitivity bound | Uniform subband fusion already exists; cross-band consistency and K=1 reference scale need tests; no guarantee from normal variance alone | EV072–074 |
+| [P039](notes/P039.md) | RDP/GeM and frozen SSL | Table III BEATs 67.01→68.72; EAT 65.63→65.62 with RDP | §VI/p9 investigate embedding properties for principled pooling selection | Dev labels tune hyperparameters; distinguish normal-only selection and training-free. Version pin pending | EV075–076 |
+| [P040](notes/P040.md) | F-ratio filterbank, spectral/temporal modulation, normal AE | §VIII–IX temporal modulation useful for regular fan/pump/slider but not uniformly for valve | §IX improve filterbanks and detectors | F-ratio requires both classes, not strict normal-only. Test frequency structure from healthy-only and irregular machines | EV077–078 |
+| [P002](notes/P002.md) | AST patch-memory | §4.4 Fig3 two machine examples saturate beyond 10 shots | §5 representative support/patches and learned scoring | Sampling from extra healthy pool changes acquisition budget; within-support patch selection separate; prior tuning with anomalies EV003 | EV079 |
+Four additional dedicated conclusion rows (three new references and one existing); total ten. ALPA full text inaccessible; remains candidate, not counted. No systematic or novelty proof.

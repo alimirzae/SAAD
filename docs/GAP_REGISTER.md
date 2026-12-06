@@ -29,3 +29,6 @@ G01/G02: EV049/051/056 show generation, metadata explanation and labeled classif
 
 ## Batch E (candidate questions only)
 G01/G02 remain open; no architectural mandate. G04 strengthened by EV062–066 and EV069; separate ranking, selection, and threshold. G03 related to EV067–071, but physical simulation and order analysis prior art; no proof of airborne strict-K novelty. T1–T5 in literature/PROBLEM_TRACKS.md are literature tracks, not five modules. Gap ranking after broader conclusion audit.
+
+## Batch F
+T1/G04: normal-only selection of pooling/backend and independent K=1 calibration remain candidate questions. T3/G03: distinguish physical regularity from useful fault discrimination; EV077 shows label-dependent frequency importance and EV078 irregular-valve counterexample. EV074 formalizes why minimizing healthy-score variance alone is insufficient. Support sampling from an extra pool is a different acquisition protocol (EV079). No gap promoted.

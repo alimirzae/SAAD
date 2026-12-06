@@ -25,3 +25,6 @@ Targeted machine-unlearning prior-art screen; five abstract-level sources and fi
 
 ## 2026-12-06 — R008
 Problem-first batch E: source-specific method, result, conclusion, limitations, reviewer inference for P032–037. EV062–071. arXiv HTML paths failed but abs pages exposed text; MIMII-Agent official PDF page 163 visually checked. DCASE2026 external resource policy rechecked. 6 selected section audits (not 6 exhaustive full-text audits), no Q verification. Hourly task resumed and updated. CSV widths checked for evidence/matrix; Python/CI not executed. Next: conclusion audit Wu/Gen-ASD/ALPA/FTE-Net/psychoacoustics and direct competitor gaps; no stage promotion.
+
+## 2026-12-06 — R009 (P01.2 batch F)
+Read pinned HEAD 01c9a2baa09665fbaff744486c10581f01aecaf0, searched direct acoustic pooling/modulation competitors; primary HTML/PDF sections and screenshots checked. Added P038–040, re-audited P002; EV072–079, four dedicated conclusion rows. ALPA and IEEE full publisher page inaccessible; Li preprint used; pooling PDF versions differ and revision pending. New CSV row widths and duplicate IDs checked before tree; no Python/CI or experimental runs. Existing hourly task observed active. P01.2 gate not met; public prior art only.

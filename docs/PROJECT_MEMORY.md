@@ -37,3 +37,6 @@ P027–031/EV057–061 added at abstract-level; adjacent areas only. No change t
 
 ## 2026-12-06 — problem-first review, batch E
 User reaffirms original binary normal-only unseen-machine problem, no custom dataset, no fixed architecture. Physical bearing modeling is a literature track only. Added P032–037/EV062–071; 37 records/71 evidence expected. Six primary sources with selected methods/results/conclusion sections; direct P032–034, adjacent P035–037. Dedicated CONCLUSION_MATRIX and PROBLEM_TRACKS created. Existing hourly task reactivated, prompt updated; no duplicate. P01.2 still open; 20–30 close conclusion audits and 12–15 direct comparator gate not met. No training, independent LLM or CI. Public literature only.
+
+## Batch F — 2026-12-06
+P038–040 plus P002 conclusion re-audit; EV072–079. Expected registry 40 sources, 38 notes, 79 evidence rows, ten dedicated conclusion rows. BEAM subband prior art; RDP supervised development selection; Li F-ratio needs both classes despite healthy AE; Wu support selection and budget caveat. ALPA full text inaccessible; no promotion. Pooling PDF version discrepancy flagged. Hourly task observed active, unchanged. No training/CI/external review; P01.2 open. Next direct conclusion audits P004/P007/P008/P012/P016 and additional search for normal-only selection; no forced architecture.

@@ -56,3 +56,11 @@
 | F026 | Physical pseudo-fault training already exists in vibration | EV067–068 |
 | F027 | Healthy FPR transfer does not ensure sensitivity; speed uncertainty matters | EV069–070 |
 | F028 | Acoustic modality and field validation challenges explicit in review | EV071 |
+
+## Batch F
+| ID | Finding | Evidence |
+|---|---|---|
+| F029 | BEAM band-wise matching and conditional sensitivity proof prior art | EV072–074 |
+| F030 | RDP gain depends on encoder; dev labels tune pooling | EV075–076 |
+| F031 | F-ratio frontend needs healthy and anomaly classes despite normal-only AE | EV077–078 |
+| F032 | Wu explicitly proposes representative support/patches; saturation shown on two types | EV079 |

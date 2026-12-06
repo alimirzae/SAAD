@@ -31,3 +31,6 @@ EV057–061: unlearning for fault detection, lifelong anomaly correction, noisy 
 
 ## Batch E — conclusion-driven audit
 EV062–065: backend selection and normal calibration evidence bounded by proxy saturation, labeled veto and weak cross-year transfer. EV066: relative synthetic evaluation precedes SAAD but does not establish absolute validity. EV067–068: physical impulse synthesis is prior art in vibration. EV069–070: false-alarm control does not ensure detection transfer. EV071: airborne modality gap and physics/data fusion precedents. See CONCLUSION_MATRIX.md and PROBLEM_TRACKS.md. No gate promotion.
+
+## Batch F
+BEAM/AdaBEAM (EV072–074) invalidates generic first subband memory/normal-score variance reduction claims. RDP/GeM (EV075–076) establishes temporal weighting; supervised development tuning leaves strict N selection distinct. Li's modulation/filterbanks (EV077–078) invalidate first auditory or machine-specific modulation claims, but the F-ratio frontend needs anomaly labels. Wu explicitly suggests representative support and learned similarity-map scoring (EV079). Future-work suggestions do not establish novelty. No selected architecture.

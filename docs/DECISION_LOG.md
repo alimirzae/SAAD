@@ -31,3 +31,6 @@ working یعنی تصمیم کاری، نه تصویب رسمی دانشگاه.
 | D020 | 2026-12-06 | problem-first review; preserve binary normal-only unseen-machine scope and no bespoke dataset | user direction | working |
 | D021 | 2026-12-06 | distinguish author future work and reviewer inference; 20–30 recent conclusion audits | user direction | working |
 | D022 | 2026-12-06 | physical fault literature optional; no claim impulse synthesis or dual-mic noise removal is novel | EV067–071 | working |
+
+| D023 | 2026-12-06 | distinguish normal-only detector from full pipeline label access, including frontend design and hyperparameter tuning | EV075/EV077 | working |
+| D024 | 2026-12-06 | distinguish within-K support/patch compression from selecting K out of extra recordings | EV079 | working |
