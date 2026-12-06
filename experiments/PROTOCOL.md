@@ -26,3 +26,6 @@ Compare plain cosine to local density with explicit K=1 fallback; global vs sele
 
 ## Batch C guardrails (draft)
 Add zero-text weight and negative-transfer diagnostics for H01 (EV040); compare scores with fixed offsets vs clip-dependent corrections (EV043), report within-section ranking separately from threshold calibration. Match prompt budgets and include numeric descriptors baseline (EV045–046). Query-conditioned scoring is distinct from query-conditioned normal reference; retain support-only reference contract; preregister any alternative separately. No tuning on evaluation machines.
+
+## Batch D draft guardrails
+Report low-FPR ranking (pAUC at .01 and TPR@.01/.001 only where normal test counts support resolution) separately from DCASE official pAUC at .1. Threshold chosen only with independent calibration, not test ROC. At FPR 0.001, one false alarm corresponds to 1000 independent negatives; correlated audio clips reduce effective count. Label Track X separately for synthetic or real auxiliary faults. Latent interventions measure representation fidelity, not physical causality.

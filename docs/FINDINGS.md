@@ -38,3 +38,11 @@
 | F016 | Text-derived nuisance correction and ranking constraints already studied | EV041–043 (preprint; adjacent) |
 | F017 | Audio-guided prompt/frame weighting and descriptive prompting have precedent | EV044–046 |
 | F018 | Semantic latent-feature explanation in industrial ASD has precedent | EV047 (abstract) |
+
+## P01.2 batch D
+| ID | Finding | Evidence |
+|---|---|---|
+| F019 | Kim's synthesized anomalies are used in detector training rather than solely validation | EV048–050 |
+| F020 | Sparse latent explanations can approximate raw BEATs detection; no direct text-based improvement | EV051–053 |
+| F021 | Low-FPR fault-adaptation gain uses source recreated faults and extensive normal data | EV054–055 |
+| F022 | Dual-modal prototype tuning has adjacent classification precedent | EV056 (metadata) |

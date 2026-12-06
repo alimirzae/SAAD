@@ -22,3 +22,6 @@ EV030–033: distinguish general vs projected features and related 2024/25 M2D v
 | Acoustic descriptors as prompts are novel | EV045–046 | ReCLAP precedent; matched numerical descriptors and prompt budgets needed |
 | Semantic interpretation and latent counterfactuals in ASD are new | EV047 (abstract) | existing sparse-feature explanation; direct detection benefit remains distinct |
 Five retained sources: three partial text, two metadata. Not all direct competitors. P01.2 gate remains open; complete direct papers, Q rankings and broad search still required.
+
+## Batch D — deeper primary-source audit
+EV048–050: synthetic fault samples actually train Kim's detector; text-to-audio generation distinct from direct score. EV051–053: Paissan's frequency-group sparse explanation preserves roughly baseline performance, not proof of semantic text benefit. EV054–055: low-FPR few-shot fault adaptation is prior art, but source recreated fault data and abundant normals make it Track X. EV056: dual-modal prototype tuning has adjacent classification precedent; full paper unavailable. Journal ranking audit recorded separately; P01.2 gate remains open.

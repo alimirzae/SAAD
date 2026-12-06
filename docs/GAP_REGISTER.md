@@ -23,3 +23,6 @@ G01/G02 open: EV022–026 narrow to incremental decision value of text under str
 
 ## P01.2 batch C
 G01/H01: EV040 is explicit adjacent counterevidence; require lambda=0 and report negative machine-wise effects. G02: EV044–046 narrows novelty beyond prompt selection or acoustic wording. G03: EV041–043 narrows novelty beyond text-derived noise directions; test anomaly preservation. G04: fixed offset per machine/section cannot improve within-section AUROC; evaluate ranking and independent threshold calibration separately. EV047 is a direct explanation competitor, not evidence for detection gain. All hypotheses open.
+
+## Batch D
+G01/G02: EV049/051/056 show generation, metadata explanation and labeled classification precedents; direct same-space audio-text detection under strict normal-only still open, not proven novel. G03/G04: EV054–055 separate fault-supervised adaptation and low-FPR ranking from independent threshold. No new final gap accepted.

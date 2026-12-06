@@ -28,3 +28,6 @@ P011/P015/P016 partial text; P014/P017 metadata; P018/P019 candidates; EV030–0
 
 ## P01.2 batch C — 2026-12-05
 Added P020–024 and EV039–047: CLAP-S negative transfer (adjacent fiber acoustic recognition), DAS text-derived drift (preprint), PAT mutual feedback (metadata), ReCLAP descriptive prompts, Paissan sparse-feature explanation (metadata). 24 registry sources, 22 notes, 47 evidence rows expected. 5 retained here; 3 partial, 2 metadata. P01.2 still open: no claim of 12–15 fully audited direct competitors; Q ranks and code/model provenance pending. Existing hourly automation verified active at one-hour cadence; no duplicate. No SAAD experiment or independent review in this batch.
+
+## P01.2 batch D — 2026-12-06
+P017 and P024 upgraded full-text review (remaining exact protocol/code caveats); P025 partial, P026 metadata. EV048–056. Journal rank audit separated old/new TASLP identity; no direct JCR. 26 registry records, 24 notes, 56 evidence expected. Existing automation observed paused; not re-enabled in this manual run. No model training, no independent review or CI. P01.2 gate still open; prioritize direct full-text audits and code provenance over adding adjacent papers.

@@ -24,3 +24,6 @@ working یعنی تصمیم کاری، نه تصویب رسمی دانشگاه.
 
 | D016 | 2026-12-05 | Treat language as potentially harmful; include zero-text weight and machine-wise negative transfer | EV040 | working |
 | D017 | 2026-12-05 | Distinguish score ranking from fixed threshold calibration; distinguish query scoring vs healthy-reference construction | EV043–044 | working |
+
+| D018 | 2026-12-06 | distinguish low-FPR ranking from independently calibrated alarm threshold and track X fault adaptation | EV054–055 | working |
+| D019 | 2026-12-06 | journal Q identity/category/year must match; no JCR inferred from SJR | journal rank audit | working |
