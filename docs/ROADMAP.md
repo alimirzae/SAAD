@@ -5,7 +5,7 @@
 |---|---|---|---|
 | P00 | طراحی زیرساخت | حافظه، قوانین، ساختار، تست | accepted — commit و tree تأیید؛ تست محلی پایه گزارش شده، CI اجرا نشده |
 | P01.1 | ۵ منبع پایه | جست‌وجو، خلاصه مستند، taxonomy | accepted — ممیزی اولیه ۵ منبع و ۱۵ شاهد؛ تأیید انسانی و جزئیات نشر بعداً |
-| P01.2 | ۱۲–۱۵ رقیب نزدیک | متن کامل و Novelty Matrix | in_progress — batch D: two primary full-text upgrades, two new records, rank audit; direct competitor gate not met |
+| P01.2 | ۱۲–۱۵ رقیب نزدیک | متن کامل و Novelty Matrix | in_progress — batch E: six recent conclusion audits; direct competitor gate not met |
 | P01.3 | حدود ۴۰–۵۰ منبع | screening، snowballing، رتبه مجلات | planned |
 | P02 | کشف و اعتبارسنجی گپ | سه پرونده شکاف، شاهد مخالف، آزمایش ابطال | planned |
 | P03 | داده و پروتکل | manifest، split، مجوز، وزن، پیش‌ثبت | planned |
@@ -16,6 +16,8 @@
 | P08 | پروپوزال | مسئله، پیشینه، روش، زمان‌بندی | planned |
 | P09 | انتشار | مقاله، کد و artifact مجاز، DCASE اختیاری | planned |
 
-P08 می‌تواند بعد از P02 و شواهد اولیه P04 پیش‌نویس شود. P07 تکمیل رساله است نه پیش‌شرط همیشگی تصویب. زمان‌بندی پس از ممیزی داده؛ تایمر ساعتی در 2026-12-06 متوقف مشاهده شد؛ ادامه دستی.
+P08 می‌تواند بعد از P02 و شواهد اولیه P04 پیش‌نویس شود. P07 تکمیل رساله است نه پیش‌شرط همیشگی تصویب. زمان‌بندی پس از ممیزی داده؛ تایمر ساعتی در 2026-12-06 مجدداً فعال شد.
 
 Review workspace added; no external reviewer run yet.
+
+Problem-first subtask: 20–30 recent close paper conclusions; six audited in dedicated matrix. No final gap or architecture selected.

@@ -60,3 +60,13 @@ EV058,P028,Lifelong correction of labeled false predictions in zero-positive ano
 EV059,P029,Noisy correspondence unlearning with hardest-negative semantics in CLIP,IEEE abstract,,vision-language,,2026-12-06,not audio
 EV060,P030,Semantic anchors for erasure of target concepts and synonyms,publisher abstract/indexed summary,,vision-language,,2026-12-06,not ASD
 EV061,P031,Sample and class unlearning in speech while retaining other capabilities,arXiv abstract,,speech,,2026-12-06,not ASD
+EV062,P032,Backend vs pooling target AUC range,Table 2,mean range in percentage points,DCASE2023 Dev 7 types,13.75 vs 3.23,2026-12-06,single frozen backbone
+EV063,P032,Far proxy selection saturates; z-min not uniformly superior,§3.4/Table 4,HMean target AUC percent,DCASE2023/2025 Dev (7/2 types),selector 57.24/35.51; z-min 63.32/59.01; best fixed 63.29/60.96,2026-12-06,not strict K; near proxies author future work
+EV064,P033,Quantile calibration and balance selector uses development-label veto,§IV/VI-C Table I,Omega percent,DCASE2025 Eval,55.83→59.34,2026-12-06,retrospective; Track V; no consistent selection benefit 2023/24
+EV065,P033,FPR under session shift exceeds nominal; 10 reference tail resolution,§VII–VIII,FPR,train-test shift,~.21 vs .10; 1/11,2026-12-06,calibration distinct from ranking; author suggestions conformal
+EV066,P034,Contextual transformation supports relative evaluation not absolute calibration,§4.2–4.4/Tables 2–4; §5/p163,MSE AUC,five machine types,bearing synthetic .85 real .57; fan .92/.90,2026-12-06,900 normal per type; not strict K
+EV067,P035,Periodic impulse resonance synthesis with known bearing geometry/speed,§3.1/Eqs7–13,,vibration,,2026-12-06,synthetic labeled fault classes used in training
+EV068,P035,Accuracy on two vibration datasets; author future directions,§4.1/4.2 Figs5/9; §5,accuracy percent,Paderborn/drivetrain simulator,92.50/92.84,2026-12-06,not airborne sound; noise robustness pending
+EV069,P036,Calibration and diagnostic sensitivity diverge under external transfer,§6/abstract,FPR percent,Paderborn recording/UORED bearing-state,7.08 (condition 17.5); external 5 (1/20),2026-12-06,different aggregation; poor sensitivity
+EV070,P036,Speed uncertainty and proposed refinements,§6,nominal-estimated speed discrepancy percent,UORED external,1.94,2026-12-06,plausible unconfirmed explanation; not strict K
+EV071,P037,Modality mismatch and field validation limitations; physical alignment future directions,§6–7,,bearing diagnosis review,,2026-12-06,not original experiment

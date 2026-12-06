@@ -46,3 +46,13 @@
 | F020 | Sparse latent explanations can approximate raw BEATs detection; no direct text-based improvement | EV051–053 |
 | F021 | Low-FPR fault-adaptation gain uses source recreated faults and extensive normal data | EV054–055 |
 | F022 | Dual-modal prototype tuning has adjacent classification precedent | EV056 (metadata) |
+
+## Batch E
+| ID | Finding | Evidence |
+|---|---|---|
+| F023 | Far-manifold proxy selection saturates; minimum fusion not uniformly best | EV062–063 |
+| F024 | Normal-score equalization needs viability guard; tail calibration unreliable under shift | EV064–065 |
+| F025 | Context-aware synthetic audio can preserve relative difficulty; absolute AUC differs | EV066 |
+| F026 | Physical pseudo-fault training already exists in vibration | EV067–068 |
+| F027 | Healthy FPR transfer does not ensure sensitivity; speed uncertainty matters | EV069–070 |
+| F028 | Acoustic modality and field validation challenges explicit in review | EV071 |

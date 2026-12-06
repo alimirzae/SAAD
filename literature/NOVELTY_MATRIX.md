@@ -28,3 +28,6 @@ EV048–050: synthetic fault samples actually train Kim's detector; text-to-audi
 
 ## Machine unlearning prior-art screen
 EV057–061: unlearning for fault detection, lifelong anomaly correction, noisy multimodal alignment, concept erasure and speech have prior art. No first-use claim warranted. Distinguish removal of known training influence from nuisance invariance and anomaly restoration. Direct normal-only acoustic evidence remains unverified. Full-text and counterexample search pending.
+
+## Batch E — conclusion-driven audit
+EV062–065: backend selection and normal calibration evidence bounded by proxy saturation, labeled veto and weak cross-year transfer. EV066: relative synthetic evaluation precedes SAAD but does not establish absolute validity. EV067–068: physical impulse synthesis is prior art in vibration. EV069–070: false-alarm control does not ensure detection transfer. EV071: airborne modality gap and physics/data fusion precedents. See CONCLUSION_MATRIX.md and PROBLEM_TRACKS.md. No gate promotion.

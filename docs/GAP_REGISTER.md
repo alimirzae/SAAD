@@ -26,3 +26,6 @@ G01/H01: EV040 is explicit adjacent counterevidence; require lambda=0 and report
 
 ## Batch D
 G01/G02: EV049/051/056 show generation, metadata explanation and labeled classification precedents; direct same-space audio-text detection under strict normal-only still open, not proven novel. G03/G04: EV054–055 separate fault-supervised adaptation and low-FPR ranking from independent threshold. No new final gap accepted.
+
+## Batch E (candidate questions only)
+G01/G02 remain open; no architectural mandate. G04 strengthened by EV062–066 and EV069; separate ranking, selection, and threshold. G03 related to EV067–071, but physical simulation and order analysis prior art; no proof of airborne strict-K novelty. T1–T5 in literature/PROBLEM_TRACKS.md are literature tracks, not five modules. Gap ranking after broader conclusion audit.

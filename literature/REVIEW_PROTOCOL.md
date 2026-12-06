@@ -10,3 +10,6 @@ RQ-L1: روش‌های normal-only few-shot ASD برای ماشین ناشناخ
 ASD صنعتی با روش و شواهد؛ روش‌های تصویر/ارتعاش یا عمومی در دسته مجاور جدا؛ نوع نشر مشخص. fault classification، speech/medical نامرتبط و duplicate حذف با دلیل. preprint/ژورنال یک خانواده.
 ## اجرا
 تاریخ/query/شمارش در search_log، غربال screening، متن کامل و شاهد در notes/evidence، ارجاع پیشین/پسین، محدودیت نویسنده جدا از نقد، نتیجه با dataset/split/metric/table، JCR/SJR با سال و دسته، ماتریس شکاف و شاهد مخالف. هدف ۵ سپس ۱۲–۱۵ و ۴۰–۵۰؛ توقف با پوشش و اشباع، نه تعداد صرف. PRISMA/PRISMA-S اگر ادعای مرور نظام‌مند شود.
+
+## 2026-12-06 problem-first refinement
+Audit Conclusion/Discussion/Limitations/Future Work of 20–30 recent close papers first; explicitly separate author statements, results and reviewer inferences with locators. Continue broader 40–50 source review and direct-competitor gate. Prioritize feasibility without bespoke recordings. Include negative evidence and non-acoustic prior art with modality labels. Do not fix architecture before gap selection.

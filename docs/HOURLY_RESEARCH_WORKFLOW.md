@@ -1,2 +1,5 @@
 # Hourly research workflow
 Enabled 2026-12-04. Each run inspect HEAD, AGENTS, memory, acceptance, review submissions and registers; work first unmet gate; verify primary sources and counterevidence; update notes/evidence/matrices/log; run validators when feasible; atomic fast-forward commit and re-read SHA; report progress and blockers. Public repo: no restricted PDFs, secrets or confidential unpublished specifics. Draft proposal from evidence and feasible design even if thesis-wide experiments pending; separate actual results from plans. Deliver manuscripts/PROPOSAL_FA.md, English title/abstract, bibliography, quality checklist and RTL DOCX if feasible. Stop schedule after full draft, not automatic human approval. Independent LLM opinions only if actually submitted.
+
+## 2026-12-06 resumed
+Existing hourly task re-enabled; prompt updated to problem-first 20–30 recent conclusion audits, five optional literature tracks, no custom dataset, original binary strict-K scope. Preserve prior evidence and append-only reviews; choose method after gap evidence. No duplicate schedule. See literature/CONCLUSION_MATRIX.md.

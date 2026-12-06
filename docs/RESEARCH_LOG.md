@@ -22,3 +22,6 @@ Manual continuation from 22940047dcd17d99f658271da3a40721523173f4. Two primary P
 
 ## 2026-12-06 — R007
 Targeted machine-unlearning prior-art screen; five abstract-level sources and five evidence rows. SJR categories checked for two journals; JCR not verified. Anto full text inaccessible; further audit required. No gate promotion, model training, CI, or timer change. Public literature only.
+
+## 2026-12-06 — R008
+Problem-first batch E: source-specific method, result, conclusion, limitations, reviewer inference for P032–037. EV062–071. arXiv HTML paths failed but abs pages exposed text; MIMII-Agent official PDF page 163 visually checked. DCASE2026 external resource policy rechecked. 6 selected section audits (not 6 exhaustive full-text audits), no Q verification. Hourly task resumed and updated. CSV widths checked for evidence/matrix; Python/CI not executed. Next: conclusion audit Wu/Gen-ASD/ALPA/FTE-Net/psychoacoustics and direct competitor gaps; no stage promotion.

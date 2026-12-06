@@ -13,3 +13,5 @@
 - P09: سیاست نشر، قوانین همان سال، کد و artifact مجاز، گزارش بی‌گزینش.
 
 - Review governance: unique ID, pinned SHA, model/role/independence, evidence or stated limits, recommendation, separate opinion vs findings, preserve disagreement. Structural validation only; human scientific acceptance. No independent reviewer status must be explicit.
+
+- Conclusion matrix: 20–30 close recent sources with source-specific conclusion/limitation locator; inaccessible sources separately labeled, not counted as reviewed conclusions. Separate author future work, reviewer gap and counterevidence; candidate gap not proof of novelty.

@@ -25,3 +25,7 @@ S023,2026-12-06,web discovery/arXiv/publisher,few shot industrial anomalous soun
 S024,2026-12-06,SCImago and IEEE title list,IEEE TASLP / IEEE ACM TASLP / IEEE Access / Pattern Recognition Letters / Computer Speech and Language,journal rank audit,,,old/new ISSN mismatch not resolved; JCR category/year not verified
 S025,2026-12-06,web discovery / publisher / arXiv / conference proceedings,machine unlearning anomalous sound detection; adaptive fault detection machine unlearning; CLIP concept erasure; speech unlearning,targeted prior-art check,5,,5 retained references; total hits unavailable; abstract-level
 S026,2026-12-06,SCImago,Computers Chemical Engineering; Expert Systems with Applications 2025 quartile,journal identity/category,2,,SJR only; JCR not verified
+S027,2026-12-06,arXiv,2606.19269; 2607.04526,known ID; HTML route failed; abstract record contains full text,2,,2 retained; total hits unavailable
+S028,2026-12-06,arXiv/DCASE,MIMII-Agent Purohit synthetic anomalous sound signal processing 2025 paper conclusion,primary text plus PDF p3 screenshot,1,,1 retained; total hits unavailable
+S029,2026-12-06,publisher/MDPI,acoustic bearing fault diagnosis physics based simulation airborne sound bearing defects 2025 2026 limitations review,targeted discovery and primary text,3,,3 retained; total hits unavailable
+S030,2026-12-06,DCASE official,2026 task2 external data resources,rules recheck,1,,P006 no duplicate record

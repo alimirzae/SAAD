@@ -34,3 +34,6 @@ P017 and P024 upgraded full-text review (remaining exact protocol/code caveats);
 
 ## 2026-12-06 — unlearning literature screen
 P027–031/EV057–061 added at abstract-level; adjacent areas only. No change to approved scope, stage gates or selected method. Public repository contains literature-level notes only; unpublished design details excluded. No new experiments or independent reviews.
+
+## 2026-12-06 — problem-first review, batch E
+User reaffirms original binary normal-only unseen-machine problem, no custom dataset, no fixed architecture. Physical bearing modeling is a literature track only. Added P032–037/EV062–071; 37 records/71 evidence expected. Six primary sources with selected methods/results/conclusion sections; direct P032–034, adjacent P035–037. Dedicated CONCLUSION_MATRIX and PROBLEM_TRACKS created. Existing hourly task reactivated, prompt updated; no duplicate. P01.2 still open; 20–30 close conclusion audits and 12–15 direct comparator gate not met. No training, independent LLM or CI. Public literature only.

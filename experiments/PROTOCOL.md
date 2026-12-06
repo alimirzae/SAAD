@@ -29,3 +29,6 @@ Add zero-text weight and negative-transfer diagnostics for H01 (EV040); compare 
 
 ## Batch D draft guardrails
 Report low-FPR ranking (pAUC at .01 and TPR@.01/.001 only where normal test counts support resolution) separately from DCASE official pAUC at .1. Threshold chosen only with independent calibration, not test ROC. At FPR 0.001, one false alarm corresponds to 1000 independent negatives; correlated audio clips reduce effective count. Label Track X separately for synthetic or real auxiliary faults. Latent interventions measure representation fidelity, not physical causality.
+
+## DCASE 2026 official resource rule rechecked 2026-12-06
+https://dcase.community/challenge2026/task-first-shot-unsupervised-anomalous-sound-detection-for-machine-condition-monitoring#external-data-resources — rules 1–6: no dev/eval test training; ToyADMOS/ToyADMOS2/MIMII/MIMII DUE/MIMII DG and all DCASE2020–25 Task2 data barred; allowed list locked 1 June 2026. Reading historical papers is not importing data. Historical independent research separate from official challenge. A fixed monotone mapping/threshold cannot change within-section ROC ranking; domain-specific mapping may change pooled ranking. No claim of legal provenance for generator yet.

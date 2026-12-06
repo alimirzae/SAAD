@@ -27,3 +27,7 @@ working یعنی تصمیم کاری، نه تصویب رسمی دانشگاه.
 
 | D018 | 2026-12-06 | distinguish low-FPR ranking from independently calibrated alarm threshold and track X fault adaptation | EV054–055 | working |
 | D019 | 2026-12-06 | journal Q identity/category/year must match; no JCR inferred from SJR | journal rank audit | working |
+
+| D020 | 2026-12-06 | problem-first review; preserve binary normal-only unseen-machine scope and no bespoke dataset | user direction | working |
+| D021 | 2026-12-06 | distinguish author future work and reviewer inference; 20–30 recent conclusion audits | user direction | working |
+| D022 | 2026-12-06 | physical fault literature optional; no claim impulse synthesis or dual-mic noise removal is novel | EV067–071 | working |
