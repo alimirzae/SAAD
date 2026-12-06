@@ -28,3 +28,6 @@ Problem-first batch E: source-specific method, result, conclusion, limitations, 
 
 ## 2026-12-06 — R009 (P01.2 batch F)
 Read pinned HEAD 01c9a2baa09665fbaff744486c10581f01aecaf0, searched direct acoustic pooling/modulation competitors; primary HTML/PDF sections and screenshots checked. Added P038–040, re-audited P002; EV072–079, four dedicated conclusion rows. ALPA and IEEE full publisher page inaccessible; Li preprint used; pooling PDF versions differ and revision pending. New CSV row widths and duplicate IDs checked before tree; no Python/CI or experimental runs. Existing hourly task observed active. P01.2 gate not met; public prior art only.
+
+## 2026-12-06 — R010 (P01.2 batch G)
+Pinned 16c46dd302470c6109f1fc2a2bc021fa0d46875b; reviewed MERL, Glasgow, DCASE NA-BEATs and GenRep PDFs with conclusion/table screenshots, Shi publisher HTML. P041/EV080–088, five conclusion rows. Literature commit ed0a5b7e2766c71ebc6912f736d45d22a0e5b4e9. P008 inaccessible; no new row. GenRep previous tuning caveat made explicit. New-row widths/duplicate IDs checked. Tool-call limit required two fast-forward commits. No full-project Python validation, CI, training or external review; hourly task observed active. No final gap or architecture; public literature only.

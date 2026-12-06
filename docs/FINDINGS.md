@@ -64,3 +64,12 @@
 | F030 | RDP gain depends on encoder; dev labels tune pooling | EV075–076 |
 | F031 | F-ratio frontend needs healthy and anomaly classes despite normal-only AE | EV077–078 |
 | F032 | Wu explicitly proposes representative support/patches; saturation shown on two types | EV079 |
+
+## Batch G
+| ID | Finding | Evidence |
+|---|---|---|
+| F033 | Local density normalization shifts source-target tradeoff; exceptions exist | EV080–081 |
+| F034 | Healthy domain shift can erase harmonic structure; dynamic mixing prior art | EV082 |
+| F035 | NA-BEATs aggregate gain coexists with ToyCar regression | EV083–084 |
+| F036 | GenRep best-layer selection protocol concern; frozen upstream supervised checkpoint | EV085–086 |
+| F037 | TD-CPA target prototype can invert ranking; K target not total K | EV087–088 |

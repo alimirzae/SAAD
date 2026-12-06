@@ -32,3 +32,6 @@ G01/G02 remain open; no architectural mandate. G04 strengthened by EV062–066 a
 
 ## Batch F
 T1/G04: normal-only selection of pooling/backend and independent K=1 calibration remain candidate questions. T3/G03: distinguish physical regularity from useful fault discrimination; EV077 shows label-dependent frequency importance and EV078 irregular-valve counterexample. EV074 formalizes why minimizing healthy-score variance alone is insufficient. Support sampling from an extra pool is a different acquisition protocol (EV079). No gap promoted.
+
+## Batch G
+G04/T1: independent support-only selection of model layer and backend is a narrower candidate, supported by EV075/080/085; compare fixed selection, independently tuned development and explicitly labeled oracle diagnostic. Search normal-only selection counterexamples before novelty claim. G03/T3/T4: EV082/083 establish legitimate harmonic changes and machine-wise regressions, not mechanism of harm. G02: EV087–088 single prototype failure; adaptive prototype literature to audit. No gap accepted.

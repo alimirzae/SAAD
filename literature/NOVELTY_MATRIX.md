@@ -34,3 +34,6 @@ EV062–065: backend selection and normal calibration evidence bounded by proxy 
 
 ## Batch F
 BEAM/AdaBEAM (EV072–074) invalidates generic first subband memory/normal-score variance reduction claims. RDP/GeM (EV075–076) establishes temporal weighting; supervised development tuning leaves strict N selection distinct. Li's modulation/filterbanks (EV077–078) invalidate first auditory or machine-specific modulation claims, but the F-ratio frontend needs anomaly labels. Wu explicitly suggests representative support and learned similarity-map scoring (EV079). Future-work suggestions do not establish novelty. No selected architecture.
+
+## Batch G
+EV080–084: domain calibration, dynamic alignment and dual-channel denoising prior art; report regressions per machine/domain. EV082 directly challenges a generic periodicity-loss detector. EV085–086: layer choice requires independent audit; no claims based on best evaluation layer as deployment protocol. EV087–088: mean prototype and multi-resolution normal representations prior art; adaptive multiple prototypes explicitly proposed, not novelty alone. Candidate selection and reference stability questions open.

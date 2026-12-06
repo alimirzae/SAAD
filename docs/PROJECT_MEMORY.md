@@ -40,3 +40,6 @@ User reaffirms original binary normal-only unseen-machine problem, no custom dat
 
 ## Batch F — 2026-12-06
 P038–040 plus P002 conclusion re-audit; EV072–079. Expected registry 40 sources, 38 notes, 79 evidence rows, ten dedicated conclusion rows. BEAM subband prior art; RDP supervised development selection; Li F-ratio needs both classes despite healthy AE; Wu support selection and budget caveat. ALPA full text inaccessible; no promotion. Pooling PDF version discrepancy flagged. Hourly task observed active, unchanged. No training/CI/external review; P01.2 open. Next direct conclusion audits P004/P007/P008/P012/P016 and additional search for normal-only selection; no forced architecture.
+
+## Batch G — 2026-12-06
+P041 added; P004/P007/P012/P016 conclusions re-audited; EV080–088. Expected registry 41, notes39, evidence88, dedicated conclusion rows15. GenRep selection and upstream checkpoint caveats; legitimate healthy harmonic loss and machine-level negative transfer; TD-CPA K target not total K. P008 PDF inaccessible in this run. Hourly task observed active, unchanged. No training/CI/external review. Next audit normal-only layer selection, adaptive prototype (Jiang2025), direct conclusion rows P003/P009/P024 and Fan when accessible. P01.2 gate open.

@@ -10,3 +10,6 @@ No final ranking or approved novelty. Preserve binary normal/anomalous on unseen
 
 ## Batch F comparison
 T1 strengthened: EV075–076 selection by embedding properties still a question; EV079 support representativeness distinct from acquisition budget; EV072–074 band calibration with rich reference bank. T3 narrowed: EV077–078 physical/auditory modulation already exists, but normal-only filter design and irregular device coverage unresolved in inspected protocol. T4: EV074 demonstrates conditional variance/separation tradeoff, not universal noise immunity. T2/T5 unchanged. Prioritize direct tests and counterexamples before ranking.
+
+## Batch G
+T1: layer/backend choice from strict-K healthy support is a focused candidate question; EV085 raises evaluation-dependent selection concern, EV080/084 show tradeoffs. T3/T4: legitimate harmonic changes under domain shift (EV082); negative machine-wise adaptation (EV083) not proof of removed fault signal. T1/G02: EV087–088 require separating reference data budget from prototype membership, and testing inverse rankings. T2/T5 unchanged. Prioritize direct normal-only layer selection / score selection counterexample searches; no final ranking.

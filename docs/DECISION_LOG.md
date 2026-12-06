@@ -34,3 +34,6 @@ working یعنی تصمیم کاری، نه تصویب رسمی دانشگاه.
 
 | D023 | 2026-12-06 | distinguish normal-only detector from full pipeline label access, including frontend design and hyperparameter tuning | EV075/EV077 | working |
 | D024 | 2026-12-06 | distinguish within-K support/patch compression from selecting K out of extra recordings | EV079 | working |
+
+| D025 | 2026-12-06 | treat evaluation-best layer as oracle-like reference unless independent selection established; distinguish upstream supervised pretraining from downstream adaptation | EV085–086 | working |
+| D026 | 2026-12-06 | report machine/domain regression; do not equate loss of harmonics or noise with fault | EV080–084 | working |
