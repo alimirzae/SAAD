@@ -46,3 +46,6 @@ P046 SWSA is an explicit vision precedent for selecting frozen detectors and pro
 
 ## Batch J
 P052 direct adaptive subcenters and normal diffusion augmentation; P053 direct nuisance/invariant encoders; P054 direct synthetic anomaly validation of frequency-domain pooling with source real fault exposure; P055 direct fixed scattering + frozen online prototype; P056 direct PCA/GEVD noise robustness and pseudo-label distillation. All precede broad claims for these components. P055 Table3 valve ID06 contradicts an all-ID advantage claim. P054 synthetic tuning improves AUC but lowers pAUC vs uniform mean. No final novelty claim. Preserve source-specific label and recording budgets; P013/P044 original papers not replaced by related reports. EV110–123.
+
+## Batch K
+P057 direct analytic adaptive score variance minimization and documented pump failure; P058 direct similarity-selected external pseudo-anomalies and triplet/pseudo-label iteration; P059 direct domain-adversarial + pseudo-outlier training. Broad claims for any of those components are unsupported. EV124–132. Candidate novelty must specify additional assumptions/information access, mechanism and falsification under strict K. No final architecture.

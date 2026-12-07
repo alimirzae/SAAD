@@ -46,3 +46,6 @@ working یعنی تصمیم کاری، نه تصویب رسمی دانشگاه.
 
 | D031 | 2026-12-07 | distinguish related earlier versions/technical reports from inaccessible original publications; do not transfer exact results across records | EV110/EV115–117 | working |
 | D032 | 2026-12-07 | compare AUC and pAUC separately, match ensemble size/augmentation and audit exact independent support recordings | EV112/EV116/EV119 | working |
+
+| D033 | 2026-12-07 | adaptive score variance reduction is prior art and may suppress faults; separate score stabilization from discrimination | EV124–126 | working |
+| D034 | 2026-12-07 | stop count-driven expansion after 30 conclusion rows; prioritize direct protocol coverage and comparative candidate dossier preparation | conclusion matrix coverage; EV127–132 | working |

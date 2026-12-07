@@ -100,3 +100,10 @@
 | F050 | FS-TWFR-GMM synthetic data tunes pooling; gains in AUC but not pAUC over mean pooling; source real faults | EV115–117 |
 | F051 | CSML frozen online prototype is direct few-shot prior art; support and comparator details pending | EV118–120 |
 | F052 | Noise-robust pseudo-label distillation uses 100 auxiliary recordings; auxiliary budget explicit future work | EV121–123 |
+
+## Batch K
+| ID | Finding | Evidence |
+|---|---|---|
+| F053 | Adaptive variance minimization already exists; rare healthy reference can suppress true anomaly scores | EV124–126 |
+| F054 | Similar external audio and iterative pseudo-labels have direct precedent; excessive external exposure and negative interactions occur | EV127–129 |
+| F055 | Domain adversarial SSM plus pseudo-outlier exposure has direct precedent; unified result below AE in single-run test | EV130–132 |
