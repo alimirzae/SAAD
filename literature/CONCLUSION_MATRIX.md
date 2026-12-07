@@ -50,3 +50,11 @@ Twenty dedicated conclusion rows across direct and adjacent literature; not twen
 | [P048](notes/P048.md) | Historical meta-learning and active detector probes | AP .4146/.4848 Classical/Advanced | Adaptive probe pools, streaming | Historical labels and mixed target pool; preprint not accepted venue claim | EV103–104 |
 | [P049](notes/P049.md) | Temporal pyramid/channel attention/augmentation | 95.22/90.43 AUC/pAUC, no augmentation trails strong baseline | Subtle-fault and field limits; SSL/multichannel | Matched augmentation controls; no strict K | EV105–106 |
 24 dedicated recent conclusion rows total (direct and adjacent). P050 foundational 2022 conclusion separately audited in its note, not counted. P051 metadata only. No systematic or novelty proof.
+
+## Batch J — three recent direct conclusion audits (2026-12-07)
+| Paper | Method | Result | Author conclusion/future work | Reviewer inference / limitation | Evidence |
+|---|---|---|---|---|---|
+| [P052](notes/P052.md) | Multi-SSL full FT, adaptive subcenters, generated normal augmentation | 2025 dev 68.96→69.35 | §6 summarizes ensemble approach; no explicit future work | 15→74 models confound generation comparison; historical data | EV110–112 |
+| [P055](notes/P055.md) | Wavelet scattering contrastive meta-learning; frozen online prototype | Table3 valve ID06 .6762 vs .7000 AE contradicts all-ID claim | §6 multimodal fusion and federated learning | Exact support independence/count and baseline protocol pending | EV118–120 |
+| [P056](notes/P056.md) | Pseudo-label distillation with NRFT | params/MACs <10% of original SSL as reported | §IV-B4 auxiliary budget study; §V compactness | 100 extra clean/noise clips, attribute dependence, no strict K | EV121–123 |
+27 dedicated recent conclusion rows total (direct and adjacent). P053 has no explicit conclusion section; P054 is 2024 foundational. Both audited separately and excluded from recent conclusion count. P013/P044 remain incomplete primary publications. No systematic or novelty proof.
