@@ -29,3 +29,17 @@ P008/P013/P044/P045/P051 remain important unresolved direct papers, not omitted 
 | C: physically constrained proxy usefulness for actual detector ranking | P035/EV067–068 vibration simulation; P034/EV066 synthetic relative evaluation; P046/EV099–100 industrial rank mismatch; P054/EV115–117 mixed AUC/pAUC; P058/EV127–129 external proxy prior art | Higher validity risk; separate X track; compare physically plausible proxies vs matched random/generic perturbations using existing independently held-out real fault labels only for evaluation. Reject if proxy rankings fail to transfer, or microphone transfer and data-license assumptions cannot be met. No new custom dataset. |
 
 Preliminary recommendation for *pilot priority*, not final thesis choice: B can be evaluated cheaply with frozen baselines; A is the larger scientific question; C is conditional on validity and existing public data. A, B and C are alternatives, not required modules. Keep unpublished algorithm details outside this public repository. No final scoring or approval until direct comparator protocol checks and human review.
+
+## Batch L — protocol-level audit update (2026-12-07)
+Pinned d336ee67a3d669f57f1e5ddb9649fd5259d63c4b; preserve K supplement and existing 15-family queue. No new paper count. Primary PDF pp3385–3387 (P002) and index5 (P004) inspected visually; P038/P055 HTML inspected; P006 official page rechecked. P040 preprint and P057 official PDF abstract/method revisited without new result extraction. 
+| Comparator | Resolved in this pass | Still open |
+|---|---|---|
+| P002 AST-PB | EV141–142: labeled MIMII validation, fixed 11 layers/.05 patch quantile, per-domain low-shot target HMean AUC 57.1/57.3/58.0 and ideal HT 67.7 on Eval; HT not independent N | exact sampling/ID provenance, checkpoint/code pin |
+| P004 LDN | EV145: reference neighborhood excludes self and constants precomputed; K neighbor count not acquisition budget | code/checkpoint and hyperparameter provenance |
+| P038 BEAM | EV143: frozen vs FT distinction; FT layer selection sec-dev, LDN neighborhood size 1 | band parameter tuning and code |
+| P055 CSML | EV144: three train IDs, held-out fourth ID, healthy support and remaining query set; frozen mean | exact N' and independent segments, tau, supplement download failed |
+| P006 benchmark (not counted among 15) | EV146: 990+10 and near/far official protocol and resources | data/checkpoint manifest and actual runs |
+| P032/P033/P039/P054/P008 | retrieval of specified version/primary link failed on this pass; prior evidence retained with status | obtain original and verify numerical protocol; no new result claims |
+The other queue rows retain their prior evidence and open checks. No demonstrated strict total-K match across all SAAD constraints established; P002 matches the low-shot inference regime but uses fault-labeled development tuning, P055 exact support count uncertain. This is not a proof of absence. Do not close P01.2 automatically.
+
+Structural audit of pre-append registry, evidence and method CSVs (row widths, unique IDs, paper foreign keys): PASS. New six evidence IDs and paper links checked. Not CI or experimental validation.
