@@ -5,7 +5,7 @@
 |---|---|---|---|
 | P00 | طراحی زیرساخت | حافظه، قوانین، ساختار، تست | accepted — commit و tree تأیید؛ تست محلی پایه گزارش شده، CI اجرا نشده |
 | P01.1 | ۵ منبع پایه | جست‌وجو، خلاصه مستند، taxonomy | accepted — ممیزی اولیه ۵ منبع و ۱۵ شاهد؛ تأیید انسانی و جزئیات نشر بعداً |
-| P01.2 | ۱۲–۱۵ رقیب نزدیک | متن کامل و Novelty Matrix | in_progress — batch K: 30 conclusion rows reached (24 direct); direct protocol gate not met |
+| P01.2 | ۱۲–۱۵ رقیب نزدیک | متن کامل و Novelty Matrix | in_progress — batch K supplement: 33 conclusion rows (27 direct); 15-comparator closure queue; gate not met |
 | P01.3 | حدود ۴۰–۵۰ منبع | screening، snowballing، رتبه مجلات | planned |
 | P02 | کشف و اعتبارسنجی گپ | سه پرونده شکاف، شاهد مخالف، آزمایش ابطال | planned |
 | P03 | داده و پروتکل | manifest، split، مجوز، وزن، پیش‌ثبت | planned |
@@ -20,4 +20,4 @@ P08 می‌تواند بعد از P02 و شواهد اولیه P04 پیش‌نو
 
 Review workspace added; no external reviewer run yet.
 
-Problem-first subtask: 20–30 recent close paper conclusions; 30 audited in dedicated matrix (direct and adjacent). Count target reached; stop count-driven expansion and close direct protocol audit. No final gap or architecture selected.
+Problem-first subtask: 20–30 recent close paper conclusions; 33 audited in dedicated matrix (27 direct, 6 other). Count target surpassed; stop count-driven expansion and close direct protocol audit. No final gap or architecture selected.

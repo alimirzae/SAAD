@@ -49,3 +49,5 @@ working یعنی تصمیم کاری، نه تصویب رسمی دانشگاه.
 
 | D033 | 2026-12-07 | adaptive score variance reduction is prior art and may suppress faults; separate score stabilization from discrimination | EV124–126 | working |
 | D034 | 2026-12-07 | stop count-driven expansion after 30 conclusion rows; prioritize direct protocol coverage and comparative candidate dossier preparation | conclusion matrix coverage; EV127–132 | working |
+
+| D035 | 2026-12-07 | stop count-driven expansion; close selected direct protocol audits; distinguish shared known-ID model and adaptive neighbor count from unseen-type and strict recording budget | EV133–140; comparator audit | working |

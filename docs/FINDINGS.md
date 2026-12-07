@@ -107,3 +107,10 @@
 | F053 | Adaptive variance minimization already exists; rare healthy reference can suppress true anomaly scores | EV124–126 |
 | F054 | Similar external audio and iterative pseudo-labels have direct precedent; excessive external exposure and negative interactions occur | EV127–129 |
 | F055 | Domain adversarial SSM plus pseudo-outlier exposure has direct precedent; unified result below AE in single-run test | EV130–132 |
+
+## Batch K supplement
+| ID | Finding | Evidence |
+|---|---|---|
+| F056 | CED adaptive reference truncation is direct prior art; modest average gain, no systematic gain in homogeneous data | EV133–135 |
+| F057 | GRHD explicitly uses adversarial and hierarchical metadata constraints; per-type training and tuning remain | EV136–137 |
+| F058 | Conditional shared diffusion improves reported hmean vs separate models, but requires known machine labels and does not address unseen types | EV138–140 |

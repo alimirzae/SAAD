@@ -1,0 +1,31 @@
+# Direct-comparator closure queue — 2026-12-07
+Pinned evidence: 0c6fa05a22097f12f6865601e983ace509ae8dd0. This is a literature-based protocol checklist, not a declaration of full-text completion, a new experimental result, or a P02 gate pass. Fifteen comparator families selected for the present problem; the registry includes additional direct and adjacent records. Review current notes, then reconcile final versions and primary sources; replace a selected record only with documented rationale. Code, checkpoint, split, license, selection provenance and exact reported metric should be verified before closing each row. Historical dataset use is independent research, not a DCASE2026-compliant training claim.
+
+| ID / family | Evidence already registered | Remaining decision-relevant audit |
+|---|---|---|
+| P002 AST-PB | EV003–006, EV079; frozen patch memory and low-shot | Exact K and sampling across domains, labeled development tuning, repository revision and reproducibility |
+| P004 LDN | EV016–017, EV080–081; density scaling | Exact code/checkpoints, leave-one-out reference size, hyperparameter provenance |
+| P007 dynamic BEATs | EV018–019, EV082 | Normal/attribute split and counts, training budget, exact backend, matched comparisons |
+| P012 NA-BEATs | EV027–028, EV083–084 | Near/far channel provenance, paired conditions, external allowed-source checks, checkpoint and single vs ensemble |
+| P016 GenRep | EV035–037, EV085–086 | Fixed vs evaluation-best layers, code/checkpoint, strict K vs separate low-shot experiment |
+| P032 scorer comparison | EV062–063 | Preprint version, exact proxy source and label access, fixed-backend controls, reference sizes |
+| P033 calibration | EV064–065 | Development-label veto, independent held-out calibration and evaluation, implementation and K=1 limitations |
+| P034 MIMII-Agent | EV066 | Exact transformation/normal count, generator data provenance and matching of synthetic vs real test conditions |
+| P038 BEAM | EV072–074 | Fixed encoder vs fine-tuned variants, band choices/tuning and reference counts |
+| P039 pooling | EV075–076 | Reconcile manuscript revisions, verify labeled tuning, compare aggregation metrics on identical split |
+| P042 proxy-task audit | EV089–091 | Pin expanded revision and distinguish labeled probes, oracle and genuinely normal-only selection |
+| P054 FS-TWFR-GMM | EV115–117 | Confirm 2024 vs P013 2026 separate versions, reference real anomaly access and synthetic tuning budget |
+| P055 CSML | EV118–120 | Retrieve supplement; independent recording count K, support/test split, training vs deployment update and baseline comparability |
+| P057 VarMin | EV124–126 | Separate TrainAll from transductive TestAll; verify normalization and failure cases with pinned code |
+| P060 CED | EV133–135 | Verify fixed/truncated neighbor and tuning provenance; support K distinct from neighbor count; no K=1 result |
+
+P008/P013/P044/P045/P051 remain important unresolved direct papers, not omitted evidence or substituted by related work. Recheck if accessible. P061/P062 are direct corroborating alternatives, not a reason to expand count. Review quality requires closure of material uncertainties, not arbitrary 15 flags. Quartile claims require journal identity, year and category. Independent review still pending.
+
+## Preliminary public gap comparison (not accepted novelty)
+| Candidate | Supporting evidence and closest contrary results | Feasibility and falsification boundary |
+|---|---|---|
+| A: preserve anomaly discrimination under admissible acoustic shift with strict K healthy recordings | P007/EV082 healthy harmonic loss; P012/EV083 machine regression; P057/EV126 isolated-reference score suppression; P056/EV122 auxiliary recording budget; P061/EV136–137 existing metadata-supervised disentanglement | High scientific importance; compare raw frozen representation and existing nuisance correction on independent machines under known benign perturbations; assess target pAUC, FPR and per-machine regressions. Reject improvement claim if robustness gains erase real-fault ranking or require unavailable auxiliary recordings. No identifiability guarantee from normals alone. |
+| B: support-only selection of fixed encoder layers or scoring rules | P016/EV085 best-layer concern; P032/EV062–063 proxy failure; P039/EV075 labeled tuning; P042/EV089–091 weak proxy correlation; P057/P060 existing adaptive score/density rules | Lower implementation cost; compare fixed global candidate and independent labeled-development diagnostic; selection regret vs labeled oracle reported only after evaluation, no test fitting. Reject if selection cannot beat fixed candidate consistently, or improvement depends on extra recording or label access. |
+| C: physically constrained proxy usefulness for actual detector ranking | P035/EV067–068 vibration simulation; P034/EV066 synthetic relative evaluation; P046/EV099–100 industrial rank mismatch; P054/EV115–117 mixed AUC/pAUC; P058/EV127–129 external proxy prior art | Higher validity risk; separate X track; compare physically plausible proxies vs matched random/generic perturbations using existing independently held-out real fault labels only for evaluation. Reject if proxy rankings fail to transfer, or microphone transfer and data-license assumptions cannot be met. No new custom dataset. |
+
+Preliminary recommendation for *pilot priority*, not final thesis choice: B can be evaluated cheaply with frozen baselines; A is the larger scientific question; C is conditional on validity and existing public data. A, B and C are alternatives, not required modules. Keep unpublished algorithm details outside this public repository. No final scoring or approval until direct comparator protocol checks and human review.

@@ -49,3 +49,6 @@ P052 direct adaptive subcenters and normal diffusion augmentation; P053 direct n
 
 ## Batch K
 P057 direct analytic adaptive score variance minimization and documented pump failure; P058 direct similarity-selected external pseudo-anomalies and triplet/pseudo-label iteration; P059 direct domain-adversarial + pseudo-outlier training. Broad claims for any of those components are unsupported. EV124–132. Candidate novelty must specify additional assumptions/information access, mechanism and falsification under strict K. No final architecture.
+
+## Batch K supplement
+P060 CED precedes adaptive locality-based normalization; P061 GRHD precedes adversarial hierarchical metadata disentanglement; P062 known-ID shared diffusion precedes generic unified acoustic model. EV133–140. Neither shared model nor adaptive reference implies strict K or new-type evaluation. See DIRECT_COMPARATOR_AUDIT.md for concrete audit queue; no novelty claim.

@@ -25,3 +25,6 @@ T1/G02: fixed WSN/metric meta-learning and adaptive multi-prototype are direct p
 
 ## Batch K — transition preparation
 30-row recent conclusion target reached (24 direct / 6 other according to registry relation labels; not full-text equivalence). T1: P057 analytic normal-only adjustment precedes generic variance selection; compare P032/P033/P039/P042. T2: P058 external near-normal selection and P059 pOE precede generic proxy generation; contrast P034/P046/P054. T3/T4: P057's concrete anomaly suppression and P059's unified/specific discrepancy motivate protection of discrimination but do not establish an algorithm; compare P007/P012/P053/P056. T5 unchanged; no mandate for CLAP. Next: finalize protocol audit of 12–15 closest direct sources, separately mark missing primary text and Q/code verification; P02 dossiers only after gate or explicit documented acceptance of remaining limitations. Do not inflate counts with adjacent papers.
+
+## Batch K supplement
+Three extra direct audits retained after concurrent 30-row milestone (33 total, 27 direct by registry labels). No further count-driven expansion. 15-comparator closure queue and preliminary A/B/C feasibility and falsification comparison: DIRECT_COMPARATOR_AUDIT.md. B has cheaper frozen pilot, A broader scientific significance, C high proxy-validity risk; no selected architecture.
