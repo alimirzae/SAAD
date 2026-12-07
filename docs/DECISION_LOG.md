@@ -40,3 +40,6 @@ working یعنی تصمیم کاری، نه تصویب رسمی دانشگاه.
 
 | D027 | 2026-12-06 | validate any surrogate selector independently; proxy-task quality, objective transfer, and downstream detection ranking distinct | EV089–091 | working |
 | D028 | 2026-12-06 | structured overlap and unseen physical-unit shift distinct; report ranking vs threshold failure | EV092–093 | working |
+
+| D029 | 2026-12-07 | distinguish clean-support-only selection, synthetic validation, labeled historical meta-training and transductive target-batch selection; FDR not FPR | EV099–104/107–108 | working |
+| D030 | 2026-12-07 | compare architectures under identical augmentation budgets; exclude seen-ID historical metrics from strict first-shot claims | EV105–106 | working |

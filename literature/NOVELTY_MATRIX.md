@@ -40,3 +40,6 @@ EV080–084: domain calibration, dynamic alignment and dual-channel denoising pr
 
 ## Batch H
 P042 tests proxy-task ranking and finds no robust association in expanded text; generic proxy/normality metric is not a validated selection mechanism. P043 quantifies structured overlapping-source interference; distinguish from unstructured noise and unseen-unit shift. P044/P045 directly predate broad adaptive prototype/feature selection claims, but inaccessible full text blocks detailed comparison. P009/P024 already address meaningful acoustic descriptions and sparse attribution; incremental detection utility remains unproven. EV089–098. No novelty established.
+
+## Batch I
+P046 SWSA is an explicit vision precedent for selecting frozen detectors and prompts using synthetic data from a small healthy support. P047 ASOI evaluates detector-predicted partitions of a mixed pool. P048 AMP-OD learns from historical labels and probes the unlabeled target pool. P050 AutoMS controls FDR under assumptions while using an unlabeled test batch; not an inductive clean-support selector. These narrow T1 to the information regime and mechanism rather than a broad first model-selection claim. P049 augmentation-matched analysis cautions against architectural-only novelty; P051 AG-StatEx is direct targeted-proxy prior art (abstract only). EV099–109. No novelty established.

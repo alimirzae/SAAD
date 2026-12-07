@@ -81,3 +81,13 @@
 | F039 | Overlap degrades discrimination; unit-held-out collapse in AE study | EV092–093 |
 | F040 | Adaptive multi-prototype and automatic feature selection direct prior art; metadata only | EV094–095 |
 | F041 | LoRA/SSL future work generic; CLAP captions may describe interference; sparse probe fidelity degrades | EV096–098 |
+
+## Batch I
+| ID | Finding | Evidence |
+|---|---|---|
+| F042 | Synthetic validation selects models and CLIP prompts in vision; weak industrial rank preservation | EV099–100 |
+| F043 | ASOI assumes contamination and predicted mixed-data partitions; overlap and low contamination reduce sensitivity | EV101–102 |
+| F044 | AMP-OD active probes use labeled historical meta-training and unlabeled target dataset | EV103–104 |
+| F045 | Temporal-pyramid/ECA benefit depends on augmentation controls; no strict-K evidence | EV105–106 |
+| F046 | AutoMS selects on unlabeled test batch and controls FDR conditionally; not support-only or FPR | EV107–108 |
+| F047 | Targeted attention-guided synthetic anomaly generation has direct ASD precedent, metadata only | EV109 |
