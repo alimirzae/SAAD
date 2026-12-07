@@ -5,7 +5,7 @@
 |---|---|---|---|
 | P00 | طراحی زیرساخت | حافظه، قوانین، ساختار، تست | accepted — commit و tree تأیید؛ تست محلی پایه گزارش شده، CI اجرا نشده |
 | P01.1 | ۵ منبع پایه | جست‌وجو، خلاصه مستند، taxonomy | accepted — ممیزی اولیه ۵ منبع و ۱۵ شاهد؛ تأیید انسانی و جزئیات نشر بعداً |
-| P01.2 | ۱۲–۱۵ رقیب نزدیک | متن کامل و Novelty Matrix | in_progress — batch K supplement: 33 conclusion rows (27 direct); 15-comparator closure queue; gate not met |
+| P01.2 | ۱۲–۱۵ رقیب نزدیک | متن کامل و Novelty Matrix | in_progress — batch L: 33 conclusion rows; four queued comparator protocols rechecked plus official benchmark; remaining material checks open |
 | P01.3 | حدود ۴۰–۵۰ منبع | screening، snowballing، رتبه مجلات | planned |
 | P02 | کشف و اعتبارسنجی گپ | سه پرونده شکاف، شاهد مخالف، آزمایش ابطال | planned |
 | P03 | داده و پروتکل | manifest، split، مجوز، وزن، پیش‌ثبت | planned |

@@ -51,3 +51,6 @@ working یعنی تصمیم کاری، نه تصویب رسمی دانشگاه.
 | D034 | 2026-12-07 | stop count-driven expansion after 30 conclusion rows; prioritize direct protocol coverage and comparative candidate dossier preparation | conclusion matrix coverage; EV127–132 | working |
 
 | D035 | 2026-12-07 | stop count-driven expansion; close selected direct protocol audits; distinguish shared known-ID model and adaptive neighbor count from unseen-type and strict recording budget | EV133–140; comparator audit | working |
+
+| D036 | 2026-12-07 | separate within-clip patch quantile from alarm threshold and ideal per-machine HT from independently chosen hyperparameters | EV141–142 | working |
+| D037 | 2026-12-07 | prioritize a frozen-baseline selection pilot for falsification cost, not final scientific preference; report exact information budget and preserve concurrent commits | EV143–146; direct comparator audit | working |

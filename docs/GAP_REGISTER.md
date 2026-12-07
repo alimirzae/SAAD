@@ -50,3 +50,6 @@ G03/G04: EV126 is direct evidence of anomaly suppression during density adjustme
 
 ## Batch K supplement
 G02/G04: EV133–135 narrow adaptive-reference and calibration claims; sparse fallback requires neighbors, not evidence of K=1. G03: EV136–137 metadata-supervised adversarial hierarchy is established prior art. EV138–140 distinguish shared multi-machine model from new-type adaptation. Preliminary A/B/C comparison and 15 selected comparator closure tasks in literature/DIRECT_COMPARATOR_AUDIT.md. No gap accepted or protocol gate promoted.
+
+## Batch L
+A (G03) remains the scientific question; B (G04) is the lowest-cost pilot priority, not an accepted thesis. EV141–142 provide measurable ideal-tuning headroom but no normal-only guarantee. EV143/145 distinguish neighborhood count from independent recording budget. EV144 limits quantitative CSML comparisons. EV146 preserves official vs strict-K separation. C (physics proxy) remains conditional on evidence of real-fault ranking transfer and public data. See DIRECT_COMPARATOR_AUDIT.md for actual closure status. No architecture chosen.

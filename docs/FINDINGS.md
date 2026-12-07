@@ -114,3 +114,11 @@
 | F056 | CED adaptive reference truncation is direct prior art; modest average gain, no systematic gain in homogeneous data | EV133–135 |
 | F057 | GRHD explicitly uses adversarial and hierarchical metadata constraints; per-type training and tuning remain | EV136–137 |
 | F058 | Conditional shared diffusion improves reported hmean vs separate models, but requires known machine labels and does not address unseen types | EV138–140 |
+
+## Batch L
+| ID | Finding | Evidence |
+|---|---|---|
+| F059 | AST-PB uses labeled MIMII validation and within-query patch quantile; ideal HT exposes substantial selection gap on Eval | EV141–142 |
+| F060 | BEAM frozen and fine-tuned variants distinct; one density neighbor is not one healthy recording | EV143/EV145 |
+| F061 | CSML held-out model IDs and frozen online prototype confirmed; numeric support count remains unresolved | EV144 |
+| F062 | Official 2026 990+10 and near/far conditions confirmed; strict total-K separate | EV146 |

@@ -28,3 +28,6 @@ T1/G02: fixed WSN/metric meta-learning and adaptive multi-prototype are direct p
 
 ## Batch K supplement
 Three extra direct audits retained after concurrent 30-row milestone (33 total, 27 direct by registry labels). No further count-driven expansion. 15-comparator closure queue and preliminary A/B/C feasibility and falsification comparison: DIRECT_COMPARATOR_AUDIT.md. B has cheaper frozen pilot, A broader scientific significance, C high proxy-validity risk; no selected architecture.
+
+## Batch L
+Maintain 15-family queue with material unknowns; no new paper count. B (support-only model/score selection) pilot first because frozen representations permit a relatively cheap falsification; A (anomaly-preserving robustness) is the larger scientific question; C only if proxy validity can be tested using existing recordings. These are alternatives, not modules. No gate promotion; next resolve essential direct protocol gaps, checkpoint and split access, then P02 dossiers. Do not equate reported ideal HT or small neighbor count with deployment performance.

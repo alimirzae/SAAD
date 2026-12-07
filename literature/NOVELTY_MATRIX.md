@@ -52,3 +52,6 @@ P057 direct analytic adaptive score variance minimization and documented pump fa
 
 ## Batch K supplement
 P060 CED precedes adaptive locality-based normalization; P061 GRHD precedes adversarial hierarchical metadata disentanglement; P062 known-ID shared diffusion precedes generic unified acoustic model. EV133–140. Neither shared model nor adaptive reference implies strict K or new-type evaluation. See DIRECT_COMPARATOR_AUDIT.md for concrete audit queue; no novelty claim.
+
+## Batch L
+Reopened AST-PB, LDN, BEAM, CSML and official DCASE protocol. EV141–146: no new broad novelty claim; existing patch selection and density calibration must remain baselines. HT results are an ideal labeled diagnostic, not a deployment result. CSML exact support count unresolved. Prior evidence for inaccessible versions retained but not reverified.
