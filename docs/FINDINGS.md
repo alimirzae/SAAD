@@ -91,3 +91,12 @@
 | F045 | Temporal-pyramid/ECA benefit depends on augmentation controls; no strict-K evidence | EV105–106 |
 | F046 | AutoMS selects on unlabeled test batch and controls FDR conditionally; not support-only or FPR | EV107–108 |
 | F047 | Targeted attention-guided synthetic anomaly generation has direct ASD precedent, metadata only | EV109 |
+
+## Batch J
+| ID | Finding | Evidence |
+|---|---|---|
+| F048 | THUEE explicitly uses 16 adaptive subcenters and normal synthesis; generation comparison confounded by ensemble size | EV110–112 |
+| F049 | Direct Audio DisMAE prior art for domain-invariant/domain-specific branches; mixed performance | EV113–114 |
+| F050 | FS-TWFR-GMM synthetic data tunes pooling; gains in AUC but not pAUC over mean pooling; source real faults | EV115–117 |
+| F051 | CSML frozen online prototype is direct few-shot prior art; support and comparator details pending | EV118–120 |
+| F052 | Noise-robust pseudo-label distillation uses 100 auxiliary recordings; auxiliary budget explicit future work | EV121–123 |

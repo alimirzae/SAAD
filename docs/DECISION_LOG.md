@@ -43,3 +43,6 @@ working یعنی تصمیم کاری، نه تصویب رسمی دانشگاه.
 
 | D029 | 2026-12-07 | distinguish clean-support-only selection, synthetic validation, labeled historical meta-training and transductive target-batch selection; FDR not FPR | EV099–104/107–108 | working |
 | D030 | 2026-12-07 | compare architectures under identical augmentation budgets; exclude seen-ID historical metrics from strict first-shot claims | EV105–106 | working |
+
+| D031 | 2026-12-07 | distinguish related earlier versions/technical reports from inaccessible original publications; do not transfer exact results across records | EV110/EV115–117 | working |
+| D032 | 2026-12-07 | compare AUC and pAUC separately, match ensemble size/augmentation and audit exact independent support recordings | EV112/EV116/EV119 | working |
