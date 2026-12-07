@@ -58,3 +58,11 @@ Twenty dedicated conclusion rows across direct and adjacent literature; not twen
 | [P055](notes/P055.md) | Wavelet scattering contrastive meta-learning; frozen online prototype | Table3 valve ID06 .6762 vs .7000 AE contradicts all-ID claim | §6 multimodal fusion and federated learning | Exact support independence/count and baseline protocol pending | EV118–120 |
 | [P056](notes/P056.md) | Pseudo-label distillation with NRFT | params/MACs <10% of original SSL as reported | §IV-B4 auxiliary budget study; §V compactness | 100 extra clean/noise clips, attribute dependence, no strict K | EV121–123 |
 27 dedicated recent conclusion rows total (direct and adjacent). P053 has no explicit conclusion section; P054 is 2024 foundational. Both audited separately and excluded from recent conclusion count. P013/P044 remain incomplete primary publications. No systematic or novelty proof.
+
+## Batch K — three direct conclusion audits (2026-12-07)
+| Paper | Method | Result | Author conclusion/future work | Reviewer inference / limitation | Evidence |
+|---|---|---|---|---|---|
+| [P057](notes/P057.md) | Analytic variance-minimized density correction | Fig3 pump AUC 86.69→43.98 | §5 adaptive correction generally effective; §4.2 isolated normal reference can suppress anomaly scores | Direct negative case; not strict K; TestAll transductive | EV124–126 |
+| [P058](notes/P058.md) | Select near-normal external examples; triplet and iterative pseudo-labels | Table4 selected 1000/2000 AUC 66.1/63.8 on large-Nout 2024 group | §6 targeted selection generally helpful; excessive data can degrade | Group definition varies; real external labels and retraining; Track X | EV127–129 |
+| [P059](notes/P059.md) | AudioMamba + pOE + GRL | Table2 specific .722 vs unified .600 and AE .641 | §5 improved pseudo-outliers, domain-aware weights, SSL and SSM | Single run, same core types, validation AUC, custom TOTAL | EV130–132 |
+30 recent conclusion rows across direct and adjacent literature; not 30 fully reviewed direct papers. Count target reached; direct protocol gate still requires explicit audit. No systematic or novelty proof.
