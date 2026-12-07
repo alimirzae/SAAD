@@ -41,3 +41,12 @@ Fifteen dedicated rows total; five added in this batch (four existing sources, o
 | [P009](notes/P009.md) | CLAP audio score + RAG captions | Mean AUC 72.79 vs AE 73.51; fan explanation failure | §V partial explanation fidelity; no explicit future work | Text post-score; background confounds explanation | EV097 |
 | [P024](notes/P024.md) | Sparse representation and probes | Relative probe F1 declines with extreme sparsity | Other encoders/scorers and human-centered evaluation | Latent attribution not physical fault causal proof | EV098 |
 Twenty dedicated conclusion rows across direct and adjacent literature; not twenty fully audited direct competitors. P044/P045 metadata only; excluded from conclusion count.
+
+## Batch I — four recent conclusion audits (2026-12-07)
+| Paper | Method | Result | Author conclusion/future work | Reviewer inference / limitation | Evidence |
+|---|---|---|---|---|---|
+| [P046](notes/P046.md) | Synthetic validation for image detectors/CLIP prompts | MVTec one-vs-closest diffusion .670 vs largest .716 | Hybrid synthesis, meta/active learning, prompt refinement | Fine-grained industrial ranking weak; no tight bound; Track X | EV099–100 |
+| [P047](notes/P047.md) | Predicted separation/overlap metric | 11 exact F1 selections, 4 within .02 | Low contamination and overlap limits; adaptive weighting/local density | Assumed contamination and mixed pool, not clean support | EV101–102 |
+| [P048](notes/P048.md) | Historical meta-learning and active detector probes | AP .4146/.4848 Classical/Advanced | Adaptive probe pools, streaming | Historical labels and mixed target pool; preprint not accepted venue claim | EV103–104 |
+| [P049](notes/P049.md) | Temporal pyramid/channel attention/augmentation | 95.22/90.43 AUC/pAUC, no augmentation trails strong baseline | Subtle-fault and field limits; SSL/multichannel | Matched augmentation controls; no strict K | EV105–106 |
+24 dedicated recent conclusion rows total (direct and adjacent). P050 foundational 2022 conclusion separately audited in its note, not counted. P051 metadata only. No systematic or novelty proof.
