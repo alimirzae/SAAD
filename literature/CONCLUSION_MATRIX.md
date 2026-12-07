@@ -66,3 +66,11 @@ Twenty dedicated conclusion rows across direct and adjacent literature; not twen
 | [P058](notes/P058.md) | Select near-normal external examples; triplet and iterative pseudo-labels | Table4 selected 1000/2000 AUC 66.1/63.8 on large-Nout 2024 group | §6 targeted selection generally helpful; excessive data can degrade | Group definition varies; real external labels and retraining; Track X | EV127–129 |
 | [P059](notes/P059.md) | AudioMamba + pOE + GRL | Table2 specific .722 vs unified .600 and AE .641 | §5 improved pseudo-outliers, domain-aware weights, SSL and SSM | Single run, same core types, validation AUC, custom TOTAL | EV130–132 |
 30 recent conclusion rows across direct and adjacent literature; not 30 fully reviewed direct papers. Count target reached; direct protocol gate still requires explicit audit. No systematic or novelty proof.
+
+## Batch K supplement — three direct conclusions (2026-12-07)
+| Paper | Method | Result | Author conclusion/future work | Reviewer inference / limitation | Evidence |
+|---|---|---|---|---|---|
+| [P060](notes/P060.md) | CED density adaptation | 65.90→66.09; VarMin66.89→66.96 | §7 locality preservation | Rich bank; fallback two neighbors; no strict K | EV133–135 |
+| [P061](notes/P061.md) | GRHD adversarial hierarchy | HAUC65.93→74.72 | §IV efficacy | 150 epochs/type; metadata/tuning | EV136–137 |
+| [P062](notes/P062.md) | Conditional shared diffusion/GMM | 77.16/62.80 vs73.72/60.28 | §3.2 known IDs; §4 efficacy | Not unseen-type or strict K | EV138–140 |
+33 dedicated conclusion rows. P059 re-audited, not duplicated. No count-driven expansion after this supplement; direct protocol gate remains separate.
