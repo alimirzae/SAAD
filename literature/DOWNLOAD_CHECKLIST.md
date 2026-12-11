@@ -81,3 +81,6 @@ Registry blob: 4d8ae23ded1105aa06221b7236585132c2d430e3. A = priority manual acq
 
 ## Received 2026-12-11
 P008, P013, P014, P018 received and full main texts reviewed. Remove these four from manual acquisition queue; no public PDF copy retained. P013 final DOI 10.1109/TASLPRO.2026.3751924; P018 DOI 10.1016/j.measurement.2026.123652. P014 issue 2027/online 2026. Other priorities unchanged; LAES DOI lead 10.1016/j.sigpro.2026.110584 remains acquisition priority.
+
+## Second receipt 2026-12-11
+P044, P045, P051 and LAES (new P063) supplied and reviewed; remove from pending acquisition. One further paper anticipated, identity not yet confirmed. Other pending priorities unchanged.
