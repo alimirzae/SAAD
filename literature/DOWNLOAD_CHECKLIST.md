@@ -78,3 +78,6 @@ Registry blob: 4d8ae23ded1105aa06221b7236585132c2d430e3. A = priority manual acq
 | P036 | A Physics-Guided Statistical Framework for Bearing Fault Diagnosis Under Unit Variability and Rotational Speed Uncertainty | 2026 | 10.3390/machines14101140 | [Source](https://www.mdpi.com/2075-1702/14/10/1140) | partial_text_reviewed |
 | P037 | Advances and Challenges in Non-Contact Acoustic Signal-Based Bearing Fault Diagnosis: A Review | 2026 | 10.3390/s26175638 | [Source](https://www.mdpi.com/1424-8220/26/17/5638) | partial_text_reviewed |
 | P049 | Machine Anomalous Sound Detection Method Based on Lightweight Temporal Pyramid and ECA-MobileFaceNet | 2026 | 10.3390/s26103214 | [Source](https://www.mdpi.com/1424-8220/26/10/3214) | partial_text_reviewed |
+
+## Received 2026-12-11
+P008, P013, P014, P018 received and full main texts reviewed. Remove these four from manual acquisition queue; no public PDF copy retained. P013 final DOI 10.1109/TASLPRO.2026.3751924; P018 DOI 10.1016/j.measurement.2026.123652. P014 issue 2027/online 2026. Other priorities unchanged; LAES DOI lead 10.1016/j.sigpro.2026.110584 remains acquisition priority.
