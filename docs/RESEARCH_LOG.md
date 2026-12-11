@@ -52,3 +52,6 @@ Started at 34a96aff96be1daae9c32ffb453f5a417a09f723; HEAD advanced during read t
 
 ## 2026-12-11 — supplied PDF audit
 Four supplied PDFs (56 pages) reviewed: P008 Yu et al., P013 Xiao et al., P014 He et al., P018 Yang et al. Individual notes include SHA256, locators, reported metrics and separated SAAD inference; prior records retained. Registry update df0bcaf4001e46197f38c4e6b041817d540700aa. No new sources, no raw PDF upload, no code reproduction or CI. P01.2 still open; evidence CSV and conclusion matrix consolidation pending. Next remaining supplied full texts and direct comparator protocol checks.
+
+## 2026-12-11 — second supplied PDF audit
+Four more full PDFs, 48 pages: P044, P045, P051, P063 (LAES). Registry commit 013df79b62dba630c806eb55fe8155de9ab839a0; 63 records, 15 full-text reviewed. Notes contain methods, numeric results, caveats. No independent reproduction, CI, journal-rank verification or evidence CSV consolidation. P01.2 remains open.
