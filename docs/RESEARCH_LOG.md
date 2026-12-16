@@ -64,3 +64,6 @@ Pinned 9422fa580cd69c696d2ed572a2e8dabf3542dcbd; S045–046 indexed targeted que
 
 ## 2026-12-17 — manual overnight stage04
 Pinned 00a02146a8ce8fe24852a81ef7392ca6191505d5; S047–048 selected primary HTML/arXiv/Springer/NeurIPS, six adjacent records P076–081, EV165–175; P032/P033 direct rechecks. Structured Spectral Fusion blocked; no PDF analyzed, no native subscription exports, no independent review or experiment. Next stage05.
+
+## 2026-12-17 — manual overnight stage05
+Pinned fc1d32d9495da932b73858a71d3f879e8249e975; indexed web S049–050 and selected primary HTML/abstracts; new P082–089, EV176–186. P083 PMC CAPTCHA, P088/P089 direct page blocked; indexed primary text retained with caveats; no PDF analysis, no native subscription exports, no independent review/experiments. Stage05 bounded report recorded. Next 06.

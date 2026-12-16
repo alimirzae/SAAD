@@ -76,3 +76,6 @@ Input 9422fa580cd69c696d2ed572a2e8dabf3542dcbd; targeted domain/nuisance audit r
 
 ## 2026-12-17 — manual overnight stage04
 Input 00a02146a8ce8fe24852a81ef7392ca6191505d5; report 04-normal-only-selection-proxy-validity.md. Added P076–081 (six adjacent, not direct; one abstract only), EV165–175 (eight adjacent, three direct rechecks), S047–048. P033 51-grid correlations .54/-.10/.81; only 2025 significant per authors; P032 proxy saturation; P080 positive one-class prior art; P081 mixed validation conditions. 81 papers, 175 evidence. No exhaustive search or version pin, no experiments/CI, no final gap. Next stage05 calibration, do not repeat.
+
+## 2026-12-17 — manual overnight stage05
+Input fc1d32d9495da932b73858a71d3f879e8249e975; report 05-calibration-uncertainty.md; P082–089 (6 adjacent,2 direct, four abstract-only), EV176–186, S049–050. P088 indexed frozen threshold Table6 target FPR23.33% at nominal5% despite 300 calibration scores; full page blocked. NP and rank bounds derived under explicit assumptions; GHCP/meta-XB prior art. No exhaustive coverage, no final gap, no experiments/CI; next stage06.

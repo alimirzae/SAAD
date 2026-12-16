@@ -37,3 +37,6 @@ A/T3/T4: Bührli P070 and Dohi P071 strengthen direct prior-art and negative cas
 
 ## 2026-12-17 — stage04
 B/T1 and C/T2 bounded audit completed. P080 is positive one-class prior art; P076 negative internal-selection evidence; P081 conditional proxy rank transfer requires representative normals and unlabeled mixture; P032/P033 direct failures and limits. Next stage05 statistical calibration. No final ranking or gate promotion.
+
+## 2026-12-17 — stage05
+T1 calibration and uncertainty bounded review completed. P082–087 are adjacent prior art; P088/P089 direct calibration counterexamples with incomplete full-text access. Statistical candidate D provisional; compare useful sensitivity vs false alarm control and distinguish marginal/conditional guarantees. Next T5 semantic/audio-language and citation chaining.

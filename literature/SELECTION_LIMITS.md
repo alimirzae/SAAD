@@ -9,3 +9,6 @@ Compare a support-only candidate with fixed global selection and label-aware ora
 
 ## Stage04 — conditional proxy ranking
 P081 EV171–172: under Q=(1-pi)P_N+pi P_A and independent reference from same P_N, population AUC(Q,P_N)=.5(1-pi)+pi AUC(P_A,P_N) with half-tie correction. Rankings preserved for fixed pi>0 under assumptions, but small/bias reference, prevalence near zero and shift undermine empirical selection; extra unlabeled mixture forbidden in strict N. This is explanatory prior-art synthesis, not novel theorem. P080 EV170 supports useful one-class selection in some conditions; P076 EV165–166 cautions fixed baseline may match selectors. P032 EV174 proxy saturation and P033 EV173/175 transfer failure constrain broad novelty.
+
+## 2026-12-17 — stage05 calibration boundaries
+See overnight-2026-12-17/05-calibration-uncertainty.md. Distinguish marginal rank resolution, high-probability conditional FPR for max order statistic, and independent zero-FP confidence bound. At n=10, rank min .0909; for alpha=.01 delta=.05 max-score calibration n=299 under iid continuous fixed-score assumptions. These are known results, not novel impossibility for every method. P082–087 constrain conformal/few-shot/transfer novelty. P088 target FPR23.33 at nominal5 despite 300 calibration scores; P089 official ranking vs decisions weakly associated. EV176–186.

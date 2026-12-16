@@ -59,3 +59,6 @@ P070 and P071 add decision-relevant direct counterexamples to broad nuisance-pre
 
 ## 2026-12-17 — stage04
 P032/P033 primary retrieved bodies rechecked, EV173–175; cross-year/45 vs 51 grid and fixed baseline distinction, proxy saturation, labeled veto and K1 limitation. Six adjacent methodological precedents P076–081; no direct count inflation. See overnight-2026-12-17/04-normal-only-selection-proxy-validity.md. No gate promotion.
+
+## 2026-12-17 — stage05
+P088 indexed Table6 direct frozen-threshold comparator, full page blocked; P089 secondary abstract. P006 official evaluation rechecked. P082–087 adjacent prior art; no broad calibration novelty. Report 05-calibration-uncertainty.md. Existing queue remains open; no stage promotion.

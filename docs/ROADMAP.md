@@ -30,3 +30,6 @@ Targeted domain-shift and fault-preservation review completed within recorded se
 
 ## 2026-12-17 — stage04 subtask progress
 Manual reports 01–04 available; bounded normal-only selection and proxy validity audit recorded. Next 05 statistical calibration and uncertainty. P01.2 remains in_progress; no final gap or architecture.
+
+## 2026-12-17 — stage05 subtask progress
+Manual reports 01–05 available; statistical calibration/uncertainty audit recorded with assumptions and open checks. Next stage06 semantic/audio-language and citation chaining. P01.2 remains in_progress; no final gap or architecture.

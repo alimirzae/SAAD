@@ -59,3 +59,6 @@ G03 (candidate A; RG02/RG05 working crosswalk): EV156–158 show machine-depende
 
 ## 2026-12-17 — stage04
 G04/T1 (B; RG03/RG08 provisional crosswalk): EV173/175 direct cross-year transfer and finite-K limit; EV165–170 general selection evidence both positive and negative. Narrow reliability question remains open; no universal impossibility or novelty. T2 (C; RG06): EV174 synthetic proxy saturation, EV171–172 conditional rank preservation under mixed validation distribution and failure for small/biased normal reference. Track X and unlabeled query selection separate from strict N. No architecture chosen.
+
+## 2026-12-17 — stage05
+G04/T1 and D (working RG04/RG07, no ID merge): EV176–182 establish known conformal/NP and conditional/transfer limits. EV183–185 direct acoustic ranking vs decision failures; EV186 official metric separation. Narrow candidate reliability with strict total K and declared reference assumptions; no universal guarantee, no final gap or architecture; binary scope retained.
