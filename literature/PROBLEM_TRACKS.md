@@ -34,3 +34,6 @@ Maintain 15-family queue with material unknowns; no new paper count. B (support-
 
 ## 2026-12-16 — stage03
 A/T3/T4: Bührli P070 and Dohi P071 strengthen direct prior-art and negative cases; distinguish source separation quality, score normalization and actual fault ranking; P072 feasible domain-shift scenarios but pairing and grouping unverified. P073 temporal persistence abstract-level; brief fault risk hypothesis only. No architecture chosen; next B/T1 and C/T2 normal-only model selection/proxy validity.
+
+## 2026-12-17 — stage04
+B/T1 and C/T2 bounded audit completed. P080 is positive one-class prior art; P076 negative internal-selection evidence; P081 conditional proxy rank transfer requires representative normals and unlabeled mixture; P032/P033 direct failures and limits. Next stage05 statistical calibration. No final ranking or gate promotion.

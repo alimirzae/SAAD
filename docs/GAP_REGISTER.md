@@ -56,3 +56,6 @@ A (G03) remains the scientific question; B (G04) is the lowest-cost pilot priori
 
 ## 2026-12-16 — stage03
 G03 (candidate A; RG02/RG05 working crosswalk): EV156–158 show machine-dependent regression after source separation and divergence of separation quality from detection. EV159–160 establish physical-parameter disentanglement precedent with metadata/abundant normals and unit confound. EV161 supports distinct operational/environmental scenarios. EV162–164 abstract-level only. No causal proof of fault attenuation from detection metrics alone; separate signal/score changes and matched-group tests. Generic invariance or denoising not novelty. Narrow question remains open under strict total K and matched information budgets; no final gap or architecture.
+
+## 2026-12-17 — stage04
+G04/T1 (B; RG03/RG08 provisional crosswalk): EV173/175 direct cross-year transfer and finite-K limit; EV165–170 general selection evidence both positive and negative. Narrow reliability question remains open; no universal impossibility or novelty. T2 (C; RG06): EV174 synthetic proxy saturation, EV171–172 conditional rank preservation under mixed validation distribution and failure for small/biased normal reference. Track X and unlabeled query selection separate from strict N. No architecture chosen.

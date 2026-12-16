@@ -61,3 +61,6 @@ Pinned 35195606fbacfdc20afe0d183e448533fcacf431; inventory checked five CSVs, ex
 
 ## 2026-12-16 — manual overnight stage03
 Pinned 9422fa580cd69c696d2ed572a2e8dabf3542dcbd; S045–046 indexed targeted queries; new P070–075, EV156–164. DCASE Bührli and Dohi arXiv PDF text retrieved, visual screenshots failed; MIMII DG HTML selected; Pichler/Lee/Kim abstract records only. Table/prose conflict documented. Stage03 report committed with gap/track notes; no data experiments, independent review, CI or gate promotion. Next 04.
+
+## 2026-12-17 — manual overnight stage04
+Pinned 00a02146a8ce8fe24852a81ef7392ca6191505d5; S047–048 selected primary HTML/arXiv/Springer/NeurIPS, six adjacent records P076–081, EV165–175; P032/P033 direct rechecks. Structured Spectral Fusion blocked; no PDF analyzed, no native subscription exports, no independent review or experiment. Next stage05.

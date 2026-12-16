@@ -56,3 +56,6 @@ See [source audit](overnight-2026-12-17/01-source-audit.md) and [strict low-shot
 
 ## 2026-12-16 — stage03
 P070 and P071 add decision-relevant direct counterexamples to broad nuisance-preservation/physical disentanglement novelty; P072 benchmark, P073–075 abstract-level. Keep original 15-family queue; no count-driven closure. See overnight-2026-12-17/03-domain-nuisance-preservation.md. P01.2 remains open.
+
+## 2026-12-17 — stage04
+P032/P033 primary retrieved bodies rechecked, EV173–175; cross-year/45 vs 51 grid and fixed baseline distinction, proxy saturation, labeled veto and K1 limitation. Six adjacent methodological precedents P076–081; no direct count inflation. See overnight-2026-12-17/04-normal-only-selection-proxy-validity.md. No gate promotion.

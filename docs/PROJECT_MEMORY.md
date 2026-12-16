@@ -73,3 +73,6 @@ Input 35195606fbacfdc20afe0d183e448533fcacf431; actual source audit and targeted
 
 ## 2026-12-16 — manual overnight stage03
 Input 9422fa580cd69c696d2ed572a2e8dabf3542dcbd; targeted domain/nuisance audit report 03-domain-nuisance-preservation.md. P070–075 added (3 selected primary texts, 3 abstract/metadata); EV156–164; S045–046; P070 ToyCar detection .588→.405 Table3 vs .396 prose; aggregate .5771→.5775. P071 velocity labels and 210 normal recordings, one type, rail/health confound. P072 benchmark; P073–075 not full protocol. Rechecked P007/P012/P040/P043/P045/P051/P056/P057/P061/P063. P01.2 stays open; screenshot failures and subscriptions not accessed; no experiments/CI, final gap or algorithm. Next stage04, no duplicate execution.
+
+## 2026-12-17 — manual overnight stage04
+Input 00a02146a8ce8fe24852a81ef7392ca6191505d5; report 04-normal-only-selection-proxy-validity.md. Added P076–081 (six adjacent, not direct; one abstract only), EV165–175 (eight adjacent, three direct rechecks), S047–048. P033 51-grid correlations .54/-.10/.81; only 2025 significant per authors; P032 proxy saturation; P080 positive one-class prior art; P081 mixed validation conditions. 81 papers, 175 evidence. No exhaustive search or version pin, no experiments/CI, no final gap. Next stage05 calibration, do not repeat.
