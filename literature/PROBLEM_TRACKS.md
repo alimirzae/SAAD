@@ -31,3 +31,6 @@ Three extra direct audits retained after concurrent 30-row milestone (33 total, 
 
 ## Batch L
 Maintain 15-family queue with material unknowns; no new paper count. B (support-only model/score selection) pilot first because frozen representations permit a relatively cheap falsification; A (anomaly-preserving robustness) is the larger scientific question; C only if proxy validity can be tested using existing recordings. These are alternatives, not modules. No gate promotion; next resolve essential direct protocol gaps, checkpoint and split access, then P02 dossiers. Do not equate reported ideal HT or small neighbor count with deployment performance.
+
+## 2026-12-16 — stage03
+A/T3/T4: Bührli P070 and Dohi P071 strengthen direct prior-art and negative cases; distinguish source separation quality, score normalization and actual fault ranking; P072 feasible domain-shift scenarios but pairing and grouping unverified. P073 temporal persistence abstract-level; brief fault risk hypothesis only. No architecture chosen; next B/T1 and C/T2 normal-only model selection/proxy validity.

@@ -58,3 +58,6 @@ Four more full PDFs, 48 pages: P044, P045, P051, P063 (LAES). Registry commit 01
 
 ## 2026-12-16 — manual overnight stages 01–02
 Pinned 35195606fbacfdc20afe0d183e448533fcacf431; inventory checked five CSVs, exact ID/title/DOI duplicates, evidence FK and note paths. Restored P063 screening and P018/P063 evidence/method rows. New P064–069, EV147–155, S042–044. ISCA PDF visual pages 2/3; Chen/EUSIPCO PDF text with screenshot failures; Wiley supplement failure. Reports 01/02 in literature/overnight-2026-12-17/. No claim of completed SLR or all full texts; direct database exports/independent reviewer and protocol uncertainties open. No model runs/CI. Next scheduled stage 03; existing roadmap gate unchanged.
+
+## 2026-12-16 — manual overnight stage03
+Pinned 9422fa580cd69c696d2ed572a2e8dabf3542dcbd; S045–046 indexed targeted queries; new P070–075, EV156–164. DCASE Bührli and Dohi arXiv PDF text retrieved, visual screenshots failed; MIMII DG HTML selected; Pichler/Lee/Kim abstract records only. Table/prose conflict documented. Stage03 report committed with gap/track notes; no data experiments, independent review, CI or gate promotion. Next 04.

@@ -24,3 +24,6 @@ Problem-first subtask: 20–30 recent close paper conclusions; 33 audited in ded
 
 ## 2026-12-16 — overnight subtask progress
 Manual reports 01 source inventory/repair and 02 targeted strict total-K review completed (bounded coverage, open acquisition/verification issues); see literature/overnight-2026-12-17/. Next stage 03 domain shift/nuisance preservation. P01.2 remains in_progress; P01.3/P02 not accepted. No final gap or architecture.
+
+## 2026-12-16 — stage03 subtask progress
+Targeted domain-shift and fault-preservation review completed within recorded search limits, report 03-domain-nuisance-preservation.md. Stage01–03 manual reports available; next 04 normal-only model selection and proxy validity. P01.2 remains in_progress; no final gap or architecture.

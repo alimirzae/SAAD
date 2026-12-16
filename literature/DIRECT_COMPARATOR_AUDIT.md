@@ -53,3 +53,6 @@ P008 now available: correct authors Yu et al.; see notes/P008.md for Dev layer/f
 
 ## 2026-12-16 — manual stages 01–02
 See [source audit](overnight-2026-12-17/01-source-audit.md) and [strict low-shot audit](overnight-2026-12-17/02-strict-low-shot.md). P064/P065 prior art added; P066/P067/P068 adjacent and P069 candidate. P002 true 1/5/10 inference, but historical fault-labeled MIMII hyperparameter tuning, domain-specific reporting and session provenance caveats. P055 main text registered; supplementary retry failed. P041/P064/P065 rich same-machine source vs sparse target; P025 fault-assisted. No broad one/few-shot novelty. Original 15-family audit remains open; no stage promotion.
+
+## 2026-12-16 — stage03
+P070 and P071 add decision-relevant direct counterexamples to broad nuisance-preservation/physical disentanglement novelty; P072 benchmark, P073–075 abstract-level. Keep original 15-family queue; no count-driven closure. See overnight-2026-12-17/03-domain-nuisance-preservation.md. P01.2 remains open.
