@@ -1,0 +1,27 @@
+# 02 — Strict total-K normal-only ASD: targeted evidence audit (manual execution 2026-12-16)
+
+## Operational definition
+K=1,3,5,10 counts distinct acquired healthy recordings of the newly deployed machine across all domains used for adaptation, feature fitting, support selection and calibration, not frames, patches, augmentation, neighbors or K per domain. Distinguish recording from independent physical session; record provenance, do not assert independence from distinct filenames. No target fault labels or unlabeled target query batch in fitting or model selection. Separate reference normal training, generic pretraining, historical labeled anomaly validation, synthetic/real external outlier usage and metadata. No extra pool of healthy target clips for selecting the K. Unseen machine type differs from held-out ID and changed condition. Label-aware oracle only post hoc; AUC/pAUC ranking not calibrated alarm rate.
+
+## Closest evidence
+| ID | Real support budget and data | Classification | Evidence/limitation |
+|---|---|---|---|
+| P002 AST-PB Wu 2025 | 1/5/10 healthy clips sampled from original train set, frozen AST; 3 trials, separately reported domains | genuine low-shot inference, Track V historical anomaly-labeled tuning | ISCA PDF pp3385–3387 §§3–4 Tables2–4: MIMII harmonic AUC .669/.700/.715 vs full AE .720; DCASE Eval target .571/.573/.580 vs full AE .506, SOTA .737 with different budget. MIMII validation normals + faults fix all 11 layers and .05 patch-map quantile; ideal 10HT .677 is not deployment threshold. Session independence and joint cross-domain budget not established. |
+| P055 CSML Zewail 2026 | N' healthy segments; offline normal meta-training using IDs, held-out IDs and types; mean prototype | genuine few-shot approach, numerical strict K unverified | supplied main PDF Algorithms1–2 Tables3–5; supplement inaccessible; N', grouping and tau unknown; valve ID06 .6762 vs .7000 AE, valve→fan .8172. |
+| P016 GenRep | separate 4/16-shot DCASE2020; DCASE2023 domain shift 990+10 | low-shot experiment separate from first-shot rich bank | notes §3.4/Table4 4-shot 62.07/53.77; best layer per type concern, 73.79 official score not strict-K result. |
+| P041 TD-CPA | target 1/2/3/5/7/10, 990 same-section source retained for standardization/PCA | few-target only | publisher §3.1, existing note §4.4; 1-shot target AUC .5448 vs ten .6067, ToyTrain .3668. |
+| P064 Chen 2022 | 1000 source+3 target; metadata, per-type meta-training, OE | few-target only | arXiv v1 §IV pp4–5; 32 windows/clip, not 32 shots. |
+| P065 Wilkinghoff/Fritz 2023 | industrial 990+10; separate 1/2/4 domestic OSC | few-target industrial, adjacent low-shot OSC | EUSIPCO §IV-A/B p188–189. Direct trained beats tested pretrained embeddings; mechanism tentative. |
+| P025 Lugani 2026 | extensive healthy data then fault examples | fault-assisted adaptation | arXiv abstract and note; separate track, no strict normal-only result. |
+| P066 SPIDERnet 2020 | one-shot anomaly enrollment according to secondary survey | provisional adjacent | official programme/IEEE index; primary full text unavailable, no strict-K claim. |
+| P067 Ntalampiras 2021 | vibration drill-bit four states | adjacent modality/task | publisher abstract. |
+| P068 Kumagai 2023 | unlabeled target tasks | adjacent method | PMLR abstract; exact K/labels pending. |
+| P069 GOL-SFSTS | unknown, multi-channel acoustic | candidate | publisher indexed result, no full text; do not infer support. |
+| P006 official DCASE2026 | 990 source +10 target per section; optional synchronized channels; held-out types | first-shot not strict total K | official description and dataset sections. |
+| P013 Gen-ASD | 1000 normals/new type; reference faults train generator | reference-fault assisted | final supplied PDF; synthetic validation; not strict K. |
+
+## Search and reproducibility
+S042–S044: targeted general-index web queries and primary pages, ISCA full PDF pp3386–3387 visual checks, Chen/EUSIPCO PDF text (screenshots failed), official IEEE programme, Elsevier, arXiv/PMLR, DCASE. ACM-targeted search attempted, no direct ACM subscription/database result verified. Scopus, WoS, native Google Scholar, subscription exports not searched directly; hit counts not returned reliably. Six new study-family records P064–069 (5 notes, 1 candidate), not six completed full texts. Existing sources not recounted as new. Do not claim systematic saturation or complete coverage. Primary links in notes and search log. Need P055 supplement, P066 primary, P069 exact methods, code and session-group verification; source selection not exhaustive.
+
+## Decision — problem-first
+Reject broad novelty claims for one/few-shot ASD, frozen embeddings+prototype, and rapid adaptation. Low total-K alone is a setting, not a contribution. Candidate unresolved question (RG01; related G02/G03/G04, IDs not merged): characterize degradation, robustness and trustworthiness under a fixed total acquisition budget for unseen types, no target faults, separate external tuning tracks and independent acquisition groups. AST-PB is a strong direct counterexample to generic novelty; cannot claim no existing solution. Additional candidate questions: normal-only configuration reliability and uncertainty under sparse coverage; nuisance/fault discrimination; calibration vs ranking. Continue adversarial literature search and compare actual constraints, not just results. No algorithm chosen, no new data or experiment, P01.2 remains in_progress.

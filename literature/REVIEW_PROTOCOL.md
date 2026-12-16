@@ -13,3 +13,6 @@ ASD صنعتی با روش و شواهد؛ روش‌های تصویر/ارتعا
 
 ## 2026-12-06 problem-first refinement
 Audit Conclusion/Discussion/Limitations/Future Work of 20–30 recent close papers first; explicitly separate author statements, results and reviewer inferences with locators. Continue broader 40–50 source review and direct-competitor gate. Prioritize feasibility without bespoke recordings. Include negative evidence and non-acoustic prior art with modality labels. Do not fix architecture before gap selection.
+
+## 2026-12-16 targeted low-shot execution
+S042–S044 recorded; actual search pass, not exhaustive SLR. Define strict total acquisition K=1,3,5,10 across target-machine domains including all fitting/selection/calibration; preserve independent session/group when known; no target-fault or test-batch fitting; distinguish historical labeled development, reference-machine faults, pseudo-outliers, generic pretraining and metadata. Do not count frames/augmentations/neighbor count as K. Source-to-target few-shot and unseen machine type separate. Direct subscription coverage and full hit totals unavailable in this pass.

@@ -55,3 +55,6 @@ Four supplied PDFs (56 pages) reviewed: P008 Yu et al., P013 Xiao et al., P014 H
 
 ## 2026-12-11 — second supplied PDF audit
 Four more full PDFs, 48 pages: P044, P045, P051, P063 (LAES). Registry commit 013df79b62dba630c806eb55fe8155de9ab839a0; 63 records, 15 full-text reviewed. Notes contain methods, numeric results, caveats. No independent reproduction, CI, journal-rank verification or evidence CSV consolidation. P01.2 remains open.
+
+## 2026-12-16 — manual overnight stages 01–02
+Pinned 35195606fbacfdc20afe0d183e448533fcacf431; inventory checked five CSVs, exact ID/title/DOI duplicates, evidence FK and note paths. Restored P063 screening and P018/P063 evidence/method rows. New P064–069, EV147–155, S042–044. ISCA PDF visual pages 2/3; Chen/EUSIPCO PDF text with screenshot failures; Wiley supplement failure. Reports 01/02 in literature/overnight-2026-12-17/. No claim of completed SLR or all full texts; direct database exports/independent reviewer and protocol uncertainties open. No model runs/CI. Next scheduled stage 03; existing roadmap gate unchanged.

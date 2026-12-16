@@ -21,3 +21,6 @@ P08 می‌تواند بعد از P02 و شواهد اولیه P04 پیش‌نو
 Review workspace added; no external reviewer run yet.
 
 Problem-first subtask: 20–30 recent close paper conclusions; 33 audited in dedicated matrix (27 direct, 6 other). Count target surpassed; stop count-driven expansion and close direct protocol audit. No final gap or architecture selected.
+
+## 2026-12-16 — overnight subtask progress
+Manual reports 01 source inventory/repair and 02 targeted strict total-K review completed (bounded coverage, open acquisition/verification issues); see literature/overnight-2026-12-17/. Next stage 03 domain shift/nuisance preservation. P01.2 remains in_progress; P01.3/P02 not accepted. No final gap or architecture.
