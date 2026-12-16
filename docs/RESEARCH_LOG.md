@@ -67,3 +67,6 @@ Pinned 00a02146a8ce8fe24852a81ef7392ca6191505d5; S047–048 selected primary HTM
 
 ## 2026-12-17 — manual overnight stage05
 Pinned fc1d32d9495da932b73858a71d3f879e8249e975; indexed web S049–050 and selected primary HTML/abstracts; new P082–089, EV176–186. P083 PMC CAPTCHA, P088/P089 direct page blocked; indexed primary text retained with caveats; no PDF analysis, no native subscription exports, no independent review/experiments. Stage05 bounded report recorded. Next 06.
+
+## 2026-12-16 — stage06
+Input 751773cd8f43c4c8034361a53e1dd0995d939300; P090–095, EV187–192, S051; report 06-semantic-foundation-deployment.md. IMPACT/FISHER and Glitza direct use constrain industrial foundation novelty; P093/P094 supervised; P095 adaptive layer prior art. Four abstract-only, FISHER HTML failed; limited citation chain, temporal full text incomplete. No experiment, architecture or gate promotion. Next 07.

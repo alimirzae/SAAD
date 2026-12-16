@@ -62,3 +62,6 @@ P032/P033 primary retrieved bodies rechecked, EV173–175; cross-year/45 vs 51 g
 
 ## 2026-12-17 — stage05
 P088 indexed Table6 direct frozen-threshold comparator, full page blocked; P089 secondary abstract. P006 official evaluation rechecked. P082–087 adjacent prior art; no broad calibration novelty. Report 05-calibration-uncertainty.md. Existing queue remains open; no stage promotion.
+
+## 2026-12-16 — stage06
+Input 751773cd8f43c4c8034361a53e1dd0995d939300; P090–095, EV187–192, S051; report 06-semantic-foundation-deployment.md. IMPACT/FISHER and Glitza direct use constrain industrial foundation novelty; P093/P094 supervised; P095 adaptive layer prior art. Four abstract-only, FISHER HTML failed; limited citation chain, temporal full text incomplete. No experiment, architecture or gate promotion. Next 07.

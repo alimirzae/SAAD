@@ -79,3 +79,6 @@ Input 00a02146a8ce8fe24852a81ef7392ca6191505d5; report 04-normal-only-selection-
 
 ## 2026-12-17 — manual overnight stage05
 Input fc1d32d9495da932b73858a71d3f879e8249e975; report 05-calibration-uncertainty.md; P082–089 (6 adjacent,2 direct, four abstract-only), EV176–186, S049–050. P088 indexed frozen threshold Table6 target FPR23.33% at nominal5% despite 300 calibration scores; full page blocked. NP and rank bounds derived under explicit assumptions; GHCP/meta-XB prior art. No exhaustive coverage, no final gap, no experiments/CI; next stage06.
+
+## 2026-12-16 — stage06
+Input 751773cd8f43c4c8034361a53e1dd0995d939300; P090–095, EV187–192, S051; report 06-semantic-foundation-deployment.md. IMPACT/FISHER and Glitza direct use constrain industrial foundation novelty; P093/P094 supervised; P095 adaptive layer prior art. Four abstract-only, FISHER HTML failed; limited citation chain, temporal full text incomplete. No experiment, architecture or gate promotion. Next 07.
