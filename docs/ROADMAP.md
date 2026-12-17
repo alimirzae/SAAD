@@ -39,3 +39,6 @@ Input 751773cd8f43c4c8034361a53e1dd0995d939300; P090–095, EV187–192, S051; r
 
 ## 2026-12-17 — stage07
 Report 07-adversarial-gap-audit.md in literature/overnight-2026-12-17/. Reconciled prior uncommitted stage07, P041 duplicate confirmed, P055 SJR 2025 Q1 seven categories verified, original 15-family queue retained. No new paper count, supplement or full comparator closure; P01.2 open. Next 08 Persian synthesis.
+
+## 2026-12-17 — stage08 final synthesis
+Eight numbered reports complete within bounded coverage; see literature/overnight-2026-12-17/08-final-persian-synthesis.md. Registry 95, evidence 192, 16 full/56 partial/21 metadata/2 candidate; P01.2 remains open, P01.3/P02 planned. No experiments, final gap or architecture. Stop automatic continuation of this eight-stage review; remaining work requires owner decision.
