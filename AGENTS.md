@@ -1,4 +1,7 @@
 # قواعد ادامه پژوهش
+
+نقطهٔ ورود هر نشست، حتی بدون سابقهٔ گفتگو: [حافظه](docs/PROJECT_MEMORY.md) ← [نقشهٔ راه](docs/ROADMAP.md) ← [صف اجرایی](docs/REVIEW_QUEUE.md) و [جدول شکاف پوشش](docs/REVIEW_COVERAGE.md). آخرین بلوک جاری در ابتدای حافظه تقدم دارد. قبل از ثبت، `python scripts/review_coverage.py --write` و سپس `python scripts/review_coverage.py` را اجرا کنید. نتیجهٔ اجرای مدل یا بارگذاری دوردست را فقط پس از کنترل واقعی گزارش کنید.
+
 1. ابتدا docs/PROJECT_MEMORY.md، ROADMAP.md، ACCEPTANCE.md، DECISION_LOG.md و آخرین RESEARCH_LOG را بخوان؛ وضعیت واقعی Git را بررسی کن.
 2. فقط نخستین گام باز را پیش ببر؛ تغییر دامنه، ورود ناهنجاری به آموزش، انتخاب عنوان نهایی و اجرای تأییدی نیازمند تصمیم ثبت‌شده است.
 3. عنوان/DOI/نتیجه/رتبه مجله را حدس نزن؛ candidate فقط با شاهد مستند ارتقا یابد. شناسه P/G/H/E/R/D ثابت بماند.
