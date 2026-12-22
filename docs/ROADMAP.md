@@ -42,3 +42,6 @@ Report 07-adversarial-gap-audit.md in literature/overnight-2026-12-17/. Reconcil
 
 ## 2026-12-17 — stage08 final synthesis
 Eight numbered reports complete within bounded coverage; see literature/overnight-2026-12-17/08-final-persian-synthesis.md. Registry 95, evidence 192, 16 full/56 partial/21 metadata/2 candidate; P01.2 remains open, P01.3/P02 planned. No experiments, final gap or architecture. Stop automatic continuation of this eight-stage review; remaining work requires owner decision.
+
+## 2026-12-22 — exploratory semantic-transfer track
+Six supplied papers summarized in literature/notes/2026-12-22-six-paper-semantic-audit.md; read alongside earlier zero-shot handoff. P01.2 remains open. Next: reconcile DOI registry, audit attribute provenance and target access, compare direct airborne-audio competitors and test feasibility of existing public datasets for leave-machine-type-out zero-target-shot. Original normal-only track preserved; no architecture, final gap or stage approval.
