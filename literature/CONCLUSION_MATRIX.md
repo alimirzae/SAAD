@@ -77,3 +77,6 @@ Twenty dedicated conclusion rows across direct and adjacent literature; not twen
 
 ### R017 · P096–101
 [گزارش نویسنده، محدودیت و پیشنهاد آینده در کنار نقد مستقل](notes/2026-12-22-attribute-provenance.md) · EV193–198.
+
+## R018
+[نتایج، دسترسی و تفکیک استنباط از نتیجه](notes/2026-12-22-cross-type-audit.md). به‌خصوص P103 Table I و P106 Table II؛ نتایج مستقل تکرار نشده‌اند.

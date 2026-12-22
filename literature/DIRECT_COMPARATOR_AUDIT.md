@@ -68,3 +68,6 @@ Input 751773cd8f43c4c8034361a53e1dd0995d939300; P090–095, EV187–192, S051; r
 
 ## 2026-12-17 — stage07
 Report 07-adversarial-gap-audit.md in literature/overnight-2026-12-17/. Reconciled prior uncommitted stage07, P041 duplicate confirmed, P055 SJR 2025 Q1 seven categories verified, original 15-family queue retained. No new paper count, supplement or full comparator closure; P01.2 open. Next 08 Persian synthesis.
+
+## R018 · 2026-12-22
+[رقبای نوع ندیده و مسیر استنادی](notes/2026-12-22-cross-type-audit.md) · EV199–209. کنترل‌های اصلی MLFE، ANP، covariance و DANN مبدأ هستند.
