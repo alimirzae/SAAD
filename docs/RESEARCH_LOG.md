@@ -98,3 +98,6 @@ Selected-section review of six supplied PDFs (HSAZLM, GSAN, ARC-GAN, TransZeroNe
 
 ## 2026-12-23 — R022 · PR02 handoff
 Base 8279bae47f1aadb891b8da9c6f12685e54312ec3. Five SciSpace search missions documented, 22 follow-up queue entries (not 22 new papers), selected abstract-level findings and explicit reopening conditions. Owner reports downloads pending and 2–3 inaccessible, identities unconfirmed. P023/P107 matches retained; full dedup and promotion to registry deferred. No P/EV count change, experiment or gate acceptance. Python/CI not run in this session. Next decisive PDFs and PR03 gap comparison.
+
+## 2026-12-23 — R023
+ممیزی هدفمند دانش معنایی، Q05 تأیید شناسنامه، Martel و M2D-CLAP بخش‌های منتخب HTML، Paissan چکیده رسمی (تصویر PDF ناموفق)، تفکیک بازیابی صفات/هم‌ترازی/تصمیم. literature/notes/2026-12-23-semantic-grounding-audit.md. بدون P/EV جدید، اجرای آزمایش یا CI؛ مرحله 06 باز.
