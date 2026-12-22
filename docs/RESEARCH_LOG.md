@@ -95,3 +95,6 @@ Selected-section review of six supplied PDFs (HSAZLM, GSAN, ARC-GAN, TransZeroNe
 
 ## 2026-12-23 — R021 · Proposal-Only
 مبنا bceb07228ed5dfd8b882571fd41d3c543d46892d. درخواست مالک: فقط پروپوزال. هشت گزارش 01–08 بازخوانی و کفایت آنها در PROPOSAL_REVIEW_STATUS ثبت شد. ROADMAP، حافظه، صف، معیار پذیرش، AGENTS و README هماهنگ شدند؛ D039. گام بعد PR02/PR03 محدود به شواهد تعیین‌کننده و انتخاب گپ. هیچ P/EV جدید یا اجرا، پذیرش گپ یا تغییر دامنه علمی. اعتبارسنجی ساختاری Python/CI در این نشست اجرا نشده؛ ثبت متنی از طریق GitHub.
+
+## 2026-12-23 — R022 · PR02 handoff
+Base 8279bae47f1aadb891b8da9c6f12685e54312ec3. Five SciSpace search missions documented, 22 follow-up queue entries (not 22 new papers), selected abstract-level findings and explicit reopening conditions. Owner reports downloads pending and 2–3 inaccessible, identities unconfirmed. P023/P107 matches retained; full dedup and promotion to registry deferred. No P/EV count change, experiment or gate acceptance. Python/CI not run in this session. Next decisive PDFs and PR03 gap comparison.
