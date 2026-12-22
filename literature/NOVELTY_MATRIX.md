@@ -55,3 +55,6 @@ P060 CED precedes adaptive locality-based normalization; P061 GRHD precedes adve
 
 ## Batch L
 Reopened AST-PB, LDN, BEAM, CSML and official DCASE protocol. EV141–146: no new broad novelty claim; existing patch selection and density calibration must remain baselines. HT results are an ideal labeled diagnostic, not a deployment result. CSML exact support count unresolved. Prior evidence for inaccessible versions retained but not reverified.
+
+## R019 · اصلاح مرز ادعا
+[پرسش‌ها و رقیب مخالف](notes/2026-12-22-decision-questions.md). انتقال بین گونه‌های ماشین با مرجع، هدف کلی DANN، هندسهٔ معنا و تقطیر صوتی‌زبانی سابقه دارند. نوآوری روش یا نتیجه ادعا نشده است.

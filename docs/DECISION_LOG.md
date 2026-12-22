@@ -54,3 +54,6 @@ working یعنی تصمیم کاری، نه تصویب رسمی دانشگاه.
 
 | D036 | 2026-12-07 | separate within-clip patch quantile from alarm threshold and ideal per-machine HT from independently chosen hyperparameters | EV141–142 | working |
 | D037 | 2026-12-07 | prioritize a frozen-baseline selection pilot for falsification cost, not final scientific preference; report exact information budget and preserve concurrent commits | EV143–146; direct comparator audit | working |
+
+### R019
+D038 · working · 2026-12-22 · بودجهٔ مبدأ، مرجع سالم هدف، تماس آزمون و پیش‌آموزش جدا ثبت شوند. EV199–209. حذف صرف آموزش ادعای K=0 را توجیه نمی‌کند. شاخهٔ N اصلی محفوظ و استفاده از خرابی مبدأ در X0 صرفاً طرح مقایسه است.

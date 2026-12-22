@@ -62,3 +62,6 @@ G04/T1 (B; RG03/RG08 provisional crosswalk): EV173/175 direct cross-year transfe
 
 ## 2026-12-17 — stage05
 G04/T1 and D (working RG04/RG07, no ID merge): EV176–182 establish known conformal/NP and conditional/transfer limits. EV183–185 direct acoustic ranking vs decision failures; EV186 official metric separation. Narrow candidate reliability with strict total K and declared reference assumptions; no universal guarantee, no final gap or architecture; binary scope retained.
+
+## R019 · پیش‌نویس برای نقد
+[سه پرونده با هشت مؤلفه](../literature/notes/2026-12-22-decision-questions.md) و [کنترل‌های هم‌بودجه](../literature/notes/2026-12-22-matched-controls.md). G04/G02 معیار تصمیم، G01/G03 سازوکار و G01/H01 ارزش معنا. شناسهٔ جدیدی برای شکاف تکراری تعریف نشد. تأیید P02 باز است.

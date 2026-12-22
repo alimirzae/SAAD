@@ -15,3 +15,6 @@
 - Review governance: unique ID, pinned SHA, model/role/independence, evidence or stated limits, recommendation, separate opinion vs findings, preserve disagreement. Structural validation only; human scientific acceptance. No independent reviewer status must be explicit.
 
 - Conclusion matrix: 20–30 close recent sources with source-specific conclusion/limitation locator; inaccessible sources separately labeled, not counted as reviewed conclusions. Separate author future work, reviewer gap and counterevidence; candidate gap not proof of novelty.
+
+## افزونهٔ R019 · بررسی قبل از پذیرش
+هر حکم K=0 باید نوع، واحد، جلسه، پس‌زمینه، pretraining، دسترسی هدف، تصمیم تک‌کلیپی، منشأ آستانه و نقش متن را تفکیک کند. حالت unknown به معنای صفر نیست. پذیرش یک گام مستلزم آزمون ساختار، پیوند شاهد و تصمیم مستقل است. [صف ممیزی](REVIEW_QUEUE.md).
