@@ -45,3 +45,6 @@ Eight numbered reports complete within bounded coverage; see literature/overnigh
 
 ## 2026-12-22 — exploratory semantic-transfer track
 Six supplied papers summarized in literature/notes/2026-12-22-six-paper-semantic-audit.md; read alongside earlier zero-shot handoff. P01.2 remains open. Next: reconcile DOI registry, audit attribute provenance and target access, compare direct airborne-audio competitors and test feasibility of existing public datasets for leave-machine-type-out zero-target-shot. Original normal-only track preserved; no architecture, final gap or stage approval.
+
+## R017 · کنترل منشأ اطلاعات
+انجام شد — ثبت شش DOI و بررسی منشأ صفات. باز — مقایسهٔ حذف شناسه با حذف نوع ماشین، حافظهٔ سالم و کالیبراسیون. پیشروی خودکار به اجرای آزمایش مجاز نیست.

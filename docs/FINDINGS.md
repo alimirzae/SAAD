@@ -122,3 +122,6 @@
 | F060 | BEAM frozen and fine-tuned variants distinct; one density neighbor is not one healthy recording | EV143/EV145 |
 | F061 | CSML held-out model IDs and frozen online prototype confirmed; numeric support count remains unresolved | EV144 |
 | F062 | Official 2026 990+10 and near/far conditions confirmed; strict total-K separate | EV146 |
+
+### R017
+F063 · EV193–198. منشأ مرکزهای P096 آموزش است. P099 و P100 به اطلاعات تجمعی آزمون تکیه دارند. منشأ صفات P101 باز است. شاهدی بر سود مستقل زبان در ASD میان‌نوعی نیست.

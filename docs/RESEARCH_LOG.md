@@ -79,3 +79,6 @@ Eight numbered reports complete within bounded coverage; see literature/overnigh
 
 ## 2026-12-22 — six-paper semantic-transfer review
 Selected-section review of six supplied PDFs (HSAZLM, GSAN, ARC-GAN, TransZeroNet, MAFWGAN-GP, DCMCA-VAE); audit commit 1e57a8ab0f840b1fb83680fe0ba9cd979c154b4f and memory commit df32502c7e96570d7fcc0470fc787f220cfedfeb. Adjacent prior art constrains semantic AE/fusion/alignment novelty; strict airborne cross-type transfer remains an unverified candidate. Registry/evidence IDs and complete protocol audit pending. No new experiments, CI, or external review; no raw PDFs committed. Next direct audio comparator and leakage audit.
+
+## 2026-12-22 — R017 · P01.2
+ادامه با درخواست مالک، بدون شروع مجدد. رفع تکرار بر مبنای DOI با P001–095، ثبت P096–101 / EV193–198 و screening. منبع اولیه و [اصلاحات](../literature/notes/2026-12-22-attribute-provenance.md) از هم جدا هستند. گام بعد ممیزی صوت. بدون آزمایش.

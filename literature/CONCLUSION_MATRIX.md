@@ -74,3 +74,6 @@ Twenty dedicated conclusion rows across direct and adjacent literature; not twen
 | [P061](notes/P061.md) | GRHD adversarial hierarchy | HAUC65.93→74.72 | §IV efficacy | 150 epochs/type; metadata/tuning | EV136–137 |
 | [P062](notes/P062.md) | Conditional shared diffusion/GMM | 77.16/62.80 vs73.72/60.28 | §3.2 known IDs; §4 efficacy | Not unseen-type or strict K | EV138–140 |
 33 dedicated conclusion rows. P059 re-audited, not duplicated. No count-driven expansion after this supplement; direct protocol gate remains separate.
+
+### R017 · P096–101
+[گزارش نویسنده، محدودیت و پیشنهاد آینده در کنار نقد مستقل](notes/2026-12-22-attribute-provenance.md) · EV193–198.
