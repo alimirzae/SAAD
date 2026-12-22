@@ -76,3 +76,6 @@ Report 07-adversarial-gap-audit.md in literature/overnight-2026-12-17/. Reconcil
 
 ## 2026-12-17 — stage08 final synthesis
 Eight numbered reports complete within bounded coverage; see literature/overnight-2026-12-17/08-final-persian-synthesis.md. Registry 95, evidence 192, 16 full/56 partial/21 metadata/2 candidate; P01.2 remains open, P01.3/P02 planned. No experiments, final gap or architecture. Stop automatic continuation of this eight-stage review; remaining work requires owner decision.
+
+## 2026-12-22 — six-paper semantic-transfer review
+Selected-section review of six supplied PDFs (HSAZLM, GSAN, ARC-GAN, TransZeroNet, MAFWGAN-GP, DCMCA-VAE); audit commit 1e57a8ab0f840b1fb83680fe0ba9cd979c154b4f and memory commit df32502c7e96570d7fcc0470fc787f220cfedfeb. Adjacent prior art constrains semantic AE/fusion/alignment novelty; strict airborne cross-type transfer remains an unverified candidate. Registry/evidence IDs and complete protocol audit pending. No new experiments, CI, or external review; no raw PDFs committed. Next direct audio comparator and leakage audit.
