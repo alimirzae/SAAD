@@ -133,3 +133,6 @@ F065 · EV206–208. پس‌زمینه، بانک سالم و نوع حسگر ب
 
 ### R019
 F066 · EV119/144/209. CSML واقعاً بین نوع‌ها نیز آزموده شده، اما با چند صدای سالم نوع هدف. استنتاج تقدم صرف انتقال بین نوع‌ها رد می‌شود. سود خالص متن باز است.
+
+## R025 — Semantic comparator synthesis
+P113/EV219: decodability != text grounding; P114/EV220 and P117/EV223 strong audio-only counterexamples with rich normal reference budgets. See [selected full-text checks](../literature/notes/2026-12-23-semantic-comparator-synthesis.md). Language benefit remains untested and must be compared with numerical attributes without text and shuffled descriptors.

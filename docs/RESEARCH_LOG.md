@@ -104,3 +104,6 @@ Base 8279bae47f1aadb891b8da9c6f12685e54312ec3. Five SciSpace search missions doc
 
 ## 2026-12-23 — R024
 12 files, 10 works, 9 new P109–117 / EV215–223; P023 existing, duplicate preprint and HTML alias omitted. Selected page review; no raw PDFs, no experiments, no CI execution. Coverage updated to 117/223/69; literature/notes/2026-12-23-acquired-papers.md.
+
+## 2026-12-23 — R025
+Owner-directed stage status documentation. Stage 02 sufficient for proposal with conditional reopening; stage 06 active. Selected acquired full-text sections P113/P114/P117 checked; literature/notes/2026-12-23-semantic-comparator-synthesis.md. No new P/EV or method rows, experiment, CI, final gap or architecture; PR02 not fully accepted.

@@ -65,3 +65,6 @@ G04/T1 and D (working RG04/RG07, no ID merge): EV176–182 establish known confo
 
 ## R019 · پیش‌نویس برای نقد
 [سه پرونده با هشت مؤلفه](../literature/notes/2026-12-22-decision-questions.md) و [کنترل‌های هم‌بودجه](../literature/notes/2026-12-22-matched-controls.md). G04/G02 معیار تصمیم، G01/G03 سازوکار و G01/H01 ارزش معنا. شناسهٔ جدیدی برای شکاف تکراری تعریف نشد. تأیید P02 باز است.
+
+## R025 — qualification, no new accepted gap
+Acoustic evidence-grounded semantic alignment is a candidate mechanism for G01/G03/H01, not confirmed novelty. P113 shows text/audio asymmetry outside industrial ASD; P114/P117 constrain nonsemantic alternatives. Compare matched data budgets and attribute-only control; see [R025](../literature/notes/2026-12-23-semantic-comparator-synthesis.md).
