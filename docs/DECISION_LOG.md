@@ -69,3 +69,7 @@ D042 · 2026-12-23 · owner-directed · Whisper و سایر خانواده‌ه�
 
 ### R028 — reviewer recommendation, not owner decision
 Proposed G03/G01 as primary, G02/G04 as operational criterion, optional H01 and exploratory K0. Owner selection pending; no final gap or architecture; see literature/notes/2026-12-23-stage07-adversarial-gap-decision.md.
+
+
+### 2026-12-24 — Owner-endorsed SC-SAAD direction (working; identifier pending maintainer)
+مالک با مسیر پیشنهادی [SC-SAAD](../proposal/drafts/SC-SAAD-2026-12-24-FA.md) موافقت کرد. انتقال ترکیب‌پذیر مبتنی بر ساختار فیزیکی، هسته علمی؛ ناوردایی انتخابی و حفظ شواهد، شروط مکمل. CSML خط مبنا، خبره‌ها ابزار آزمون، ساختار prior نرم؛ آموزش سالم مبدأ، K=1,3,5,10 مستقل سالم مقصد، K=0 اکتشافی جدا. این تصمیم جهت پژوهش است، نه اثبات تازگی، امکان‌پذیری داده یا نهایی شدن معماری. PR03 باز برای دو شرط اعتبارسنجی؛ Proposal-Only محفوظ. شواهد و تصمیم‌های قبلی حذف نشوند.
