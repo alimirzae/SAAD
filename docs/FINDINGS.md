@@ -142,3 +142,6 @@ P118 supports non-speech information in frozen Whisper but not industrial ASD. P
 
 ## R027 — Full-text evidence
 EV228 concept decomposition not calibrated; EV229 fine-grained alignment requires heterogeneous temporal supervision; EV230 gated acoustic residual and text adapter prior art, supervised multimodal Task1. See [R027](../literature/notes/2026-12-23-attribute-preservation-audit.md).
+
+## R028 — evidence synthesis
+P070/EV156–158, P057/EV126 negative transfer; P071/EV159–160 physical disentanglement prior art; P033/EV173–175 calibration limits; EV228–230 semantic prior art. New opposing leads abstract/index only, listed in [R028](../literature/notes/2026-12-23-stage07-adversarial-gap-decision.md), not promoted to evidence registry. No new experiments.

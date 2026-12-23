@@ -113,3 +113,6 @@ Owner-directed broadened foundation scope including Whisper; P003 selected HTML 
 
 ## 2026-12-23 — R027
 Three supplied PDFs matched P119–121, no duplicate P; selected full-text evidence EV228–230 and corrected P121 printed pages. literature/notes/2026-12-23-attribute-preservation-audit.md. 121/230/69. Candidate confidence-conditioned attribute-preservation design, not accepted novelty. No CI or experiments. Stage 06 ready for handoff recommendation, owner decision pending.
+
+## 2026-12-23 — R028
+Stage 07 adversarial dossier, existing four gap IDs retained; targeted web abstract/index search, access limits recorded; provisional A80/B78/C62/D71 (D gate unresolved), owner decision pending, no independent reviewer. literature/notes/2026-12-23-stage07-adversarial-gap-decision.md. No P/EV/method changes, no experiments or Python/CI.

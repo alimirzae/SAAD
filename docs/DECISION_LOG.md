@@ -66,3 +66,6 @@ D040 · 2026-12-23 · working · ثبت صف منابع و بازگشایی فق
 D041 · 2026-12-23 · owner-directed · مرحله مطالعاتی 02 کافی برای پروپوزال، بازگشایی در صورت نیاز؛ 06 فعال، 07 باز؛ PR02 کل هنوز باز. CLAP اختیاری و K نهایی مصوب نیست.
 
 D042 · 2026-12-23 · owner-directed · Whisper و سایر خانواده‌های بنیادین در مرحله 06 حفظ شوند؛ هیچ backbone از پیش الزام یا حذف نشود. CLAP اختیاری؛ انتخاب روش بعد از گپ، Proposal-Only.
+
+### R028 — reviewer recommendation, not owner decision
+Proposed G03/G01 as primary, G02/G04 as operational criterion, optional H01 and exploratory K0. Owner selection pending; no final gap or architecture; see literature/notes/2026-12-23-stage07-adversarial-gap-decision.md.
