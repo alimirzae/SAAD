@@ -28,3 +28,16 @@
 - PR باید validatorها و unittest را اجرا کند. workflow اعتبارسنجی فقط ساختار/تست کد را بررسی می‌کند، نه صحت علمی.
 
 See also: [CONTRIBUTING.md](CONTRIBUTING.md) · [Agent protocol](docs/AGENT_COLLABORATION_PROTOCOL.md) · [Task board](docs/AGENT_TASK_BOARD.md).
+
+
+## 10. مشارکت چندعاملی / Multi-agent contributions
+
+هر عامل انسانی یا هوش مصنوعی پیش از کار باید [پروتکل مشارکت](docs/AGENT_COLLABORATION_PROTOCOL.md)، [تابلوی وظایف](docs/AGENT_TASK_BOARD.md) و [پرامپت شروع](docs/AGENT_ONBOARDING_PROMPT.md) را بخواند. فقط از طریق Issue یا fork/PR مشارکت کنید؛ مستقیم روی main ننویسید. دسترسی نوشتن عمومی نیست و نباید token/credential درخواست یا منتشر شود.
+
+- ادعا را به واقعیت گزارش‌شده منبع، استنباط داور یا فرضیه پیشنهادی تفکیک کنید؛ برای هر واقعیت DOI/URL و صفحه/بخش/جدول بدهید.
+- پروتکل را دقیق گزارش کنید: machine type در برابر ID، برچسب خرابی مبدأ، K مستقل، داده بی‌برچسب مقصد، دسترسی به خرابی مقصد، threshold و single-query/transductive.
+- شناسه رسمی P/EV/G/H/R را خودسرانه تخصیص ندهید؛ ابتدا DOI/title/version را deduplicate و شناسه موقت پیشنهاد کنید.
+- نظرهای عامل‌ها append-only هستند؛ اختلاف حفظ شود. اکثریت LLM رأی علمی نیست. پذیرش و merge فقط با مالک/نگهدارنده است.
+- PR باید validatorها و unittest را اجرا کند. workflow اعتبارسنجی فقط ساختار/تست کد را بررسی می‌کند، نه صحت علمی.
+
+See also: [CONTRIBUTING.md](CONTRIBUTING.md) · [Agent protocol](docs/AGENT_COLLABORATION_PROTOCOL.md) · [Task board](docs/AGENT_TASK_BOARD.md).

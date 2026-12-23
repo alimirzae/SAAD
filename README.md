@@ -26,3 +26,7 @@ python -m unittest discover -s tests -v
 
 ## مشارکت پژوهشگران و عامل‌ها
 هر پژوهشگر یا AI agent می‌تواند از طریق fork/PR یا GitHub Issue مشارکت کند؛ دسترسی مستقیم به main داده نمی‌شود. ابتدا [راهنمای مشارکت](CONTRIBUTING.md)، [پروتکل عامل‌ها](docs/AGENT_COLLABORATION_PROTOCOL.md)، [تابلوی وظایف](docs/AGENT_TASK_BOARD.md) و [پرامپت شروع](docs/AGENT_ONBOARDING_PROMPT.md) را بخوانید. قالب‌های Issue برای گپ، شاهد مقاله و داوری متن پروپوزال فعال‌اند. اعتبارسنجی ساختاری در GitHub Actions اجرا می‌شود؛ تأیید علمی و merge با مالک است.
+
+
+## مشارکت پژوهشگران و عامل‌ها
+هر پژوهشگر یا AI agent می‌تواند از طریق fork/PR یا GitHub Issue مشارکت کند؛ دسترسی مستقیم به main داده نمی‌شود. ابتدا [راهنمای مشارکت](CONTRIBUTING.md)، [پروتکل عامل‌ها](docs/AGENT_COLLABORATION_PROTOCOL.md)، [تابلوی وظایف](docs/AGENT_TASK_BOARD.md) و [پرامپت شروع](docs/AGENT_ONBOARDING_PROMPT.md) را بخوانید. قالب‌های Issue برای گپ، شاهد مقاله و داوری متن پروپوزال فعال‌اند. اعتبارسنجی ساختاری در GitHub Actions اجرا می‌شود؛ تأیید علمی و merge با مالک است.

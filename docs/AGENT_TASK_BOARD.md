@@ -12,7 +12,7 @@ Can binary airborne-microphone ASD transfer to a previously unseen **machine typ
 | AGT-03 | High | Compare weak-fault evidence under nuisance/noise: P073, P127, P071, P007, P124, P126; identify solved vs open aspects. | Open |
 | AGT-04 | Critical | Propose at least three competing gap formulations; include strongest counterevidence, feasibility, falsification and reviewer-style rejection argument. | Open |
 | AGT-05 | High | Draft proposal-ready problem statement/objectives/RQs only after AGT-01–04; clearly mark draft. | Blocked on AGT-04 |
-| AGT-06 | Medium | Test the literature case for Whisper/BEATs/CLAP/FISHER beyond matched audio-only features; language optional. | Open |
+| AGT-06 | Medium | Evaluate whether Whisper/BEATs/CLAP/FISHER contributes beyond matched audio-only features; language optional. | Open |
 | AGT-07 | High | Audit public datasets for independent rotating types, microphone modality, labels, sessions, nuisance factors and license. No download or experiment. | Open |
 
 ## Deferred paper acquisition — owner will download later
