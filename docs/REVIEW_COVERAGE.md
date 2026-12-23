@@ -143,7 +143,7 @@
 | [P121](../literature/notes/2026-12-23-foundation-models-and-concepts.md) | partial_text_reviewed | ندارد | تکمیل بخش‌های باز |
 | [P122](../literature/notes/2026-12-23-stage07-mechanism-counterexamples.md) | partial_text_reviewed | ندارد | تکمیل بخش‌های باز |
 | [P123](../literature/notes/2026-12-23-stage07-mechanism-counterexamples.md) | partial_text_reviewed | ندارد | تکمیل بخش‌های باز |
-| [P124](../literature/notes/2026-12-23-stage07-mechanism-counterexamples.md) | abstract_reviewed | ندارد | دریافت متن در صورت نیاز تصمیم‌ساز |
+| [P124](../literature/notes/P124.md) | partial_text_reviewed | ندارد | تکمیل بخش‌های باز |
 | [P125](../literature/notes/2026-12-23-stage07-mechanism-counterexamples.md) | abstract_reviewed | ندارد | دریافت متن در صورت نیاز تصمیم‌ساز |
 | [P126](../literature/notes/P126.md) | partial_text_reviewed | ندارد | تکمیل بخش‌های باز |
 | [P127](../literature/notes/P127.md) | partial_text_reviewed | ندارد | تکمیل بخش‌های باز |

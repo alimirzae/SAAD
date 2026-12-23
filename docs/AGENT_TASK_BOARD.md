@@ -7,13 +7,13 @@ Can binary airborne-microphone ASD transfer to a previously unseen **machine typ
 ## Open tasks
 | Task | Priority | Required output | State |
 |---|---|---|---|
-| AGT-01 | Critical | Audit P124/P126/P128: machine type/ID, source labels, target data access, target anomaly exposure, independent K, threshold and inference mode. | Open |
-| AGT-02 | Critical | Search for a direct counterexample satisfying all strict Track N conditions; include query log and screened candidates, not just titles. | Open |
-| AGT-03 | High | Compare weak-fault evidence under nuisance/noise: P073, P127, P071, P007, P124, P126; identify solved vs open aspects. | Open |
-| AGT-04 | Critical | Propose at least three competing gap formulations; include strongest counterevidence, feasibility, falsification and reviewer-style rejection argument. | Open |
+| AGT-01 | Critical | Audit P124/P126/P128: machine type/ID, source labels, target data access, target anomaly exposure, independent K, threshold and inference mode. | [Issue](https://github.com/alimirzae/SAAD/issues/1) · Open |
+| AGT-02 | Critical | Search for a direct counterexample satisfying all strict Track N conditions; include query log and screened candidates, not just titles. | [Issue](https://github.com/alimirzae/SAAD/issues/2) · Open |
+| AGT-03 | High | Compare weak-fault evidence under nuisance/noise: P073, P127, P071, P007, P124, P126; identify solved vs open aspects. | [Issue](https://github.com/alimirzae/SAAD/issues/3) · Open |
+| AGT-04 | Critical | Propose at least three competing gap formulations; include strongest counterevidence, feasibility, falsification and reviewer-style rejection argument. | [Issue](https://github.com/alimirzae/SAAD/issues/4) · Open |
 | AGT-05 | High | Draft proposal-ready problem statement/objectives/RQs only after AGT-01–04; clearly mark draft. | Blocked on AGT-04 |
-| AGT-06 | Medium | Evaluate whether Whisper/BEATs/CLAP/FISHER contributes beyond matched audio-only features; language optional. | Open |
-| AGT-07 | High | Audit public datasets for independent rotating types, microphone modality, labels, sessions, nuisance factors and license. No download or experiment. | Open |
+| AGT-06 | Medium | Evaluate whether Whisper/BEATs/CLAP/FISHER contributes beyond matched audio-only features; language optional. | [Issue](https://github.com/alimirzae/SAAD/issues/5) · Open |
+| AGT-07 | High | Audit public datasets for independent rotating types, microphone modality, labels, sessions, nuisance factors and license. No download or experiment. | [Issue](https://github.com/alimirzae/SAAD/issues/6) · Open |
 
 ## Deferred paper acquisition — owner will download later
 These are intentionally deferred and do **not** block gap discovery. Do not mark as downloaded/full-text reviewed until actually supplied or examined from a verifiable source.
@@ -26,7 +26,7 @@ These are intentionally deferred and do **not** block gap discovery. Do not mark
 | P125 | LoRA-Efficient Multi-Task Learning with Joint Semantic and Paralinguistic Distillation, DOI 10.3390/electronics15204741 | Foundation speech-model attribute distillation | Abstract/index only; deferred |
 | P055 supplement | CSML Supporting Information, DOI 10.1002/aisy.202501454 | Exact K, segment grouping and threshold details | Retrieval failed; deferred |
 
-Owner may later attach PDFs for analysis. Do not commit copyrighted PDFs to this public repository.
+[Deferred download issue](https://github.com/alimirzae/SAAD/issues/7). Owner may later attach PDFs for analysis. Do not commit copyrighted PDFs to this public repository.
 
 ## Contribution workflow
 Read [agent protocol](AGENT_COLLABORATION_PROTOCOL.md), use [onboarding prompt](AGENT_ONBOARDING_PROMPT.md), and submit via GitHub Issue Forms or fork PR. Claim a task in its issue or state the task ID in the PR. Only the owner accepts findings, assigns official IDs and merges.
