@@ -77,3 +77,6 @@ Confidence-conditioned acoustic attribute preservation with measured invariance/
 
 ## R028 — provisional ranking (not accepted novelty)
 G03/G01 A 80/100, G02/G04 B 78/100, G01/H01 C 62/100, strict K0 exploratory D 71/100 but feasibility gate unresolved. Scores subjective under existing weights, A/B close; prior art LOEV, equivariant tempo and speech attribute distillation constrains R027. Proposed A primary, B operational criterion, C optional, D exploratory. No new gap ID or final acceptance. [Dossier](../literature/notes/2026-12-23-stage07-adversarial-gap-decision.md).
+
+## R029 — mechanism-level counterexamples
+P122 LOEV selective invariance precedent, P123 supervised acoustic DG, P124/P125 abstract-level. Difference loss derived from pointwise labels; confidence weighting may suppress weak evidence. No accepted novelty; compare regression-only and confidence-only controls, see literature/notes/2026-12-23-stage07-mechanism-counterexamples.md.

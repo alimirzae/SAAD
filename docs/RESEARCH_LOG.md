@@ -116,3 +116,6 @@ Three supplied PDFs matched P119–121, no duplicate P; selected full-text evide
 
 ## 2026-12-23 — R028
 Stage 07 adversarial dossier, existing four gap IDs retained; targeted web abstract/index search, access limits recorded; provisional A80/B78/C62/D71 (D gate unresolved), owner decision pending, no independent reviewer. literature/notes/2026-12-23-stage07-adversarial-gap-decision.md. No P/EV/method changes, no experiments or Python/CI.
+
+## 2026-12-23 — R029
+Targeted mechanism counterexamples: P122–125/EV231–234 (two selected text, two abstract/index), existing P007/P063/P071 notes rechecked. Acquisition priorities and redundancy/observability critique in literature/notes/2026-12-23-stage07-mechanism-counterexamples.md. 125/234/69. PDF screenshots LOEV failed. No experiments or Python/CI; PR03 open.

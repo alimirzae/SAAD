@@ -145,3 +145,6 @@ EV228 concept decomposition not calibrated; EV229 fine-grained alignment require
 
 ## R028 — evidence synthesis
 P070/EV156–158, P057/EV126 negative transfer; P071/EV159–160 physical disentanglement prior art; P033/EV173–175 calibration limits; EV228–230 semantic prior art. New opposing leads abstract/index only, listed in [R028](../literature/notes/2026-12-23-stage07-adversarial-gap-decision.md), not promoted to evidence registry. No new experiments.
+
+## R029 — literature findings
+EV231–234 constrain selective invariance, physical spectral DG, adversarial enhancement and foundation speech distillation. P007 already exists, not duplicated. Source regime and access limitations in literature/notes/2026-12-23-stage07-mechanism-counterexamples.md.

@@ -2,17 +2,17 @@
 
 خروجی خودکار از [بانک منابع](../literature/papers.csv)، [شواهد](../literature/evidence.csv) و [جدول روش‌ها](../literature/method_matrix.csv).
 
-121 رکورد، 230 شاهد، 69 ردیف روش و 52 رکورد بدون ردیف روش.
+125 رکورد، 234 شاهد، 69 ردیف روش و 56 رکورد بدون ردیف روش.
 
 رکورد می‌تواند مقاله، مرور، گزارش، نسخه یا داده باشد. وجود ردیف به معنی استخراج کامل همهٔ فیلدها نیست. برچسب مرور کامل ارزیابی موجود در بانک است و تأیید داور یا بازتولید مستقل نیست.
 
 | سطح دسترسی ثبت‌شده | رکورد | دارای ردیف روش | بدون ردیف |
 |---|---:|---:|---:|
-| abstract_reviewed | 2 | 1 | 1 |
+| abstract_reviewed | 4 | 1 | 3 |
 | candidate | 2 | 0 | 2 |
 | full_text_reviewed | 16 | 16 | 0 |
 | metadata_verified | 22 | 1 | 21 |
-| partial_text_reviewed | 79 | 51 | 28 |
+| partial_text_reviewed | 81 | 51 | 30 |
 
 ## اقدام بعد به تفکیک شناسه
 
@@ -141,3 +141,7 @@
 | [P119](../literature/notes/2026-12-23-foundation-models-and-concepts.md) | partial_text_reviewed | ندارد | تکمیل بخش‌های باز |
 | [P120](../literature/notes/2026-12-23-foundation-models-and-concepts.md) | partial_text_reviewed | ندارد | تکمیل بخش‌های باز |
 | [P121](../literature/notes/2026-12-23-foundation-models-and-concepts.md) | partial_text_reviewed | ندارد | تکمیل بخش‌های باز |
+| [P122](../literature/notes/2026-12-23-stage07-mechanism-counterexamples.md) | partial_text_reviewed | ندارد | تکمیل بخش‌های باز |
+| [P123](../literature/notes/2026-12-23-stage07-mechanism-counterexamples.md) | partial_text_reviewed | ندارد | تکمیل بخش‌های باز |
+| [P124](../literature/notes/2026-12-23-stage07-mechanism-counterexamples.md) | abstract_reviewed | ندارد | دریافت متن در صورت نیاز تصمیم‌ساز |
+| [P125](../literature/notes/2026-12-23-stage07-mechanism-counterexamples.md) | abstract_reviewed | ندارد | دریافت متن در صورت نیاز تصمیم‌ساز |
