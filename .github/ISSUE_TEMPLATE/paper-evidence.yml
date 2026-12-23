@@ -1,0 +1,65 @@
+name: Paper / evidence submission
+description: Add a paper candidate or page-level evidence audit without duplicates.
+title: "[PAPER] "
+labels: [documentation, help wanted]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check literature/papers.csv for DOI/title/version duplicates. Do not upload copyrighted PDFs. Maintainer assigns official P/EV IDs.
+  - type: input
+    id: base
+    attributes:
+      label: Base commit SHA
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Exact title
+    validations:
+      required: true
+  - type: input
+    id: doi
+    attributes:
+      label: DOI or stable identifier
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Primary-source URL
+    validations:
+      required: true
+  - type: textarea
+    id: protocol
+    attributes:
+      label: Dataset and protocol
+      description: Modality, machine type/ID, split, source/target labels, independent recordings, K, target batch and anomaly access.
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Architecture, training and scoring
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: Results and exact locators
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: Limitations, reviewer critique and relevance
+    validations:
+      required: true
+  - type: dropdown
+    id: access
+    attributes:
+      label: Access level actually inspected
+      options: [Metadata only, Abstract only, Selected full-text sections, Full text reviewed]
+    validations:
+      required: true

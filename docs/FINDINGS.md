@@ -148,3 +148,13 @@ P070/EV156–158, P057/EV126 negative transfer; P071/EV159–160 physical disent
 
 ## R029 — literature findings
 EV231–234 constrain selective invariance, physical spectral DG, adversarial enhancement and foundation speech distillation. P007 already exists, not duplicated. Source regime and access limitations in literature/notes/2026-12-23-stage07-mechanism-counterexamples.md.
+
+
+## R030 — literature findings (not SAAD experiments)
+| ID | Finding | Evidence | Limitation |
+|---|---|---|---|
+| F064 | FE-DGCAN combines periodic/global feature enhancement with unsupervised graph/adversarial cross-domain MASD | EV235 | Exact target sample access, K and machine-type split unknown in preview |
+| F065 | CBGN performs target-free acoustic causal source/channel disentanglement across held-out MIMII fan IDs | EV236 | Uses source fault labels; same machine type; not normal-only cross-type |
+| F066 | Empirical-Bayesian multi-impact model detects weak periodic transients in correlated industrial noise | EV237 | Specific fault mechanism and one facility; no cross-type K protocol |
+| F067 | Pretrained-audio semantic pseudolabeling and disentangled cross-domain ASD is a direct 2026 competitor | EV238 | Abstract only; target supervision/K and transductive access unknown |
+| F068 | GMM, stationarity filtering and temporal integration reduce false alarms in one harsh industrial stock-house setting | EV239 | Recreated faults, fixed facility, no strict K or cross-type evaluation |

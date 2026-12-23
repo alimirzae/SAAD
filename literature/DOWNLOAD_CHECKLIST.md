@@ -2,6 +2,20 @@
 
 Registry blob: 4d8ae23ded1105aa06221b7236585132c2d430e3. A = priority manual acquisition/precise version or supplement; B = direct or important comparator, partial audit; C = background or already adequately reviewed for present stage. Full-text reviewed is a registry label, not a local PDF inventory. No PDF found by repository code search; this does not prove absence in all storage. Do not upload copyrighted PDFs to this public repository. DOI strings are registry metadata, not newly verified; arXiv links provided when journal DOI missing. P055 requires supplementary materials as well. P006 is a benchmark page, not a paper.
 
+## R030 — Deferred by owner (do not download now)
+
+مالک خواسته دریافت دستی این موارد به بعد موکول شود تا جست‌وجوی گپ متوقف نشود. وضعیت «deferred» به معنی دریافت یا بررسی متن کامل نیست. هیچ PDF دارای حق نشر به مخزن عمومی افزوده نشود.
+
+| Queue | Paper | Why needed | Status |
+|---|---|---|---|
+| Q01 / P128 | [Pseudolabel-Guided Disentangled Representation Learning for Cross-Domain ASD](https://doi.org/10.1109/TII.2026.3697510) | نزدیک‌ترین رقیب مدل بنیادین صوتی + pseudo-label معنایی + جداسازی دامنه | چکیده فقط؛ دریافت کامل بعداً |
+| Q02 / P126 | [Acoustic Fault Diagnosis in Heterogeneous Environments via Causal Disentanglement](https://doi.org/10.1088/1361-6501/ae7aaa) | رقیب مستقیم جداسازی منبع خرابی/کانال | نسخه accepted manuscript آنلاین مطالعه شده؛ دانلود محلی اختیاری و مؤخر |
+| P124 | [FE-DGCAN](https://doi.org/10.1016/j.eswa.2026.133159) | رقیب مستقیم unsupervised cross-domain MASD | پیش‌نمایش ناشر؛ متن کامل بعداً |
+| P125 | [LoRA-Efficient Multi-Task Learning with Joint Semantic and Paralinguistic Distillation](https://doi.org/10.3390/electronics15204741) | رقیب مجاور تقطیر صفات آکوستیکی/معنایی در مدل بنیادین گفتار | چکیده/نمایه؛ متن کامل بعداً |
+| P055 supplement | [CSML Supporting Information](https://advanced.onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1002%2Faisy.202501454&file=aisy70399-sup-0001-SuppData-S1.pdf) | تعیین K مستقل، segment grouping و منشأ threshold | دریافت ناموفق؛ بعداً |
+
+این صف با [تابلوی وظایف عامل‌ها](../docs/AGENT_TASK_BOARD.md) همگام است. نبود متن کامل یک مورد، جست‌وجوی سایر گپ‌ها را متوقف نمی‌کند. وضعیت فقط پس از دریافت واقعی فایل یا بررسی منبع مجاز به‌روزرسانی شود.
+
 ## A
 
 | ID | Title | Year | DOI (registry) | Source | Status |

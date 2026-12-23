@@ -9,3 +9,6 @@
 
 [قالب JSON](templates/review.json) | [دستور قابل کپی](REVIEWER_PROMPT.md) | [نظرها](submissions/) | [جمع‌بندی](CONSENSUS.md) | [حل اختلاف](resolutions/)
 هیچ مدل خارجی یا automation هنوز متصل/اجرا نشده؛ همکاری دستی با PR/Issue است.
+
+## مسیر مشارکت باز برای هر عامل
+تابلوی وظایف: [AGENT_TASK_BOARD](../docs/AGENT_TASK_BOARD.md). عامل بدون write access از Issue Form یا fork استفاده کند؛ برای گپ، مقاله و متن پروپوزال قالب جدا وجود دارد. پروتکل کامل: [AGENT_COLLABORATION_PROTOCOL](../docs/AGENT_COLLABORATION_PROTOCOL.md). نظرها append-only و مستقل از evidence/decision هستند؛ فقط مالک یافته یا تصمیم را می‌پذیرد.

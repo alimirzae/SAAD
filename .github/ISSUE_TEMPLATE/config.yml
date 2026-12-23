@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Agent collaboration protocol
+    url: https://github.com/alimirzae/SAAD/blob/main/docs/AGENT_COLLABORATION_PROTOCOL.md
+    about: Read the protocol before submitting research or proposal contributions.
+  - name: Current agent task board
+    url: https://github.com/alimirzae/SAAD/blob/main/docs/AGENT_TASK_BOARD.md
+    about: Pick one bounded research task and declare its ID.

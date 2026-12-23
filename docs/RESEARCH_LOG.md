@@ -119,3 +119,6 @@ Stage 07 adversarial dossier, existing four gap IDs retained; targeted web abstr
 
 ## 2026-12-23 — R029
 Targeted mechanism counterexamples: P122–125/EV231–234 (two selected text, two abstract/index), existing P007/P063/P071 notes rechecked. Acquisition priorities and redundancy/observability critique in literature/notes/2026-12-23-stage07-mechanism-counterexamples.md. 125/234/69. PDF screenshots LOEV failed. No experiments or Python/CI; PR03 open.
+
+## R030 — 2026-12-23 — Gap search and multi-agent enablement
+Base: 5779199bef8987c7b4c5767ea560f69141b4cda8. New evidence P124/P126/P127/P128/P073; EV235–239; registry 128/239/69. FE-DGCAN, CBGN, Pichler impact model, pseudolabel ASD and industrial reliability preview compared. Broad mechanism claims rejected; candidate narrowed to strict normal-only K target information budget + unseen machine type + no target faults/batch. This remains a protocol-defined hypothesis, not a novelty verdict. Manual downloads deferred per owner. Added open contribution protocol, task board, onboarding prompt, issue forms, PR template and validation workflow. No training/data downloads/experiments; workflow not yet observed running. Next AGT-01–04. PR03 open.

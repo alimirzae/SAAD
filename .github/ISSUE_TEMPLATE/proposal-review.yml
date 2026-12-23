@@ -1,0 +1,59 @@
+name: Proposal section review
+description: Critique a proposal draft for logic, evidence, feasibility and novelty.
+title: "[PROPOSAL] "
+labels: [documentation, help wanted]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Draft text is not an approved research decision. Do not invent results or claim the gap is accepted.
+  - type: input
+    id: base
+    attributes:
+      label: Base commit SHA
+    validations:
+      required: true
+  - type: input
+    id: task
+    attributes:
+      label: Task ID
+      placeholder: AGT-05
+    validations:
+      required: true
+  - type: input
+    id: section
+    attributes:
+      label: Proposal section
+    validations:
+      required: true
+  - type: textarea
+    id: text
+    attributes:
+      label: Draft or excerpt
+    validations:
+      required: true
+  - type: textarea
+    id: critique
+    attributes:
+      label: Critical review and counterarguments
+    validations:
+      required: true
+  - type: textarea
+    id: citations
+    attributes:
+      label: Citation audit with exact locators
+    validations:
+      required: true
+  - type: textarea
+    id: feasibility
+    attributes:
+      label: Feasibility and falsification
+    validations:
+      required: true
+  - type: dropdown
+    id: independence
+    attributes:
+      label: Prior exposure
+      options: [Independent of prior reviews, Seen prior reviews, Not independent, Unknown]
+    validations:
+      required: true

@@ -80,3 +80,9 @@ G03/G01 A 80/100, G02/G04 B 78/100, G01/H01 C 62/100, strict K0 exploratory D 71
 
 ## R029 — mechanism-level counterexamples
 P122 LOEV selective invariance precedent, P123 supervised acoustic DG, P124/P125 abstract-level. Difference loss derived from pointwise labels; confidence weighting may suppress weak evidence. No accepted novelty; compare regression-only and confidence-only controls, see literature/notes/2026-12-23-stage07-mechanism-counterexamples.md.
+
+
+## R030 — adversarial narrowing after 2026 direct competitors
+P124/EV235 (FE-DGCAN), P126/EV236 (CBGN), P127/EV237 (Bayesian impact detection), P128/EV238 (pretrained-audio semantic pseudolabel ASD), and P073/EV239 (industrial weak-impact/noise robustness) further rule out generic claims for feature preservation, periodicity enhancement, causal source/channel disentanglement, semantic pseudolabeling, and weak-impact detection. P002 and P055 already cover few-shot support/prototype variants; P018 covers normal-only latent prediction with known machine-ID classification. Do not promote any of these broad mechanisms as the gap.
+
+**Narrow candidate for PR03 validation (not accepted novelty):** binary airborne-microphone ASD for a previously unseen *machine type* with source-normal-only learning and exactly K=1,3,5,10 independent healthy target recordings; no target fault labels, no transductive unlabeled target batch, all target fitting/selection/calibration counted in K, single-recording inference. K=0 and source-fault-supervised transfer are separate tracks. The potential gap is the combination of information-access constraints and preserving anomaly sensitivity under nuisance shifts, not any one loss or encoder. Search for a paper satisfying all conditions; if found, reject or revise. See [R030](../literature/notes/2026-12-23-gap-search-r030.md) and [agent tasks](AGENT_TASK_BOARD.md). All G01–G04 remain open; no new G ID or final architecture.

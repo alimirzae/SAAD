@@ -1,5 +1,9 @@
 # حافظه دائمی پژوهش SAAD
 
+## R030 — جست‌وجوی گپ و همکاری چندعاملی
+
+[پرونده گپ](../literature/notes/2026-12-23-gap-search-r030.md): P124/P126/P127/P128/P073 و رقبای P002/P055/P018 بررسی تکمیلی شدند؛ 128 رکورد/239 شاهد/69 روش. ادعای عمومی حفظ ویژگی/ناوردایی/جداسازی علّی/معنا/ضعف ضربه به‌تنهایی رد است. گپ نامزد به تقاطع پروتکل normal-only، K مستقل سالم 1/3/5/10، machine-type-held-out، بدون target fault و بدون batch transduction محدود شد؛ هنوز novelty تأیید نشده. دانلود Q01/Q02/P124/P125/ضمیمه P055 به درخواست مالک به صف مؤخر منتقل شد و مانع PR03 نیست. [تابلوی عامل‌ها](AGENT_TASK_BOARD.md)، [پروتکل](AGENT_COLLABORATION_PROTOCOL.md)، [پرامپت](AGENT_ONBOARDING_PROMPT.md). GitHub Issue Forms، PR template و workflow اعتبارسنجی ایجاد شد. Proposal-Only؛ merge و تصمیم علمی فقط با مالک.
+
 ## R029 — نقد سازوکار و صف تهیه منابع
 
 [پرونده](../literature/notes/2026-12-23-stage07-mechanism-counterexamples.md)؛ LOEV و AP-CANet بخش‌های منتخب متن، FE-DGCAN و LoRA speech distillation چکیده/نمایه؛ P122–125 و EV231–234 بدون تکرار. 125/234/69. نقد مهم: loss اختلاف صفات از اهداف نقطه‌ای مشتق می‌شود؛ ارزش مستقل آن و اثر وزن اعتماد بر شواهد ضعیف اثبات نشده. Q01/Q02/P124 اولویت دریافت، P125 و ضمیمه P055 مشروط. A نامزد اصلی، B جایگزین؛ مرحله 07/PR03 باز، Proposal-Only، مدل و زبان اختیاری، بدون اجرا.

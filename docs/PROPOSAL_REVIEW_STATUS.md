@@ -33,3 +33,7 @@ R020: 108 رکورد، 214 شاهد، 69 ردیف روش، 16 برچسب مرو�
 
 ## R029
 07: ممیزی مخالف دقیق‌تر؛ پیشینه LOEV، AP-CANet و دو سرنخ جدید ثبت شد. Q01/Q02/P124 اولویت متن کامل؛ گپ و روش مصوب نیستند. [گزارش](../literature/notes/2026-12-23-stage07-mechanism-counterexamples.md).
+
+
+## R030 — 2026-12-23
+PR03: شواهد جدید P124/P126/P127/P128/P073 نشان می‌دهد ادعاهای عمومی حفظ ویژگی، causal disentanglement، cross-domain ASD، semantic pseudolabel و weak-impact detection به‌تنهایی نو نیستند. گپ نامزد به پروتکل strict normal-only K=1/3/5/10، machine-type-held-out، بدون target faults و بدون target batch محدود شد؛ هنوز نیازمند جست‌وجوی مخالف و تأیید مالک است. دریافت Q01/Q02/P124/P125/P055 supplement به درخواست مالک deferred است. همکاری چندعاملی از طریق Issue/PR، تابلوی وظایف و CI ساختاری فعال شد. [گزارش](../literature/notes/2026-12-23-gap-search-r030.md).

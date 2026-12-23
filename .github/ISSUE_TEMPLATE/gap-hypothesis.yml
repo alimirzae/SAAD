@@ -1,0 +1,62 @@
+name: Gap hypothesis / counterexample
+description: Propose or challenge a research gap with traceable evidence.
+title: "[GAP] "
+labels: [help wanted]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Read AGENTS.md and docs/AGENT_COLLABORATION_PROTOCOL.md first. A gap is not accepted by opening an issue. Include counterevidence and a falsification test.
+  - type: input
+    id: base
+    attributes:
+      label: Base commit SHA
+      description: Exact main commit inspected.
+    validations:
+      required: true
+  - type: input
+    id: task
+    attributes:
+      label: Task ID
+      placeholder: AGT-02
+    validations:
+      required: true
+  - type: textarea
+    id: gap
+    attributes:
+      label: Proposed gap or counterexample
+      description: One bounded, falsifiable statement.
+    validations:
+      required: true
+  - type: textarea
+    id: closest
+    attributes:
+      label: Closest competitors and exact protocol differences
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Primary-source evidence with locators
+    validations:
+      required: true
+  - type: textarea
+    id: protocol
+    attributes:
+      label: Information-access protocol
+      description: Machine type/ID; source fault labels; target normal K; target unlabeled batch; target anomalies; threshold; inference mode.
+    validations:
+      required: true
+  - type: textarea
+    id: falsification
+    attributes:
+      label: Strongest counterevidence and falsification test
+    validations:
+      required: true
+  - type: dropdown
+    id: independence
+    attributes:
+      label: Prior exposure
+      options: [Independent of prior agent reviews, Read prior reviews, Not independent, Unknown]
+    validations:
+      required: true
