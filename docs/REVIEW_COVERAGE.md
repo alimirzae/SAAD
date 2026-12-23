@@ -2,7 +2,7 @@
 
 خروجی خودکار از [بانک منابع](../literature/papers.csv)، [شواهد](../literature/evidence.csv) و [جدول روش‌ها](../literature/method_matrix.csv).
 
-108 رکورد، 214 شاهد، 69 ردیف روش و 39 رکورد بدون ردیف روش.
+117 رکورد، 223 شاهد، 69 ردیف روش و 48 رکورد بدون ردیف روش.
 
 رکورد می‌تواند مقاله، مرور، گزارش، نسخه یا داده باشد. وجود ردیف به معنی استخراج کامل همهٔ فیلدها نیست. برچسب مرور کامل ارزیابی موجود در بانک است و تأیید داور یا بازتولید مستقل نیست.
 
@@ -12,7 +12,7 @@
 | candidate | 2 | 0 | 2 |
 | full_text_reviewed | 16 | 16 | 0 |
 | metadata_verified | 22 | 1 | 21 |
-| partial_text_reviewed | 67 | 51 | 16 |
+| partial_text_reviewed | 76 | 51 | 25 |
 
 ## اقدام بعد به تفکیک شناسه
 
@@ -128,3 +128,12 @@
 | [P106](../literature/notes/2026-12-22-cross-type-audit.md) | partial_text_reviewed | دارد | تکمیل بخش‌های باز |
 | [P107](../literature/notes/2026-12-22-cross-type-audit.md) | abstract_reviewed | دارد | دریافت متن و کنترل ادعا |
 | [P108](../literature/notes/2026-12-22-cross-type-audit.md) | metadata_verified | دارد | تعیین دسترسی و ارتباط |
+| [P109](../literature/notes/2026-12-23-acquired-papers.md) | partial_text_reviewed | ندارد | تکمیل بخش‌های باز |
+| [P110](../literature/notes/2026-12-23-acquired-papers.md) | partial_text_reviewed | ندارد | تکمیل بخش‌های باز |
+| [P111](../literature/notes/2026-12-23-acquired-papers.md) | partial_text_reviewed | ندارد | تکمیل بخش‌های باز |
+| [P112](../literature/notes/2026-12-23-acquired-papers.md) | partial_text_reviewed | ندارد | تکمیل بخش‌های باز |
+| [P113](../literature/notes/2026-12-23-acquired-papers.md) | partial_text_reviewed | ندارد | تکمیل بخش‌های باز |
+| [P114](../literature/notes/2026-12-23-acquired-papers.md) | partial_text_reviewed | ندارد | تکمیل بخش‌های باز |
+| [P115](../literature/notes/2026-12-23-acquired-papers.md) | partial_text_reviewed | ندارد | تکمیل بخش‌های باز |
+| [P116](../literature/notes/2026-12-23-acquired-papers.md) | partial_text_reviewed | ندارد | تکمیل بخش‌های باز |
+| [P117](../literature/notes/2026-12-23-acquired-papers.md) | partial_text_reviewed | ندارد | تکمیل بخش‌های باز |

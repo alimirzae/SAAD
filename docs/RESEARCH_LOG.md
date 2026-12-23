@@ -101,3 +101,6 @@ Base 8279bae47f1aadb891b8da9c6f12685e54312ec3. Five SciSpace search missions doc
 
 ## 2026-12-23 — R023
 ممیزی هدفمند دانش معنایی، Q05 تأیید شناسنامه، Martel و M2D-CLAP بخش‌های منتخب HTML، Paissan چکیده رسمی (تصویر PDF ناموفق)، تفکیک بازیابی صفات/هم‌ترازی/تصمیم. literature/notes/2026-12-23-semantic-grounding-audit.md. بدون P/EV جدید، اجرای آزمایش یا CI؛ مرحله 06 باز.
+
+## 2026-12-23 — R024
+12 files, 10 works, 9 new P109–117 / EV215–223; P023 existing, duplicate preprint and HTML alias omitted. Selected page review; no raw PDFs, no experiments, no CI execution. Coverage updated to 117/223/69; literature/notes/2026-12-23-acquired-papers.md.

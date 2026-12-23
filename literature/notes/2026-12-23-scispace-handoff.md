@@ -36,3 +36,15 @@ Owner reports several papers queued for download and two or three unavailable; e
 Upon receipt of a PDF, record exact title/DOI/version, lawful access, date, pages/table and match P ID or create one after dedup. Extract sensor, source labels, total K across domains, target access, held-out type/ID/condition, training/inference/loss/threshold, quantitative findings, author limitations and strongest contrary evidence. Distinguish abstract vs full text. If unavailable, record title and reason, leave unknown fields and seek author preprint/repository only if it can change gap selection. No repeated identical retrieval attempts; no downloading all leads as gate. No raw copyrighted PDFs in public repo.
 ## Status
 Five search missions executed, analysis and synthesis not yet closed. Earlier ~80% phase-2 estimate was qualitative, not a measured metric. PR02 remains largely ready / targeted follow-up pending. Next: read acquired decisive PDFs Q01–Q06/Q13–Q15 when supplied, prioritize by gap impact; then complete comparison table and PR03 decision with owner. No architecture, title or gap accepted. No execution of thesis.
+
+## R024 acquisition update (supersedes unconfirmed status for listed rows only)
+- Q03 → P109: owner PDF received, partial review.
+- Q15 → P110: owner PDF received, partial review.
+- Q16 → P111: owner PDF received, partial review.
+- Q04 → P112: owner PDF received, partial review.
+- S06-A → P113: owner PDF received, partial review.
+- Q10 → P114: owner PDF received, partial review.
+- Q12 → P115: owner PDF received, partial review.
+- Q14 → P116: owner PDF received, partial review.
+- Q13 → P117: owner PDF received, partial review.
+- Q11 → P023: owner PDF received; duplicate alias skipped.
