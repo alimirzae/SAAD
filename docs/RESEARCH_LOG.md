@@ -122,3 +122,7 @@ Targeted mechanism counterexamples: P122–125/EV231–234 (two selected text, t
 
 ## R030 — 2026-12-23 — Gap search and multi-agent enablement
 Base: 5779199bef8987c7b4c5767ea560f69141b4cda8. New evidence P124/P126/P127/P128/P073; EV235–239; registry 128/239/69. FE-DGCAN, CBGN, Pichler impact model, pseudolabel ASD and industrial reliability preview compared. Broad mechanism claims rejected; candidate narrowed to strict normal-only K target information budget + unseen machine type + no target faults/batch. This remains a protocol-defined hypothesis, not a novelty verdict. Manual downloads deferred per owner. Added open contribution protocol, task board, onboarding prompt, issue forms, PR template and validation workflow. No training/data downloads/experiments; workflow not yet observed running. Next AGT-01–04. PR03 open.
+
+
+## 2026-12-24 — SC-SAAD foundation full-text audit
+Three supplied PDFs inspected (LFC 16 pp, YOTO v1 18 pp, CSML publisher print 25 pp); hashes, sections, methods, results, limitations and proposal corrections in ../literature/notes/2026-12-24-sc-saad-foundation-audit.md. P055 deduplicated; LFC/YOTO temporary aliases, no official IDs or registry counts changed. Continue proposal conditionally; supplement S1/S3 not supplied; structural identifiability and strict independent recordings remain open. No experiment or model execution; local validators not available via connector.
