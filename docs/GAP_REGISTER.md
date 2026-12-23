@@ -68,3 +68,6 @@ G04/T1 and D (working RG04/RG07, no ID merge): EV176–182 establish known confo
 
 ## R025 — qualification, no new accepted gap
 Acoustic evidence-grounded semantic alignment is a candidate mechanism for G01/G03/H01, not confirmed novelty. P113 shows text/audio asymmetry outside industrial ASD; P114/P117 constrain nonsemantic alternatives. Compare matched data budgets and attribute-only control; see [R025](../literature/notes/2026-12-23-semantic-comparator-synthesis.md).
+
+## R026 — Novelty qualification
+Generic concept bottleneck/decomposition, frame-level alignment and auxiliary acoustic branch with text adaptation have adjacent prior art P119–121. Physical evidence consistency under strict low-shot airborne ASD is still candidate; no final gap. Keep non-CLAP backbones, speech models and numeric-only controls.

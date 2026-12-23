@@ -107,3 +107,6 @@ Base 8279bae47f1aadb891b8da9c6f12685e54312ec3. Five SciSpace search missions doc
 
 ## 2026-12-23 — R025
 Owner-directed stage status documentation. Stage 02 sufficient for proposal with conditional reopening; stage 06 active. Selected acquired full-text sections P113/P114/P117 checked; literature/notes/2026-12-23-semantic-comparator-synthesis.md. No new P/EV or method rows, experiment, CI, final gap or architecture; PR02 not fully accepted.
+
+## 2026-12-23 — R026
+Owner-directed broadened foundation scope including Whisper; P003 selected HTML table, P118–121/EV224–227 deduplicated and registered; one partial text and three abstract-level new records. literature/notes/2026-12-23-foundation-models-and-concepts.md. Counts 121/227/69. No experiments or CI; stage 06 active.

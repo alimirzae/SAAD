@@ -2,17 +2,17 @@
 
 خروجی خودکار از [بانک منابع](../literature/papers.csv)، [شواهد](../literature/evidence.csv) و [جدول روش‌ها](../literature/method_matrix.csv).
 
-117 رکورد، 223 شاهد، 69 ردیف روش و 48 رکورد بدون ردیف روش.
+121 رکورد، 227 شاهد، 69 ردیف روش و 52 رکورد بدون ردیف روش.
 
 رکورد می‌تواند مقاله، مرور، گزارش، نسخه یا داده باشد. وجود ردیف به معنی استخراج کامل همهٔ فیلدها نیست. برچسب مرور کامل ارزیابی موجود در بانک است و تأیید داور یا بازتولید مستقل نیست.
 
 | سطح دسترسی ثبت‌شده | رکورد | دارای ردیف روش | بدون ردیف |
 |---|---:|---:|---:|
-| abstract_reviewed | 1 | 1 | 0 |
+| abstract_reviewed | 4 | 1 | 3 |
 | candidate | 2 | 0 | 2 |
 | full_text_reviewed | 16 | 16 | 0 |
 | metadata_verified | 22 | 1 | 21 |
-| partial_text_reviewed | 76 | 51 | 25 |
+| partial_text_reviewed | 77 | 51 | 26 |
 
 ## اقدام بعد به تفکیک شناسه
 
@@ -137,3 +137,7 @@
 | [P115](../literature/notes/2026-12-23-acquired-papers.md) | partial_text_reviewed | ندارد | تکمیل بخش‌های باز |
 | [P116](../literature/notes/2026-12-23-acquired-papers.md) | partial_text_reviewed | ندارد | تکمیل بخش‌های باز |
 | [P117](../literature/notes/2026-12-23-acquired-papers.md) | partial_text_reviewed | ندارد | تکمیل بخش‌های باز |
+| [P118](../literature/notes/2026-12-23-foundation-models-and-concepts.md) | abstract_reviewed | ندارد | دریافت متن و کنترل ادعا |
+| [P119](../literature/notes/2026-12-23-foundation-models-and-concepts.md) | partial_text_reviewed | ندارد | تکمیل بخش‌های باز |
+| [P120](../literature/notes/2026-12-23-foundation-models-and-concepts.md) | abstract_reviewed | ندارد | دریافت متن و کنترل ادعا |
+| [P121](../literature/notes/2026-12-23-foundation-models-and-concepts.md) | abstract_reviewed | ندارد | دریافت متن و کنترل ادعا |

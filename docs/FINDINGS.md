@@ -136,3 +136,6 @@ F066 · EV119/144/209. CSML واقعاً بین نوع‌ها نیز آزمود�
 
 ## R025 — Semantic comparator synthesis
 P113/EV219: decodability != text grounding; P114/EV220 and P117/EV223 strong audio-only counterexamples with rich normal reference budgets. See [selected full-text checks](../literature/notes/2026-12-23-semantic-comparator-synthesis.md). Language benefit remains untested and must be compared with numerical attributes without text and shuffled descriptors.
+
+## R026 — Foundation and concept constraints
+P118 supports non-speech information in frozen Whisper but not industrial ASD. P003 Table II compares speech/audio but excludes Whisper. P119 sparse concept decomposition, P120 frame alignment, P121 auxiliary audio + text adaptation constrain generic novelty. literature/notes/2026-12-23-foundation-models-and-concepts.md.
