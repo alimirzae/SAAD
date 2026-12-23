@@ -110,3 +110,6 @@ Owner-directed stage status documentation. Stage 02 sufficient for proposal with
 
 ## 2026-12-23 — R026
 Owner-directed broadened foundation scope including Whisper; P003 selected HTML table, P118–121/EV224–227 deduplicated and registered; one partial text and three abstract-level new records. literature/notes/2026-12-23-foundation-models-and-concepts.md. Counts 121/227/69. No experiments or CI; stage 06 active.
+
+## 2026-12-23 — R027
+Three supplied PDFs matched P119–121, no duplicate P; selected full-text evidence EV228–230 and corrected P121 printed pages. literature/notes/2026-12-23-attribute-preservation-audit.md. 121/230/69. Candidate confidence-conditioned attribute-preservation design, not accepted novelty. No CI or experiments. Stage 06 ready for handoff recommendation, owner decision pending.

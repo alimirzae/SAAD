@@ -139,3 +139,6 @@ P113/EV219: decodability != text grounding; P114/EV220 and P117/EV223 strong aud
 
 ## R026 — Foundation and concept constraints
 P118 supports non-speech information in frozen Whisper but not industrial ASD. P003 Table II compares speech/audio but excludes Whisper. P119 sparse concept decomposition, P120 frame alignment, P121 auxiliary audio + text adaptation constrain generic novelty. literature/notes/2026-12-23-foundation-models-and-concepts.md.
+
+## R027 — Full-text evidence
+EV228 concept decomposition not calibrated; EV229 fine-grained alignment requires heterogeneous temporal supervision; EV230 gated acoustic residual and text adapter prior art, supervised multimodal Task1. See [R027](../literature/notes/2026-12-23-attribute-preservation-audit.md).

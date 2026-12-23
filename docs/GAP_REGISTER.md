@@ -71,3 +71,6 @@ Acoustic evidence-grounded semantic alignment is a candidate mechanism for G01/G
 
 ## R026 — Novelty qualification
 Generic concept bottleneck/decomposition, frame-level alignment and auxiliary acoustic branch with text adaptation have adjacent prior art P119–121. Physical evidence consistency under strict low-shot airborne ASD is still candidate; no final gap. Keep non-CLAP backbones, speech models and numeric-only controls.
+
+## R027 — Candidate mechanism (not new accepted gap)
+Confidence-conditioned acoustic attribute preservation with measured invariance/equivariance across backbone families, optional text grounding, is a candidate for G01/G03/H01. Generic regression, transformation consistency, feature preservation and residual fusion have precedent. Need specific adversarial audit and falsification against direct numerical descriptors, regression-only, frozen embeddings. See [R027](../literature/notes/2026-12-23-attribute-preservation-audit.md).
