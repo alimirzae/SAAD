@@ -69,3 +69,6 @@ D042 · 2026-12-23 · owner-directed · Whisper و سایر خانواده‌ه�
 
 ### R028 — reviewer recommendation, not owner decision
 Proposed G03/G01 as primary, G02/G04 as operational criterion, optional H01 and exploratory K0. Owner selection pending; no final gap or architecture; see literature/notes/2026-12-23-stage07-adversarial-gap-decision.md.
+
+### R031 — owner-directed working scope
+2026-12-25: no LLM/audio foundation model in proposed detector; retain comparator literature. CSML, LFC-DGNet, YOTOnet guide comparisons, not validated novelty. Team roles and handoff required; no final gap or architecture approved. See CURRENT_STATE.md.
