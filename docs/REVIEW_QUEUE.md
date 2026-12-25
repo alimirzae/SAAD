@@ -1,3 +1,6 @@
+# R031 — active dispatch
+Follow [current checkpoint](CURRENT_STATE.md), [team](AGENT_TEAM.md) and [board](AGENT_TASK_BOARD.md). PR03 open; AGT-01/02/03/07/08 first. No count-driven review or deferred-download blocker. Older queue historical unless decisive.
+
 ## R030 — گپ پژوهشی و مشارکت چندعاملی
 
 [پرونده جست‌وجو](../literature/notes/2026-12-23-gap-search-r030.md) و [تابلوی وظایف عامل‌ها](AGENT_TASK_BOARD.md). اقدام اول: ممیزی پروتکل P124/P126/P128 و جست‌وجوی مقاله‌ای که تمام شروط strict Track N را پوشش دهد؛ سپس سه صورت‌بندی گپ و شاهد ابطال. ادعاهای کلی ناوردایی/حفظ ویژگی/جداسازی علّی/دانش معنایی/ضعف ضربه به‌تنهایی نوآوری نیستند. دانلودهای Q01/Q02/P124/P125/ضمیمه P055 طبق درخواست مالک در [صف مؤخر](../literature/DOWNLOAD_CHECKLIST.md) قرار گرفتند؛ مانع PR03 نیستند. هیچ آموزش یا آزمایش.
