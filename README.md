@@ -1,10 +1,13 @@
 # SAAD — Semantic Acoustic Anomaly Detection
 
-**هدف فعال R021: Proposal-Only.** [نقشه راه پروپوزال](docs/ROADMAP.md) · [ارزیابی هشت گزارش مرور](docs/PROPOSAL_REVIEW_STATUS.md). اجرای رساله پس از تصمیم جدید مالک؛ هیچ نتیجه تجربی یا معماری نهایی ادعا نشده است.
+**هدف فعال R031: Proposal-Only — Multi-Agent Research Team.** [نقشه راه پروپوزال](docs/ROADMAP.md) · [ارزیابی هشت گزارش مرور](docs/PROPOSAL_REVIEW_STATUS.md). اجرای رساله پس از تصمیم جدید مالک؛ هیچ نتیجه تجربی یا معماری نهایی ادعا نشده است.
 
-پژوهش دکتری هوش مصنوعی: تشخیص دودویی ناهنجاری صوتی ماشین‌های دیده‌نشده با ۱ تا ۱۰ نمونه سالم، مدل‌های بنیادین صوتی/صوت–متن، انطباق دامنه و آزمون نقش دانش معنایی.
+پژوهش دکتری هوش مصنوعی: تشخیص دودویی ناهنجاری صوتی ماشین‌های دیده‌نشده با ۱ تا ۱۰ نمونه سالم، ساختار فیزیکی تجهیزات، خبره‌ها، حفظ شواهد ناهنجاری و ناوردایی انتخابی؛ بدون مدل بنیادین یا زبانی در آشکارساز پیشنهادی.
 
 **شروع بدون سابقهٔ گفتگو** · [حافظه](docs/PROJECT_MEMORY.md) ← [نقشهٔ راه](docs/ROADMAP.md) ← [کار بعدی](docs/REVIEW_QUEUE.md) و [وضعیت تک‌تک منابع](docs/REVIEW_COVERAGE.md). مرور P01.2 باز است. معماری و ادعای نوآوری تأیید نشده‌اند. فعلاً نتیجهٔ آزمایشی خود پروژه نداریم.
+
+## START HERE — any model
+Read [AGENTS.md](AGENTS.md), [Current State](docs/CURRENT_STATE.md), [Agent Team](docs/AGENT_TEAM.md), [Task Board](docs/AGENT_TASK_BOARD.md). Pin main SHA, check live issues, claim one task, follow handoff. PR03 open; no accepted novelty or empirical results. Actual subagents only when supported; otherwise declare sequential execution.
 
 ## نقطه ورود
 - [حافظه](docs/PROJECT_MEMORY.md)، [منشور](docs/CHARTER.md)، [نقشه راه](docs/ROADMAP.md)، [معیارهای پذیرش](docs/ACCEPTANCE.md)
@@ -22,10 +25,6 @@ python -m unittest discover -s tests -v
 
 ## داوری چندعاملی
 [اشتراک نظرات](reviews/README.md) · [دستور reviewer](reviews/REVIEWER_PROMPT.md) · [نظرها](reviews/submissions/) · [جمع‌بندی](reviews/CONSENSUS.md) · [Novelty Matrix](literature/NOVELTY_MATRIX.md). نظر مستقل از یافته‌ها؛ PR/Issue/JSON. python scripts/validate_reviews.py.
-
-
-## مشارکت پژوهشگران و عامل‌ها
-هر پژوهشگر یا AI agent می‌تواند از طریق fork/PR یا GitHub Issue مشارکت کند؛ دسترسی مستقیم به main داده نمی‌شود. ابتدا [راهنمای مشارکت](CONTRIBUTING.md)، [پروتکل عامل‌ها](docs/AGENT_COLLABORATION_PROTOCOL.md)، [تابلوی وظایف](docs/AGENT_TASK_BOARD.md) و [پرامپت شروع](docs/AGENT_ONBOARDING_PROMPT.md) را بخوانید. قالب‌های Issue برای گپ، شاهد مقاله و داوری متن پروپوزال فعال‌اند. اعتبارسنجی ساختاری در GitHub Actions اجرا می‌شود؛ تأیید علمی و merge با مالک است.
 
 
 ## مشارکت پژوهشگران و عامل‌ها
