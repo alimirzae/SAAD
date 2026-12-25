@@ -14,6 +14,9 @@
 | PR07 | داوری و اصلاح | باز | نقد مستقل در صورت دسترسی، پاسخ به نقد، کنترل ارجاعات، انطباق با فرم دانشگاه و تأیید مالک |
 | PR08 | نسخه قابل دفاع | باز | متن نهایی آماده ارائه و خلاصه دفاع؛ عدم ادعای تصویب رسمی قبل از تأیید دانشگاه |
 
+## R031 — current dispatch
+[State](CURRENT_STATE.md) · [team](AGENT_TEAM.md) · [board](AGENT_TASK_BOARD.md). PR03 active. Audit CSML/LFC-DGNet/YOTOnet and direct counterexamples. Structural prior and matched experts are hypotheses. No foundation model in proposed detector. AGT-01/02/03/07/08 first, then AGT-04/09/10, owner gate, PR04–08. No training.
+
 ## گام بعد
 R030: [جست‌وجوی گپ پس از رقبای مستقیم](../literature/notes/2026-12-23-gap-search-r030.md). ادعاهای کلی حفظ ویژگی/ناوردایی/جداسازی علّی/دانش معنایی به‌تنهایی کنار گذاشته شد. اکنون AGT-01 تا AGT-04 باید پروتکل strict-K normal-only، machine-type-held-out، بدون target fault و بدون batch transduction را در برابر P124/P126/P128/P002/P055 و سایر رقبا ابطال یا تأیید کنند. دانلودها طبق درخواست مالک deferred هستند و مانع جست‌وجو نیستند. PR03 باز؛ هیچ گپ یا معماری نهایی تصویب نشده.
 
