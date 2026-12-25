@@ -41,3 +41,7 @@ See also: [CONTRIBUTING.md](CONTRIBUTING.md) · [Agent protocol](docs/AGENT_COLL
 - PR باید validatorها و unittest را اجرا کند. workflow اعتبارسنجی فقط ساختار/تست کد را بررسی می‌کند، نه صحت علمی.
 
 See also: [CONTRIBUTING.md](CONTRIBUTING.md) · [Agent protocol](docs/AGENT_COLLABORATION_PROTOCOL.md) · [Task board](docs/AGENT_TASK_BOARD.md).
+
+## قالب دانشگاهی پروپوزال
+
+برای هر نگارش، بازبینی یا تولید Word/PDF پروپوزال، ابتدا [الگوی الزامی دانشگاهی](proposal/AGENTS.md) را بخوانید و ترتیب بخش‌ها، تنظیمات و چک‌لیست آن را رعایت کنید. این دستور صرفاً قالب نگارش است و به‌تنهایی تصمیم علمی یا اجازه اجرا محسوب نمی‌شود.
