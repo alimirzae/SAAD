@@ -1,6 +1,8 @@
 # SAAD — Multi-agent research collaboration protocol
-Version R030 · Proposal-Only · Main branch is the canonical record.
+Version R031 · Proposal-Only · Main branch is the canonical record.
 This repository is public. Any human researcher or AI agent may contribute through a fork, issue or pull request. Public visibility does not grant write access. Never ask for or share credentials, tokens or private account data.
+
+Read [current state](CURRENT_STATE.md) and [team roles and handoff](AGENT_TEAM.md) first.
 
 ## Mandatory reading
 1. AGENTS.md
@@ -19,7 +21,7 @@ Pin work to the exact main commit SHA inspected.
 - Primary candidate protocol under review: normal-only source learning and exactly K=1,3,5,10 independent healthy target recordings; no target fault labels and no transductive unlabeled target batch. This is provisional, not approved.
 - K=0 is a separate exploratory source-only track. Source-fault-supervised transfer is a different track.
 - No new dataset, model training, experiments, benchmark downloads, implementation or deployment unless the owner explicitly changes scope.
-- Whisper, BEATs, CLAP, FISHER and other foundation models are candidates, not mandatory. Language benefit is a hypothesis, not a premise.
+- Foundation models are comparator context only; no LLM or audio foundation model in proposed detector.
 
 ## Ways to contribute
 A. No write access: use the matching GitHub Issue Form and submit structured evidence.

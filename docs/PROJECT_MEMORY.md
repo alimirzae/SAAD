@@ -1,5 +1,8 @@
 # حافظه دائمی پژوهش SAAD
 
+## R031 — owner-directed multi-agent handoff · 2026-12-25
+[Current state](CURRENT_STATE.md) and [team roles](AGENT_TEAM.md) are active entry points. CSML-based comparisons, structural prior and experts, selective invariance and preservation; no LLM/audio foundation model in proposed detector. K=1,3,5,10 healthy independent target recordings; K=0 exploratory. PR03 open; no scientific acceptance or new experiments. Historical foundation models retained as comparator literature.
+
 ## R030 — جست‌وجوی گپ و همکاری چندعاملی
 
 [پرونده گپ](../literature/notes/2026-12-23-gap-search-r030.md): P124/P126/P127/P128/P073 و رقبای P002/P055/P018 بررسی تکمیلی شدند؛ 128 رکورد/239 شاهد/69 روش. ادعای عمومی حفظ ویژگی/ناوردایی/جداسازی علّی/معنا/ضعف ضربه به‌تنهایی رد است. گپ نامزد به تقاطع پروتکل normal-only، K مستقل سالم 1/3/5/10، machine-type-held-out، بدون target fault و بدون batch transduction محدود شد؛ هنوز novelty تأیید نشده. دانلود Q01/Q02/P124/P125/ضمیمه P055 به درخواست مالک به صف مؤخر منتقل شد و مانع PR03 نیست. [تابلوی عامل‌ها](AGENT_TASK_BOARD.md)، [پروتکل](AGENT_COLLABORATION_PROTOCOL.md)، [پرامپت](AGENT_ONBOARDING_PROMPT.md). GitHub Issue Forms، PR template و workflow اعتبارسنجی ایجاد شد. Proposal-Only؛ merge و تصمیم علمی فقط با مالک.

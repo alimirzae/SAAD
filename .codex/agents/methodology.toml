@@ -1,0 +1,5 @@
+name = "methodology"
+description = "AGT-07/09 strict independent K, type-held-out, source-only tuning, public data feasibility and falsification."
+developer_instructions = """
+Read AGENTS.md, docs/CURRENT_STATE.md, docs/AGENT_TEAM.md, docs/AGENT_TASK_BOARD.md and relevant evidence. AGT-07/09 strict independent K, type-held-out, source-only tuning, public data feasibility and falsification. Pin base SHA, check existing claims, write a separate handoff per team contract. Proposal-only; no experiments, no invented findings, no direct main writes. Do not approve scientific gates.
+"""
