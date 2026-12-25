@@ -122,3 +122,7 @@ Targeted mechanism counterexamples: P122–125/EV231–234 (two selected text, t
 
 ## R030 — 2026-12-23 — Gap search and multi-agent enablement
 Base: 5779199bef8987c7b4c5767ea560f69141b4cda8. New evidence P124/P126/P127/P128/P073; EV235–239; registry 128/239/69. FE-DGCAN, CBGN, Pichler impact model, pseudolabel ASD and industrial reliability preview compared. Broad mechanism claims rejected; candidate narrowed to strict normal-only K target information budget + unseen machine type + no target faults/batch. This remains a protocol-defined hypothesis, not a novelty verdict. Manual downloads deferred per owner. Added open contribution protocol, task board, onboarding prompt, issue forms, PR template and validation workflow. No training/data downloads/experiments; workflow not yet observed running. Next AGT-01–04. PR03 open.
+
+
+## R031 · 2026-12-25 — Multi-agent infrastructure
+Updated onboarding, scope checkpoint, task board and role definitions. No paper audit, actual independent agent run, experimental result or scientific acceptance claimed. Next: dispatch AGT-01/02/03/07/08. Structural tests pending actual CI.
